@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Giao tiếp khi khách chờ</title>
-<meta name="claude:search" content="Chương trình đào tạo cho Supporter, SM và GĐKV về giao tiếp khi salon đông khách hoặc khách phải chờ. Ba tab: tổng quan dự án (mục đích, đầu ra, đo lường, kế hoạch), bộ 16 tình huống đi từ tâm lý khách đến việc cần làm, tách câu nói cho Supporter và SM, và buổi đào tạo 90 phút với bản đồ tổng quan 1 trang in được, agenda, slide trình chiếu và bài test. Nền trắng, dải xanh đậm, điểm nhấn san hô.">
+<meta name="claude:search" content="Chương trình đào tạo cho Supporter, SM và GĐKV về giao tiếp khi salon đông khách hoặc khách phải chờ. Ba tab: tổng quan chương trình (mục đích, đầu ra, đo lường, kế hoạch), bộ 20 tình huống đi từ tâm lý khách đến việc cần làm, tách câu nói cho Supporter và SM, và buổi đào tạo 90 phút với bản đồ tổng quan 1 trang in được, agenda, slide trình chiếu và bài test. Nền trắng, dải xanh đậm, điểm nhấn san hô.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -116,6 +116,22 @@ details.case[open] .arr{transform:rotate(90deg)}
 .sy.x{background:var(--bad2)}.sy.x b{color:var(--acc)}
 .sy.t{background:var(--bg);border:1px dashed var(--line)}.sy.t b{color:var(--navy2)}
 .sy.n{background:var(--bg);color:var(--mut)}
+.xt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px;margin:0 18px 18px}
+.xt .dp,.xt .ra{border-radius:12px;padding:0 0 12px;overflow:hidden;background:var(--pan)}
+.xt .xh{padding:10px 16px;font-weight:800;color:#fff;background:#18794e;font-size:15px}
+.xt .ra .xh{background:#5b3fa8}
+.xt .dp p{margin:12px 16px 0;font-size:15px}
+.xt .ri{margin:10px 16px 0;padding:10px 12px;border-radius:10px;background:#fff;font-size:15px}
+.xt .ri b{color:#5b3fa8}.xt .ri .w{display:block;font-size:13px;color:var(--mut);margin:2px 0 4px}.xt .ri .q{display:block}
+.lu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.lu>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.lu h4{font-size:16px;color:var(--navy);margin-bottom:4px}.lu .wh{font-size:13px;color:var(--mut);margin-bottom:8px}
+.lu .st2{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:10px;font-size:13px;font-weight:700}
+.lu .st2 span{background:var(--pan);border-radius:99px;padding:3px 10px}.lu .st2 i{font-style:normal;color:var(--mut)}
+.lu .st2 span.h{background:#e6f4ec;color:#18794e}
+.lu .say2{background:var(--ok2);border-radius:10px;padding:9px 12px;font-size:14.5px}
+.lu ul{margin:10px 0 0;padding-left:18px;font-size:14px}
+@media(max-width:900px){.lu{grid-template-columns:1fr}}
 .cmp td:first-child{font-weight:700;color:var(--navy2);white-space:nowrap}
 .cmp th:nth-child(2){background:var(--navy);color:#fff}.cmp th:nth-child(3){background:var(--acc);color:#fff}
 /* agenda */
@@ -129,6 +145,7 @@ details.case[open] .arr{transform:rotate(90deg)}
 /* deck */
 .deckbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
 .deckbar button,.qz button.b{font:inherit;font-weight:600;font-size:15px;border:0;background:var(--navy);color:#fff;border-radius:10px;padding:10px 18px;min-height:44px;cursor:pointer}
+.dl{display:inline-flex;align-items:center;font-weight:600;font-size:15px;background:var(--navy);color:#fff!important;border-radius:10px;padding:10px 18px;min-height:44px;text-decoration:none}.dl.o{background:var(--acc)}
 .deckbar button.o{background:var(--pan);color:var(--navy2)}
 .deckbar .cnt{font-weight:700;color:var(--mut);margin-left:auto}
 .deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;scrollbar-width:thin;border-radius:14px}
@@ -209,7 +226,7 @@ details.case[open] .arr{transform:rotate(90deg)}
 .sl .pr .bub{margin:0 0 1cqi;font-size:clamp(9px,1.6cqi,18px);flex:1}
 .sl .pr .bub::after{display:none}
 .sl .pr .arr{text-align:center;color:#18794e;font-weight:800;line-height:1}
-.sl .sp.cs{grid-template-columns:24% 76%}
+.sl .sp.cs{grid-template-columns:30% 70%}
 .sl .sp.cs .bub{font-size:clamp(9px,1.5cqi,17px);padding:1cqi 1.4cqi;margin-bottom:1.2cqi}
 .sl .rl{font-weight:800;font-size:clamp(9px,1.4cqi,16px);color:#fff;background:#203965;border-radius:99px;padding:.25em .9em;display:inline-block;margin-bottom:.9cqi}
 .sl .rl.sm{background:#e4572e}
@@ -241,7 +258,7 @@ details.case[open] .arr{transform:rotate(90deg)}
 /* ---- bản đồ 1 trang ---- */
 .mapbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:-4px 0 14px}
 .mapbar a,.mapbar button{font:inherit;font-weight:600;font-size:15px;border:0;border-radius:10px;padding:10px 18px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
-.mapbar button{background:var(--navy);color:#fff}.mapbar a{background:var(--pan);color:var(--navy2)}
+.mapbar button{background:var(--navy);color:#fff}.mapbar a{background:var(--pan);color:var(--navy2)}.mapbar a.dl{background:var(--navy);color:#fff}
 .map{color-scheme:light;--n:#203965;--c:#e4572e;--g:#18794e;background:#fff;color:#151c2b;border:1px solid #d8dfea;border-radius:18px;overflow:hidden;font-size:14px;line-height:1.45;container-type:inline-size}
 .map b{font-weight:700}
 .mh{background:var(--n);color:#fff;display:grid;grid-template-columns:1fr 1.25fr;gap:24px;align-items:center;padding:22px 26px}
@@ -263,7 +280,7 @@ details.case[open] .arr{transform:rotate(90deg)}
 .jr .q i{font-style:normal;display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#566176;margin-bottom:2px}
 .jr .q i b{color:var(--c)}
 .jr .st{background:var(--n);color:#fff;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.jr .st img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.jr .st img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#14274a;display:block}
 .jr .st .b{padding:10px 12px 12px;flex:1;display:flex;flex-direction:column;gap:4px}
 .jr .st .c{font-size:12px;font-weight:700;color:#ffb39d;letter-spacing:.05em}
 .jr .st .h{font-size:20px;font-weight:800;line-height:1.1}
@@ -271,6 +288,9 @@ details.case[open] .arr{transform:rotate(90deg)}
 .jr .st .tm{margin-top:auto;font-size:12px;background:rgba(255,255,255,.12);border-radius:6px;padding:3px 8px;align-self:flex-start}
 .jr .say{margin-top:10px;background:#e6f4ec;border-left:4px solid var(--g);border-radius:8px;padding:8px 10px;font-size:13.5px}
 .jr .col{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}
+.lu2{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-size:13px}
+.lu2 b{color:#18794e;margin-right:4px}.lu2 span{background:#e6f4ec;border-radius:99px;padding:3px 10px}.lu2 em{font-style:normal;font-weight:700;color:#18794e}
+.p2{margin-top:8px;font-size:12.5px;background:#f1ecfb;border-radius:8px;padding:6px 9px}.p2 b{color:#5b3fa8}
 .ax{display:flex;align-items:center;gap:8px;margin:12px 0 0;font-size:12.5px;color:#566176}
 .ax .ln{flex:1;height:4px;border-radius:4px;background:linear-gradient(90deg,#18794e,#c98a12 55%,#c2410c)}
 /* vai + leo thang */
@@ -301,18 +321,19 @@ details.case[open] .arr{transform:rotate(90deg)}
 .mf{background:#f3f5f9;display:flex;gap:10px 28px;flex-wrap:wrap;align-items:center;padding:14px 22px;font-size:13.5px}
 .mf b{color:var(--n)}.mf .lg{margin-left:auto;color:#566176;font-size:12px}
 @container (max-width:900px){.mh,.two{grid-template-columns:1fr}.two>.ms+.ms{border-left:0;border-top:1px solid #e6ebf3}.bn{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@container (max-width:760px){.jr{grid-template-columns:1fr;grid-template-rows:none;row-gap:14px}.jr .st{position:relative;padding-left:32%;min-height:110px}.jr .st img{position:absolute;left:0;top:0;width:32%;height:100%;aspect-ratio:auto}.rl,.esc2{grid-template-columns:1fr}.gp>div{grid-template-columns:1fr}.bn{grid-template-columns:1fr}}
+@container (max-width:760px){.jr{grid-template-columns:1fr;grid-template-rows:none;row-gap:14px}.jr .st{position:relative;padding-left:32%;min-height:110px}.jr .st img{position:absolute;left:0;top:0;width:32%;height:100%;aspect-ratio:auto;object-fit:contain}.rl,.esc2{grid-template-columns:1fr}.gp>div{grid-template-columns:1fr}.bn{grid-template-columns:1fr}}
 @media print{@page{size:A4 landscape;margin:6mm}
  header,.tab:not(#dao-tao),#dao-tao>.band:not(:first-child),#dao-tao>.band:first-child .in>:not(.map){display:none!important}
  #dao-tao{display:block!important}#dao-tao>.band:first-child{padding:0;background:#fff}
- .map{border:0;zoom:.53;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+ .map{border:0;zoom:.53;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .jr .st img{aspect-ratio:auto;height:200px}}
 </style>
 </head>
 <body>
 <header><div class="in">
 <div class="nm">Giao tiếp khi khách chờ<span>Chương trình đào tạo · Supporter · SM · GĐKV</span></div>
 <nav aria-label="Các phần">
-<a href="#du-an" data-t="du-an">Dự án</a>
+<a href="#du-an" data-t="du-an">Chương trình</a>
 <a href="#tinh-huong" data-t="tinh-huong">Bộ tình huống</a>
 <a href="#dao-tao" data-t="dao-tao">Buổi đào tạo</a>
 </nav></div></header>
@@ -321,9 +342,8 @@ details.case[open] .arr{transform:rotate(90deg)}
 <section class="tab" id="du-an">
 <div class="band hero"><div class="in">
 <div>
-<h1>Không xóa được thời gian chờ, nhưng có thể làm khách bớt khó chịu khi chờ</h1>
-<p class="l" style="margin-top:16px">Giờ cao điểm và mùa Tết thì khách sẽ phải chờ. Nhưng phút chờ khách cảm thấy ra sao lại do cách Supporter và SM giao tiếp quyết định: 15 phút có người chào, có con số, có lựa chọn thì trôi nhanh hơn nhiều so với 15 phút đứng ngơ ở cửa.</p>
-<div class="must"><b>Cần làm trước 31/12/2026:</b> 100% SM, Supporter, GĐKV học xong 1 buổi online 90 phút, đạt bài test ≥ 80% và áp dụng khung 5C tại salon trước khi vào cao điểm Tết 2027 (02/01 – 04/02).</div>
+<h1>Tết này khách nào cũng phải chờ: giữ được khách hay mất khách là do cách Supporter và SM nói chuyện trong lúc chờ.</h1>
+<div class="must"><b>Cần làm trước 31/12/2026:</b> 100% SM, Supporter, GĐKV học xong 1 buổi online 90 phút, đạt bài test ≥ 80% và áp dụng khung 5C tại salon trước khi vào cao điểm Tết 2027 (15/01 – 04/02).</div>
 </div>
 <div class="fig" role="img" aria-label="Minh họa: mức khó chịu của khách tăng dần theo phút chờ nếu không ai giao tiếp, và giữ ở mức thấp nếu áp dụng 5C">
 <svg viewBox="0 0 560 330" font-family="Be Vietnam Pro, sans-serif">
@@ -356,7 +376,7 @@ details.case[open] .arr{transform:rotate(90deg)}
 <li><b>Tết là đỉnh tải của năm.</b> Đông khách và thiếu thợ cùng lúc nên khách sẽ phải chờ, trên toàn hệ thống 56 salon.</li>
 <li><b>Lúc chờ là lúc dễ mất khách nhất.</b> Khách chưa được ai phục vụ thì chưa thấy salon có gì đáng giá, chỉ thấy thời gian của mình đang trôi. Khách bỏ về ở giai đoạn này thì thường không quay lại.</li>
 <li><b>Giao tiếp hiện nay chưa thống nhất.</b> Mỗi người xử lý một kiểu. Hay gặp nhất là báo chờ chung chung ("chút xíu nữa thôi anh"), nhắc khách đến muộn, tự đổi thợ mà không hỏi khách, và im lặng khi salon trễ lịch.</li>
-<li><b>Khung kiến thức đã có, nhưng chưa có chuẩn riêng cho lúc chờ.</b> KNL Tiếp đón – Dẫn – Chuyển – Tiễn và Xử lý tình huống tại chỗ đã nói đến chuyện "báo thời gian chờ dự kiến". Dự án này chuẩn hóa riêng phần đó cho từng tình huống chờ.</li>
+<li><b>Khung kiến thức đã có, nhưng chưa có chuẩn riêng cho lúc chờ.</b> KNL Tiếp đón – Dẫn – Chuyển – Tiễn và Xử lý tình huống tại chỗ đã nói đến chuyện "báo thời gian chờ dự kiến". Chương trình này chuẩn hóa riêng phần đó cho từng tình huống chờ.</li>
 </ul>
 </div>
 <div>
@@ -377,10 +397,10 @@ details.case[open] .arr{transform:rotate(90deg)}
 </div></div>
 
 <div class="band"><div class="in">
-<h2>Đầu ra của dự án</h2>
+<h2>Đầu ra của chương trình</h2>
 <div class="g g3">
 <div class="pan"><h3>Một khung giao tiếp chung: 5C</h3><p>Chào ngay · Con số · Chọn · Chăm · Cảm ơn. Áp dụng cho mọi tình huống chờ, dễ nhớ để dùng ngay tại quầy.</p></div>
-<div class="pan"><h3>Bộ 16 tình huống chuẩn</h3><p>Mỗi tình huống có đủ tâm lý khách, cảm xúc, mong muốn, và hướng dẫn tách riêng cho 2 vai. Supporter: việc làm, câu nên nói, câu tránh. SM: khi nào ra mặt, câu nói với khách, câu giao việc cho đội.</p></div>
+<div class="pan"><h3>Bộ 19 tình huống chuẩn</h3><p>Mỗi tình huống có đủ tâm lý khách, cảm xúc, mong muốn, và hướng dẫn tách riêng cho 2 vai. Supporter: việc làm, câu nên nói, câu tránh. SM: khi nào ra mặt, câu nói với khách, câu giao việc cho đội.</p></div>
 <div class="pan"><h3>Quy tắc leo thang SM</h3><p>Ngưỡng thời gian chờ nào thì Supporter tự xử lý, khi nào báo SM, khi nào SM phải ra gặp khách trực tiếp.</p></div>
 <div class="pan"><h3>Bộ học liệu</h3><p>Slide 90 phút có ghi chú người dẫn, bài test 10 câu, thẻ 5C 1 trang dán tại quầy check-in.</p></div>
 <div class="pan"><h3>Checklist quan sát hành vi</h3><p>SM/GĐKV dùng checklist này (Lark Form) để quan sát Supporter áp dụng 5C sau đào tạo.</p></div>
@@ -409,15 +429,6 @@ details.case[open] .arr{transform:rotate(90deg)}
 <div class="band"><div class="in">
 <h2>Kế hoạch triển khai</h2>
 <div class="tl" id="plan"></div>
-<h2 style="margin-top:34px">Cần anh/chị chốt trước khi triển khai</h2>
-<div class="g g3">
-<div class="pan"><h3>Ngưỡng giữ lịch</h3><p>Khách đến muộn bao nhiêu phút thì salon còn giữ lịch, và quá ngưỡng thì xếp lại thế nào. Bộ tình huống đang viết theo hướng "giữ lịch, xếp vào thợ rảnh sớm nhất".</p></div>
-<div class="pan"><h3>Ngưỡng leo thang</h3><p>Đề xuất: chờ dự kiến ≤ 10 phút thì Supporter tự xử lý. 10–20 phút thì báo SM và cập nhật 5 phút/lần. Trên 20 phút, khách có dấu hiệu khó chịu, hoặc lỗi do salon thì SM ra gặp trực tiếp.</p></div>
-<div class="pan"><h3>Danh mục bù đắp</h3><p>Khi lỗi do salon (trễ lịch, thợ vắng), SM được bù gì và tới mức nào. Bộ tình huống chỉ ghi "theo thẩm quyền SM", chưa ghi quà cụ thể.</p></div>
-<div class="pan"><h3>Nguồn dữ liệu đo</h3><p>Lấy phản hồi/đánh giá khách có nhắc tới "chờ" từ đâu (app, tổng đài, đánh giá sau dịch vụ), và lấy số khách bỏ về khi chờ từ đâu.</p></div>
-<div class="pan"><h3>Hình thức buổi học</h3><p>Đề xuất 2 ca online cùng nội dung, để mỗi salon cử Supporter học luân phiên mà quầy vẫn có người.</p></div>
-<div class="pan"><h3>Tên thợ trong câu mẫu</h3><p>Tên khách và tên thợ trong các câu mẫu là ví dụ minh họa.</p></div>
-</div>
 </div></div>
 </section>
 
@@ -425,8 +436,8 @@ details.case[open] .arr{transform:rotate(90deg)}
 <section class="tab" id="tinh-huong">
 <div class="band hero"><div class="in" style="grid-template-columns:1fr">
 <div>
-<h1>16 tình huống chờ, chung một khung 5C</h1>
-<p class="l" style="margin-top:12px">Có 5 tình huống anh/chị đưa ra, 11 tình huống bổ sung (gắn nhãn <b style="color:#ffb39d">Bổ sung</b>). Mỗi tình huống đi theo thứ tự: tâm lý khách, cảm xúc, mong muốn, rồi đến việc cần làm, tách riêng câu nói cho Supporter và cho SM. Bấm vào từng tình huống để mở.</p>
+<h1>20 tình huống chờ, chung một khung 5C</h1>
+<p class="l" style="margin-top:12px">Dưới đây là bộ tình huống thường gặp khi khách phải chờ, anh em cần thực hiện thật nhuần nhuyễn. Mỗi tình huống đi theo thứ tự: tâm lý khách, cảm xúc, mong muốn, rồi đến việc cần làm, tách riêng câu nói cho Supporter và cho SM. Tình huống nào cần thì có thêm cách điều phối luồng gội, cắt và câu nói cho Stylist, Skinner được khách đặt. Bấm vào từng tình huống để mở.</p>
 </div>
 <div class="five" style="margin-top:8px">
 <div><b>Chào ngay</b><span>Trong 10 giây, kể cả khi đang bận: "Em chào anh, em ra ngay ạ".</span></div>
@@ -444,17 +455,36 @@ details.case[open] .arr{transform:rotate(90deg)}
 <tbody>
 <tr><td>Vai trò</td><td>Báo tin và chăm sóc. Luôn có mặt ở tuyến đầu</td><td>Chịu trách nhiệm và quyết định. Ra mặt theo ngưỡng, điều phối phía sau</td></tr>
 <tr><td>Được quyết</td><td>Báo con số, đưa lựa chọn chuẩn: chờ, thợ cùng bậc đang rảnh, đặt khung khác, gọi khách quay lại</td><td>Điều thợ, đổi thứ tự hợp lý, bật chế độ giờ cao điểm, quyết định bù đắp</td></tr>
-<tr><td>Mở lời</td><td>"Dạ em chào anh…", "Em báo anh…"</td><td>"Dạ em là quản lý salon…" Xưng danh để khách biết người có quyền đã đến</td></tr>
-<tr><td>Xin lỗi</td><td>"Em xin lỗi anh vì phải chờ ạ."</td><td>"Đó là lỗi của salon, em xin lỗi anh." Nhận trách nhiệm thay salon</td></tr>
-<tr><td>Câu chốt</td><td>"Trước khi hết 15 phút em báo lại anh."</td><td>"Em đã sắp xếp… Có thay đổi em trực tiếp báo anh."</td></tr>
-<tr><td>Nói với đội</td><td>Báo SM bằng con số: "Khách anh Hùng chờ 15 phút, em đã báo 2 lần."</td><td>Giao việc rõ người, rõ giờ: "Long nhận khách 18h ngay. Supporter nhắn khách 18h30 lùi 10 phút."</td></tr>
-<tr><td>Không được</td><td>Hứa bù đắp, hứa đổi thứ tự, kể lỗi nội bộ. Vượt quyền thì nói "Em xin phép mời quản lý ra trao đổi với anh ngay ạ"</td><td>Đứng nói từ xa, đẩy khách lại cho Supporter, hứa điều không làm được, trách nhân viên trước mặt khách</td></tr>
+<tr><td>Mở lời</td><td>"Dạ em chào anh…", "Em báo anh…"</td><td>"Dạ em là quản lý ở đây ạ…" Xưng danh để khách biết người có quyền đã đến</td></tr>
+<tr><td>Xin lỗi</td><td>"Để anh đợi, em xin lỗi anh ạ."</td><td>"Lỗi này là của bên em, em xin lỗi anh." Nhận trách nhiệm thay salon</td></tr>
+<tr><td>Câu chốt</td><td>"Chưa tới 15 phút em quay lại báo anh."</td><td>"Em đã sắp xếp… Có thay đổi em trực tiếp báo anh."</td></tr>
+<tr><td>Nói với đội</td><td>Báo SM bằng con số: "Khách anh Hùng chờ 15 phút, em đã báo 2 lần."</td><td>Giao việc rõ người, rõ giờ: "Long nhận khách 6 giờ luôn nhé. Supporter nhắn khách 6 rưỡi lùi 10 phút."</td></tr>
+<tr><td>Không được</td><td>Hứa bù đắp, hứa đổi thứ tự, kể lỗi nội bộ. Vượt quyền thì nói "Dạ để em mời quản lý ra gặp anh ngay ạ"</td><td>Đứng nói từ xa, đẩy khách lại cho Supporter, hứa điều không làm được, trách nhân viên trước mặt khách</td></tr>
+</tbody></table></div>
+</div></div>
+<div class="band"><div class="in">
+<h2>Điều phối luồng: không để thợ đứng không, không để khách ngồi không</h2>
+<p class="mut" style="max-width:76ch">Luồng chuẩn là Supporter check lịch, Skinner gội, Stylist cắt. Lúc đông, Supporter nhìn xem ai rảnh trước để đảo bước cho khách được làm sớm. Đảo bước thì luôn hỏi ý khách và báo cho người làm bước sau.</p>
+<div class="lu">
+<div><h4>Luồng chuẩn</h4><div class="wh">Khi Skinner và Stylist đều kịp nhịp</div><div class="st2"><span>Check lịch</span><i>→</i><span>Gội</span><i>→</i><span>Cắt</span></div><div class="say2">"Dạ anh Vinh, em mời anh qua gội, gội xong là bạn Long cắt cho anh luôn ạ."</div><ul><li>Stylist còn khoảng 10 phút mới mời đi gội, để khách gội xong vào cắt ngay</li></ul></div>
+<div><h4>Gội trước để đỡ ngồi chờ</h4><div class="wh">Stylist còn bận, Skinner đang rảnh</div><div class="st2"><span>Check lịch</span><i>→</i><span class="h">Gội, relax trong lúc chờ</span><i>→</i><span>Cắt</span></div><div class="say2">"Anh Hùng ơi, anh Tuấn còn khoảng 15 phút, em mời anh đi gội trước cho thư giãn, gội xong là vừa tới anh ạ."</div><ul><li>Gội xong mà thợ chưa rảnh thì Skinner massage thêm, không đưa khách ra ghế ngồi không</li></ul></div>
+<div><h4>Cắt trước, gội sau</h4><div class="wh">Stylist đang rảnh, Skinner bận hết</div><div class="st2"><span>Check lịch</span><i>→</i><span class="h">Cắt</span><i>→</i><span>Gội sạch tóc con, sấy lại</span></div><div class="say2">"Anh Vinh ơi, bạn Long đang rảnh mà các bạn gội đang kín. Anh cắt trước luôn nhé, cắt xong em mời anh gội sạch tóc con, anh đỡ phải đợi ạ."</div><ul><li>Khách muốn gội trước thì làm theo ý khách, báo con số</li><li>Không đảo với uốn, nhuộm, hoặc khách đã đặt riêng Skinner</li><li>Skinner nhận ngay khách đã cắt xong, không để chờ gội quá 5 phút</li></ul></div>
+</div>
+<h2 style="margin-top:28px">Ai ra mặt: 4 người, mỗi người một lúc</h2>
+<p class="mut" style="max-width:76ch">Khách dịu đi nhiều khi chính người mình đặt ra nói một câu. Stylist, Skinner chỉ cần 1–2 câu có con số, gọi tên khách đang chờ và cả tên khách mình đang làm, để cả hai cùng thấy mình được làm kỹ. Nói xong quay lại làm tiếp. Không bỏ khách đang làm quá 30 giây, không tự hứa đổi thứ tự hay bù đắp.</p>
+<div class="scroll" style="margin-top:14px"><table class="cmp stack">
+<thead><tr><th></th><th>Khi nào ra mặt</th><th>Câu mẫu</th></tr></thead>
+<tbody>
+<tr><td>Supporter</td><td>Luôn luôn. Người đầu tiên và người cập nhật đều đặn</td><td>"Dạ anh chờ khoảng 15 phút, trước anh còn 3 khách. Chưa tới 15 phút em quay lại báo anh ạ."</td></tr>
+<tr><td>Stylist được đặt</td><td>Khách quen đang chờ mình. Mình đang trễ lịch. Khách hỏi dịch vụ cần thợ chuyên</td><td>"Anh Hùng ơi, anh đợi em 10 phút nhé. Em đang cắt cho anh Quang, làm thật kỹ để anh em mình có đầu đẹp chơi Tết, xong là tới anh liền."</td></tr>
+<tr><td>Skinner</td><td>Mời gội trước. Gội xong mà thợ chưa rảnh. Khách đã đặt riêng mình mà mình đang bận</td><td>"Anh Hùng ơi, anh Tuấn đang hoàn thiện cho anh Quang, chừng 3 phút nữa. Em massage thêm vai gáy cho anh nhé, lát lên ghế cho thật thư thái."</td></tr>
+<tr><td>SM</td><td>Chờ trên 20 phút, khách bực, lỗi phía salon, hoặc phải đổi thứ tự, bù đắp</td><td>"Dạ em là quản lý ở đây ạ. Lỗi này là của bên em, em xin lỗi anh. Em xếp anh vào ghế tiếp theo luôn ạ."</td></tr>
 </tbody></table></div>
 </div></div>
 <div class="band"><div class="in">
 <div class="filters" id="flt" role="group" aria-label="Lọc nhóm tình huống"></div>
 <div id="cases"></div>
-<p class="note">Tên khách và tên thợ trong câu mẫu là ví dụ minh họa. Ngưỡng thời gian và mức bù đắp đang là đề xuất, chờ chốt (xem tab Dự án).</p>
+<p class="note">Tên khách và tên thợ trong câu mẫu là ví dụ minh họa.</p>
 </div></div>
 </section>
 
@@ -462,22 +492,23 @@ details.case[open] .arr{transform:rotate(90deg)}
 <section class="tab" id="dao-tao">
 <div class="band alt"><div class="in">
 <h2>Bản đồ 1 trang</h2>
-<p class="mut" style="margin-top:-6px">Nhìn một lần là thấy toàn bộ bài học. Người đã vững kỹ năng chỉ cần trang này; ai muốn học kỹ thì xem slide chi tiết bên dưới.</p>
-<div class="mapbar"><button type="button" id="pm">In bản đồ (A4 ngang)</button><a href="#slide-chi-tiet" id="toDeck">Xem slide chi tiết ↓</a></div>
+<p class="mut" style="margin-top:-6px">Anh em xem bản đồ này trước: nhìn một lần là nắm ngay toàn bộ cách giao tiếp khi khách phải chờ, từ câu chào ở cửa đến lúc tiễn khách. Ngay bên dưới là bộ slide chi tiết, để anh em học kỹ từng phần hoặc dùng luôn cho buổi đào tạo, họp đầu ca tại salon nhé.</p>
+<div class="mapbar"><a class="dl" href="files/ban-do.pdf" target="_blank" rel="noopener" data-f="Bản đồ 1 trang - Giao tiếp khi khách chờ.pdf">Tải bản đồ (PDF, A4 ngang)</a><a href="#dao-tao" id="toDeck" role="button">Xem slide chi tiết ↓</a></div>
 <div class="map" id="map">
 <div class="mh"><div><div class="k">Giao tiếp khi khách chờ · Supporter · SM · GĐKV</div><div class="tt">Khách chờ mà vẫn <em>dễ chịu</em></div></div>
 <div class="tr"><b>Khách không ghét chờ. Khách ghét chờ mà không biết bao lâu, không ai hỏi han, và thấy mình bị đối xử bất công.</b><span>Chờ thì khó tránh. Cảm giác của khách trong lúc chờ là do mình quyết định.</span></div></div>
 <div class="ms"><div class="mt"><span class="no">1</span><h3>Hành trình khách chờ · khung 5C</h3><span>Trên: khách đang nghĩ gì · Giữa: mình làm gì · Dưới: câu mẫu</span></div>
-<div class="jr"><div class="col"><div class="q"><i>Khách nghĩ · cần <b>Được nhìn thấy</b></i>"Có ai thấy mình không?"</div><div class="st"><img src="img/supporter.jpg" alt="" style="object-position:center 25%" loading="lazy"><div class="b"><span class="c">C1</span><span class="h">Chào ngay</span><span class="d">Trong 10 giây, kể cả khi đang bận tay</span><span class="tm">⏱ 0–10 giây</span></div></div><div class="say">"Em chào anh, anh ngồi chờ em một chút, em ra ngay ạ!"</div></div><div class="col"><div class="q"><i>Khách nghĩ · cần <b>Được biết</b></i>"Bao lâu nữa? Mình thứ mấy?"</div><div class="st"><img src="img/hoi-khach.jpg" alt="" style="object-position:center 70%" loading="lazy"><div class="b"><span class="c">C2</span><span class="h">Con số</span><span class="d"><b>Bao lâu + Vì sao + Thứ mấy + Khi nào báo lại</b>. Báo dư 3–5 phút</span><span class="tm">⏱ phút đầu tiên</span></div></div><div class="say">"Khoảng 15 phút ạ, trước anh có 3 khách. Trước khi hết 15 phút em báo lại anh."</div></div><div class="col"><div class="q"><i>Khách nghĩ · cần <b>Được tự quyết</b></i>"Mình có lựa chọn nào không?"</div><div class="st"><img src="img/salon-dong.jpg" alt="" style="object-position:center 40%" loading="lazy"><div class="b"><span class="c">C3</span><span class="h">Chọn</span><span class="d">2–3 phương án: chờ thợ quen · thợ cùng bậc làm ngay · đặt khung khác · đi rồi quay lại</span><span class="tm">⏱ ngay sau con số</span></div></div><div class="say">"Anh muốn chờ anh Tuấn, hay bạn Long cùng bậc làm ngay ạ? Anh chọn thế nào em sắp xếp thế ấy."</div></div><div class="col"><div class="q"><i>Khách nghĩ · cần <b>Được quan tâm, công bằng</b></i>"Họ quên mình rồi à? Sao người kia được trước?"</div><div class="st"><img src="img/khu-cho.jpg" alt="" style="object-position:center 60%" loading="lazy"><div class="b"><span class="c">C4</span><span class="h">Chăm</span><span class="d">Nước, chỗ ngồi. Quay lại <b>trước</b> mốc đã hứa. Giải thích thứ tự khi khách thắc mắc</span><span class="tm">⏱ 5' · 10' · trước mốc</span></div></div><div class="say">"Dạ em báo anh: còn khoảng 3 phút nữa ạ."</div></div><div class="col"><div class="q"><i>Khách nghĩ · cần <b>Được trân trọng</b></i>"Chờ thế có đáng không?"</div><div class="st"><img src="img/chao-khach.jpg" alt="" style="object-position:center 30%" loading="lazy"><div class="b"><span class="c">C5</span><span class="h">Cảm ơn</span><span class="d">Lúc mời lên ghế và lúc tiễn. Gợi ý đặt lịch chỉ nói lúc tiễn</span><span class="tm">⏱ lên ghế · lúc tiễn</span></div></div><div class="say">"Em cảm ơn anh đã chờ ạ. Lần sau anh đặt lịch trước để em giữ khung đẹp cho anh nhé."</div></div></div>
+<div class="jr"><div class="col"><div class="q"><i>Khách nghĩ · cần <b>Được nhìn thấy</b></i>"Có ai thấy mình không?"</div><div class="st"><img src="img/mo-cua-don.jpg" alt="" style="object-position:center" loading="lazy"><div class="b"><span class="c">C1</span><span class="h">Chào ngay</span><span class="d">Trong 10 giây, kể cả khi đang bận tay</span><span class="tm">⏱ 0–10 giây</span></div></div><div class="say">"Em chào anh, anh ngồi chờ em một chút, em ra ngay ạ!"</div></div><div class="col"><div class="q"><i>Khách nghĩ · cần <b>Được biết</b></i>"Bao lâu nữa? Mình thứ mấy?"</div><div class="st"><img src="img/check-in.jpg" alt="" style="object-position:center" loading="lazy"><div class="b"><span class="c">C2</span><span class="h">Con số</span><span class="d"><b>Bao lâu + Vì sao + Thứ mấy + Khi nào báo lại</b>. Báo dư 3–5 phút</span><span class="tm">⏱ phút đầu tiên</span></div></div><div class="say">"Khoảng 15 phút ạ, trước anh có 3 khách. Chưa tới 15 phút em quay lại báo anh."</div></div><div class="col"><div class="q"><i>Khách nghĩ · cần <b>Được tự quyết</b></i>"Mình có lựa chọn nào không?"</div><div class="st"><img src="img/tu-van.jpg" alt="" style="object-position:center" loading="lazy"><div class="b"><span class="c">C3</span><span class="h">Chọn</span><span class="d">2–3 phương án: chờ thợ quen · thợ cùng bậc làm ngay · đặt khung khác · đi rồi quay lại</span><span class="tm">⏱ ngay sau con số</span></div></div><div class="say">"Anh muốn đợi anh Tuấn, hay để bạn Long làm luôn cho anh ạ? Anh chọn sao em xếp vậy."</div></div><div class="col"><div class="q"><i>Khách nghĩ · cần <b>Được quan tâm, công bằng</b></i>"Họ quên mình rồi à? Sao người kia được trước?"</div><div class="st"><img src="img/cham-khach.jpg" alt="" style="object-position:center" loading="lazy"><div class="b"><span class="c">C4</span><span class="h">Chăm</span><span class="d">Nước, chỗ ngồi. Quay lại <b>trước</b> mốc đã hứa. Giải thích thứ tự khi khách thắc mắc</span><span class="tm">⏱ 5' · 10' · trước mốc</span></div></div><div class="say">"Dạ còn khoảng 3 phút nữa là tới anh rồi ạ."</div></div><div class="col"><div class="q"><i>Khách nghĩ · cần <b>Được trân trọng</b></i>"Chờ thế có đáng không?"</div><div class="st"><img src="img/tien-khach.jpg" alt="" style="object-position:center" loading="lazy"><div class="b"><span class="c">C5</span><span class="h">Cảm ơn</span><span class="d">Lúc mời lên ghế và lúc tiễn. Gợi ý đặt lịch chỉ nói lúc tiễn</span><span class="tm">⏱ lên ghế · lúc tiễn</span></div></div><div class="say">"Em cảm ơn anh đã chịu khó đợi ạ. Lần sau anh đặt lịch trước, em giữ giờ đẹp cho anh khỏi phải chờ nhé."</div></div></div>
 <div class="ax"><span>Khách bước vào</span><span class="ln"></span><span>Khách lên ghế · ra về</span></div></div>
 <div class="two">
-<div class="ms"><div class="mt"><span class="no">2</span><h3>Ai xử lý, ở mức nào</h3><span>Ngưỡng đề xuất, chờ chốt</span></div>
+<div class="ms"><div class="mt"><span class="no">2</span><h3>Ai xử lý, ở mức nào</h3></div>
 <div class="esc2"><div style="background:#18794e"><b>≤ 10 phút</b>Supporter tự xử lý theo 5C</div><div style="background:#c98a12"><b>10–20 phút</b>Báo SM · cập nhật khách 5 phút/lần</div><div style="background:#c2410c"><b>&gt; 20 phút</b>hoặc khách bực, hoặc lỗi salon: SM ra gặp trong 2 phút</div></div>
-<div class="rl"><div><h4>Supporter<span>Báo tin và chăm sóc · tuyến đầu</span></h4><ul><li>Chào, báo con số, đưa lựa chọn chuẩn</li><li>Quay lại trước mốc đã hứa</li><li class="x">Không tự hứa bù đắp, đổi thứ tự</li><li class="x">Không đổ lỗi cho thợ, cho khách</li></ul><div class="say">Vượt quyền: "Em xin phép mời quản lý ra trao đổi với anh ngay ạ."</div></div>
-<div class="s"><h4>SM<span>Chịu trách nhiệm và quyết định</span></h4><ul><li>Nhìn trước 30 phút, điều phối thợ</li><li>Xưng danh: "Em là quản lý salon"</li><li>Nhận "lỗi của salon", cam kết cụ thể</li><li>Giao việc cho đội: rõ người, rõ giờ</li></ul><div class="say">"Đó là lỗi của salon, em xin lỗi anh. Em đã xếp anh vào ghế tiếp theo ạ."</div></div></div></div>
-<div class="ms"><div class="mt"><span class="no">3</span><h3>16 tình huống · 7 nhóm · 1 điều cần nhớ</h3></div><div class="gp"><div class="t"><b>Cao điểm Tết<small>T1</small></b><span>Nói thật 30–60 phút, cả salon cùng một con số. Lưu số, gọi khách trước 10 phút để quay lại.</span></div><div class=""><b>Có đặt lịch, đến muộn<small>A1–A2</small></b><span>Không nhắc chuyện muộn. "Lịch của anh em vẫn giữ." Có con số và lựa chọn thợ.</span></div><div class=""><b>Chưa đặt lịch<small>B1–B2</small></b><span>Không trách "không đặt lịch". Con số + chờ thợ quen / thợ cùng bậc / lưu số gọi lại.</span></div><div class=""><b>Lỗi phía salon<small>C1–C3</small></b><span>Báo sớm, nhận lỗi. SM ra mặt ngay. Chỉ SM quyết bù đắp.</span></div><div class=""><b>Chờ giữa hành trình<small>D1</small></b><span>Không để khách ngồi không. Báo bước tiếp theo và còn mấy phút.</span></div><div class=""><b>Khách đặc thù<small>E1–E5</small></b><span>Vội: nói thật có kịp không. Nhóm: hỏi muốn làm cùng lúc hay lần lượt. Đến sớm: giữ đúng giờ hẹn. Thấy bất công: giải thích thứ tự. UND giờ đông: hẹn khung vắng.</span></div><div class="t"><b>Leo thang & phục hồi<small>F1–F2</small></b><span>Nghe hết → nhắc lại ý khách → xin lỗi → phương án. Supporter mời SM, không tranh luận.</span></div></div></div>
+<div class="lu2"><b>Điều phối luồng</b><span>Chuẩn: check lịch → gội → cắt</span><span>Stylist bận, Skinner rảnh → <em>gội trước</em></span><span>Stylist rảnh, Skinner kín → <em>cắt trước, gội sau</em> (hỏi ý khách)</span></div>
+<div class="rl"><div><h4>Supporter<span>Báo tin và chăm sóc · tuyến đầu</span></h4><ul><li>Chào, báo con số, đưa lựa chọn chuẩn</li><li>Quay lại trước mốc đã hứa</li><li class="x">Không tự hứa bù đắp, đổi thứ tự</li><li class="x">Không đổ lỗi cho thợ, cho khách</li></ul><div class="say">Vượt quyền: "Dạ để em mời quản lý ra gặp anh ngay ạ."</div></div>
+<div class="s"><h4>SM<span>Chịu trách nhiệm và quyết định</span></h4><ul><li>Nhìn trước 30 phút, điều phối thợ</li><li>Xưng danh: "Em là quản lý ở đây"</li><li>Nhận "lỗi là của bên em", cam kết cụ thể</li><li>Giao việc cho đội: rõ người, rõ giờ</li></ul><div class="p2"><b>Stylist, Skinner được đặt:</b> gọi tên khách, nói 1 câu có con số khi khách đang chờ mình</div><div class="say">"Lỗi này là của bên em, em xin lỗi anh. Em xếp anh vào ghế tiếp theo luôn ạ."</div></div></div></div>
+<div class="ms"><div class="mt"><span class="no">3</span><h3>20 tình huống · 7 nhóm · 1 điều cần nhớ</h3></div><div class="gp"><div class="t"><b>Cao điểm Tết<small>T1</small></b><span>Nói thật 30–60 phút, cả salon cùng một con số. Lưu số, gọi khách trước 10 phút để quay lại.</span></div><div class=""><b>Có đặt lịch, đến muộn<small>A1–A2</small></b><span>Không nhắc chuyện muộn. "Lịch của anh em vẫn giữ." Có con số và lựa chọn thợ.</span></div><div class=""><b>Chưa đặt lịch<small>B1–B2</small></b><span>Không trách "không đặt lịch". Con số + chờ thợ quen / thợ cùng bậc / lưu số gọi lại.</span></div><div class=""><b>Lỗi & giới hạn phía salon<small>C1–C6</small></b><span>Báo sớm, nhận lỗi, chỉ SM quyết bù đắp. Ít thợ: báo theo số thợ đang làm, không theo số ghế. Thợ rảnh chưa đủ năng lực: không xếp để giữ khách. Hết ghế chờ: giữ lượt từ xa, gọi trước 10 phút.</span></div><div class=""><b>Chờ giữa hành trình<small>D1–D2</small></b><span>Không để khách ngồi không. Stylist rảnh, Skinner kín: hỏi khách cắt trước, gội sau.</span></div><div class=""><b>Khách đặc thù<small>E1–E5</small></b><span>Vội: nói thật có kịp không. Nhóm: hỏi muốn làm cùng lúc hay lần lượt. Đến sớm: giữ đúng giờ hẹn. Thấy bất công: giải thích thứ tự. UND giờ đông: hẹn khung vắng.</span></div><div class="t"><b>Leo thang & phục hồi<small>F1–F2</small></b><span>Nghe hết → nhắc lại ý khách → xin lỗi → phương án. Supporter mời SM, không tranh luận.</span></div></div></div>
 </div>
-<div class="ms"><div class="mt"><span class="no">4</span><h3>5 câu cấm nói → nói thay bằng</h3></div><div class="bn"><div><s>"Anh đến muộn nên phải chờ thôi."</s><span>"Anh đến rồi ạ! Lịch của anh em vẫn giữ."</span></div><div><s>"Anh không đặt lịch thì chịu khó."</s><span>"Em có 3 cách cho anh ạ…"</span></div><div><s>"Chút xíu nữa thôi anh."</s><span>"Khoảng 15 phút, anh là người thứ 4."</span></div><div><s>"Tại bạn kia làm lâu."</s><span>"Lịch đang trễ 10 phút, em xin lỗi anh."</span></div><div><s>"Em làm đúng quy trình rồi."</s><span>"Em hiểu anh không vui, em xin lỗi anh."</span></div></div></div>
+<div class="ms"><div class="mt"><span class="no">4</span><h3>5 câu cấm nói → nói thay bằng</h3></div><div class="bn"><div><s>"Anh đến muộn nên phải chờ thôi."</s><span>"Anh đến rồi ạ! Lịch của anh em vẫn giữ."</span></div><div><s>"Anh không đặt lịch thì chịu khó."</s><span>"Em có 3 cách cho anh ạ…"</span></div><div><s>"Chút xíu nữa thôi anh."</s><span>"Khoảng 15 phút, anh là người thứ 4."</span></div><div><s>"Tại bạn kia làm lâu."</s><span>"Bên em đang trễ 10 phút, em xin lỗi anh."</span></div><div><s>"Em làm đúng quy trình rồi."</s><span>"Em hiểu anh không vui, em xin lỗi anh."</span></div></div></div>
 <div class="mf"><b>Sau buổi học:</b><span>✓ Test 10 câu, đạt ≥ 8</span><span>✓ Thẻ 5C dán tại quầy check-in</span><span>✓ Nhắc 5C trong họp đầu ca 3 ngày</span><span>✓ GĐKV, SM quan sát bằng checklist 2 tuần</span><span class="lg">30Shine · Đào tạo Vận hành</span></div>
 </div>
 </div></div>
@@ -487,6 +518,7 @@ details.case[open] .arr{transform:rotate(90deg)}
 <button id="pv" class="o" aria-label="Slide trước">← Trước</button>
 <button id="nx" aria-label="Slide sau">Sau →</button>
 <button id="fs" class="o">Toàn màn hình</button>
+<a class="dl o" href="files/slide.pdf" target="_blank" rel="noopener" data-f="Slide - Giao tiếp khi khách chờ.pdf">Tải slide (PDF, 26 trang)</a>
 <span class="cnt" id="cnt">1 / 1</span>
 </div>
 <div class="deck" id="deck" tabindex="0" aria-label="Slide đào tạo, dùng phím mũi tên để chuyển"></div>
@@ -504,7 +536,7 @@ details.case[open] .arr{transform:rotate(90deg)}
 <div class="g g3">
 <div class="pan"><h3>Người dẫn</h3><ul class="c"><li>1 trainer chính và 1 SM giỏi xử lý tình huống chia sẻ case thật</li><li>Mỗi phòng breakout có 1 GĐKV làm quan sát viên</li></ul></div>
 <div class="pan"><h3>Học viên mang theo</h3><ul class="c"><li>Một lần gần nhất khách phải chờ lâu ở salon mình: chuyện gì đã xảy ra, mình đã nói gì</li><li>Điện thoại để làm bài test ngay cuối buổi</li></ul></div>
-<div class="pan"><h3>Sau buổi học</h3><ul class="c"><li>Thẻ 5C 1 trang in dán tại quầy check-in</li><li>SM nhắc lại 5C trong họp đầu ca 3 ngày liên tiếp</li><li>GĐKV quan sát bằng checklist trong tuần 28/12–03/01</li></ul></div>
+<div class="pan"><h3>Sau buổi học</h3><ul class="c"><li>Thẻ 5C 1 trang in dán tại quầy check-in</li><li>SM nhắc lại 5C trong họp đầu ca 3 ngày liên tiếp</li><li>GĐKV, SM quan sát bằng checklist từ 01/01 – 10/01</li></ul></div>
 </div>
 </div>
 </div></div>
@@ -539,184 +571,216 @@ const LV=[
 ['Cấp 1 · Tham gia','100% SM, Supporter, GĐKV tham gia đủ 90 phút','Điểm danh trên nền tảng học online, đối chiếu với DSNS'],
 ['Cấp 2 · Hiểu bài','100% hoàn thành bài test trong 48 giờ, ≥ 90% đạt từ 8/10 câu ngay lần đầu','Chưa đạt thì xem lại slide và làm lại. Đạt mới được tính hoàn thành'],
 ['Cấp 3 · Hành vi','≥ 90% lượt quan sát đạt đủ 5C','GĐKV/SM quan sát bằng checklist Lark, mỗi salon ít nhất 3 lượt trong 2 tuần sau đào tạo'],
-['Cấp 4 · Kết quả','Giảm phàn nàn "chờ lâu", giảm số case leo thang, khách không bỏ về khi chờ','So 4 tuần trước với 4 tuần sau, theo salon và GĐKV. Cần chốt nguồn dữ liệu'],
+['Cấp 4 · Kết quả','Giảm phàn nàn "chờ lâu", giảm số case leo thang, khách không bỏ về khi chờ','So 4 tuần trước với 4 tuần sau, theo salon và GĐKV.'],
 ];
 $('#lv').innerHTML=LV.map(x=>`<div class="r"><b>${x[0]}</b><span class="t">${x[1]}</span><span class="sm">${x[2]}</span></div>`).join('');
 
 const PLAN=[
-['15 – 18/12','Chốt nội dung: ngưỡng giữ lịch, ngưỡng leo thang, danh mục bù đắp. Duyệt bộ 15 tình huống'],
-['19 – 21/12','Hoàn thiện slide, bài test (import ngân hàng câu hỏi), thẻ 5C, checklist quan sát Lark. Gửi thông báo và lịch học'],
-['22 – 23/12','Đào tạo online 2 ca × 90 phút. Làm bài test ngay cuối buổi, hạn chót 48 giờ'],
-['24 – 27/12','Học bù cho người vắng và chưa đạt. In và dán thẻ 5C tại 56 salon'],
-['28/12 – 10/01','Quan sát hành vi bằng checklist, SM kèm cặp tại chỗ. GĐKV báo cáo tỷ lệ đạt 5C trong BC kinh doanh tuần'],
-['02/01 – 04/02','Áp dụng trong cao điểm Tết, theo dõi phàn nàn và leo thang hằng tuần'],
-['Tuần 09/02','Đánh giá cấp 4: so trước và sau, chọn salon làm tốt để chia sẻ cách làm'],
+['15 – 16/12','Trao đổi nội dung: lắng nghe SM, GĐKV về thông tin thực tế, hướng tiếp cận và cách xử lý'],
+['17 – 18/12','Hoàn thiện slide, bài test (import ngân hàng câu hỏi), thẻ 5C, checklist quan sát Lark'],
+['19 – 20/12','Gửi DCEO và GĐVH góp ý, duyệt nội dung'],
+['21/12','Hoàn thiện tài liệu, gửi thông báo và lịch học'],
+['22 – 27/12','Đào tạo online 2 ca × 90 phút. Làm bài test ngay cuối buổi, hạn chót 48 giờ'],
+['28 – 31/12','Học bù cho người vắng và chưa đạt'],
+['01/01 – 10/01','Quan sát hành vi bằng checklist, SM kèm cặp tại chỗ. Cải tiến tài liệu và tái đào tạo (nếu cần)'],
+['15/01 – 04/02','Áp dụng trong cao điểm Tết, theo dõi phàn nàn và leo thang hằng tuần'],
 ];
 $('#plan').innerHTML=PLAN.map(x=>`<div class="r"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
 
 /* ---------- Cases ---------- */
-const G={T:'Cao điểm Tết',A:'Khách có đặt lịch',B:'Khách chưa đặt lịch',C:'Lỗi phía salon',D:'Chờ giữa hành trình',E:'Khách đặc thù',F:'Leo thang & phục hồi'};
+const G={T:'Cao điểm Tết',A:'Khách có đặt lịch',B:'Khách chưa đặt lịch',C:'Lỗi & giới hạn phía salon',D:'Chờ giữa hành trình',E:'Khách đặc thù',F:'Leo thang & phục hồi'};
 const C=[
-{id:'T1',g:'T',n:1,t:'Tết đông: khách đến và chắc chắn phải chờ 30 phút đến 1 tiếng',s:'28 Tết, 18h. Mọi thợ kín lịch, khu chờ 8 người, khách vãng lai mới đến. Dự kiến chờ 50 phút.',
+{id:'T1',dp:"Bật chế độ giờ cao điểm cả ca. Skinner rảnh thì mời khách sắp tới lượt đi gội trước. Stylist rảnh mà Skinner kín thì mời cắt trước, gội sau. Khách hẹn quay lại thì gọi lúc Stylist còn 10 phút, tới nơi đi gội luôn.",ra:[["Stylist được đặt", "Khi khách đặt mình đang ngồi ở khu chờ", "\"Anh Hùng ơi, em thấy anh rồi nhé! Em đang cắt cho anh Quang, còn một anh nữa là tới anh, khoảng 25 phút. Tết rồi em cắt kỹ từng anh, để anh em mình ai cũng có đầu đẹp chơi Tết ạ.\""], ["Skinner", "Khi mời khách đi gội trước", "\"Anh Hùng ơi, em mời anh qua gội trước cho thư giãn, gội xong là vừa tới lượt anh Tuấn cắt cho anh ạ.\""]],g:'T',n:1,t:'Tết đông: khách đến và chắc chắn phải chờ 30 phút đến 1 tiếng',s:'28 Tết, 18h. Mọi thợ kín lịch, khu chờ 8 người, khách vãng lai mới đến. Dự kiến chờ 50 phút.',
 tam:'Khách biết Tết thì đông nhưng không nghĩ phải chờ lâu như vậy. Muốn cắt cho kịp Tết, đang có nhiều việc khác phải lo nên rất tiếc thời gian. Cần biết sự thật ngay từ cửa để tự quyết, không bị "giữ chân" rồi mới biết.',
 y:'Thấy salon thật thà và tôn trọng thời gian của mình. Hoặc yên tâm đi lo việc khác rồi quay lại đúng giờ, hoặc ở lại chờ một cách thoải mái. Dù về hay ở, khách vẫn thiện cảm và quay lại.',
 x:'Được bảo "khoảng 15 phút" rồi ngồi gần 1 tiếng thì thấy bị lừa: giận, bỏ về giữa chừng, kể lại với người khác, có khi không quay lại cả năm.',
 m:'Được nói thật con số lớn ngay từ đầu, xin lỗi vì phải chờ dù là mùa Tết, có lựa chọn không phải ngồi chờ, và được cập nhật thường xuyên nếu ở lại.',
 sup:['Chào ngay ở cửa. Báo thật con số trước khi khách ngồi xuống: "khoảng 50 phút", không làm tròn xuống','Đưa lựa chọn theo thứ tự có lợi cho khách: (1) đặt giờ quay lại, salon gọi/nhắn trước 10 phút; (2) đặt khung khác trong những ngày tới (đặt giúp ngay, gợi ý khung sáng sớm ít người); (3) ngồi chờ tại salon','Khách đi rồi quay lại: lưu tên và số, ghi giờ quay lại, gọi/nhắn đúng hẹn. Khi khách quay lại thì phục vụ đúng thứ tự đã hứa','Khách ở lại: chỗ ngồi, nước, gợi ý chọn kiểu tóc trước. Cập nhật mỗi 10–15 phút, báo lùi ngay nếu có thay đổi','Bắt đầu phục vụ: cảm ơn khách đã chờ. Tiễn: gợi ý đặt lịch trước cho lần sau'],
 sm:['Từ đầu ca, ước thời gian chờ theo lịch và số khách vãng lai. Thống nhất một con số cho cả salon, cập nhật mỗi 30 phút để Supporter báo cùng một số','Viết sẵn câu mẫu và tin nhắn gọi khách quay lại cho Supporter dùng chung','Ưu tiên khách đặt lịch đúng giờ. Bật chế độ giờ cao điểm: Skinner gội trước, rút ngắn thời gian giữa các khách, điều người hỗ trợ quầy','Đặt bảng thông tin ở cửa/khu chờ: thời gian chờ hiện tại, khuyến khích đặt lịch. Đi một vòng khu chờ mỗi 30 phút'],
-ok:'"Dạ em chào anh, chúc anh năm mới sắp tới nhiều sức khỏe ạ! Em nói thật để anh chủ động: hôm nay salon rất đông, anh sẽ phải chờ khoảng 50 phút, em xin lỗi anh ạ. Nếu anh có việc, em lưu số và gọi anh trước 10 phút để anh quay lại là vào luôn. Hoặc em đặt cho anh khung 8h30 sáng mai, lúc đó vắng hơn. Còn nếu anh muốn ngồi chờ, em mời anh nước và cứ 15 phút em báo lại anh ạ."',
-no:'"Dạ tầm 15–20 phút thôi anh" (nói giảm để giữ khách). Hoặc "Tết mà anh, đâu cũng đông vậy".',
-smw:'Đầu ca chốt con số chờ chung. Cứ 30 phút đi một vòng khu chờ. Ra ngay khi có khách chờ quá con số đã báo.',sms:'"Dạ em là quản lý salon. Hôm nay salon đông hơn dự kiến, để anh chờ lâu em xin lỗi anh. Em đã xếp anh vào lượt bạn Long, khoảng 15 phút nữa. Có thay đổi gì em sẽ trực tiếp báo anh ạ."',smt:'"Cả salon báo khách cùng một con số: hiện chờ khoảng 50 phút, 30 phút nữa anh/chị cập nhật lại. Không ai báo thấp hơn. Khách nào chờ quá số đã báo thì gọi anh/chị ngay."'},
-{id:'A1',g:'A',t:'Đặt lịch, không chọn thợ, đến muộn nên phải chờ',s:'Khách đặt 17h00, đến 17h20. Các thợ đều đang có khách.',
+ok:'"Dạ em chào anh! Hôm nay đông quá anh ạ, em nói thật là anh phải chờ khoảng 50 phút, em xin lỗi anh. Anh có việc thì cứ đi, em lưu số, còn 10 phút là em gọi anh quay lại vào luôn. Hoặc em đặt cho anh 8 rưỡi sáng mai, giờ đó vắng hơn. Còn anh muốn ngồi đây thì em lấy nước cho anh, cứ 15 phút em báo anh một lần ạ."',
+no:'"Tầm 15–20 phút thôi anh." (nói giảm cho khách ở lại). Hoặc "Tết mà anh, chỗ nào chả đông."',
+smw:'Đầu ca chốt con số chờ chung. Cứ 30 phút đi một vòng khu chờ. Ra ngay khi có khách chờ quá con số đã báo.',sms:'"Dạ em chào anh, em là quản lý ở đây ạ. Hôm nay đông quá, để anh chờ lâu em xin lỗi anh. Em xếp anh vào bạn Long rồi, khoảng 15 phút nữa là tới anh. Có gì thay đổi em ra báo anh luôn ạ."',smt:'"Cả salon báo khách một con số thôi nhé: hiện đang chờ khoảng 50 phút, nửa tiếng nữa mình cập nhật lại. Không ai báo ít hơn. Khách nào chờ quá số đã báo thì gọi mình ngay."'},
+{id:'A1',dp:"Long còn khoảng 10 phút: Skinner rảnh thì mời gội trước, gội xong vừa tới lượt. Có Stylist khác rảnh ngay mà Skinner kín thì hỏi khách cắt trước, gội sau.",ra:[["Stylist (Long)", "Khi sắp xong khách trước", "\"Anh Minh ơi, anh đợi em 10 phút nhé. Em đang hoàn thiện cho anh Quang, xong là tới anh liền ạ.\""]],g:'A',t:'Đặt lịch, không chọn thợ, đến muộn nên phải chờ',s:'Khách đặt 17h00, đến 17h20. Các thợ đều đang có khách.',
 tam:'Biết mình đến muộn nên hơi ngại, lo "có bị hủy lịch không". Vẫn nghĩ "mình có đặt thì được ưu tiên". Cần không bị trách, biết lịch còn hay không và phải chờ bao lâu.',
 y:'Nhẹ nhõm, thấy salon dễ chịu, sẵn sàng chờ thêm một chút.',
 x:'Bị nhắc lỗi thì xấu hổ rồi phản ứng lại: "đặt lịch làm gì". Phải chờ mà không ai nói gì thì nghĩ salon không coi trọng mình.',
 m:'Được đón như mọi khách khác, không bị coi là "người đến muộn". Được xếp vào thợ rảnh sớm nhất.',
 sup:['Chào bằng tên, không nhắc chuyện đến muộn','Tra lịch, xếp vào thợ rảnh sớm nhất','Báo con số và thứ tự: "anh là người tiếp theo"','Mời nước, chỗ ngồi, gợi ý chọn kiểu tóc trước','Quay lại cập nhật trước khi hết thời gian đã hứa'],
 sm:['Xem tải các thợ: nếu có thợ rảnh trong 5 phút thì đẩy khách sang','Giữ nguyên thứ tự cho khách đến đúng giờ, không để khách muộn vào trước khách đúng giờ'],
-ok:'"Dạ em chào anh Minh, anh đến rồi ạ! Lịch của anh em vẫn giữ. Bạn Long sẽ rảnh sớm nhất, khoảng 10 phút nữa, và anh là người tiếp theo ạ. Em mời anh ngồi nghỉ, uống chút nước nhé."',
+ok:'"Dạ em chào anh Minh! Lịch của anh em vẫn giữ nhé. Bạn Long sắp xong cho anh Quang, khoảng 10 phút nữa là tới anh, anh là người tiếp theo ạ. Anh ngồi nghỉ uống chút nước đã nhé."',
 no:'"Anh đến muộn 20 phút rồi nên phải chờ thôi ạ."',
-smw:'Không cần ra mặt nếu khách chờ dưới 10 phút. SM điều phối phía sau. Ra mặt khi khách chờ quá 10 phút.',sms:'"Dạ em chào anh Minh, em là quản lý salon. Em đã xếp anh vào ghế bạn Long ngay sau khách này, khoảng 5 phút nữa ạ."',smt:'"Long ơi, khách đặt 17h đến muộn, em nhận ngay sau khách hiện tại nhé. Khách 17h30 đúng giờ vẫn giữ nguyên thợ."'},
-{id:'A2',g:'A',t:'Đặt lịch, chọn Stylist/Skinner cụ thể, đến muộn nên phải chờ thợ đó',s:'Khách đặt anh Tuấn lúc 17h00, đến 17h20. Anh Tuấn đã nhận khách tiếp theo.',
+smw:'Không cần ra mặt nếu khách chờ dưới 10 phút. SM điều phối phía sau. Ra mặt khi khách chờ quá 10 phút.',sms:'"Dạ em chào anh Minh, em là quản lý ở đây ạ. Bạn Long làm xong cho anh Quang là làm cho anh luôn, chừng 5 phút nữa thôi ạ."',smt:'"Long ơi, khách 5 giờ tới muộn, em nhận ngay sau khách này nhé. Khách 5 rưỡi tới đúng giờ thì vẫn giữ thợ cũ."'},
+{id:'A2',dp:"Chờ anh Tuấn 15 phút: mời gội trước để khách không ngồi không. Khách đặt cả Skinner cụ thể mà Skinner đó đang bận: hỏi khách đợi Skinner đó, hay để Skinner khác gội trước.",ra:[["Stylist (anh Tuấn)", "Ngay khi biết khách quen tới, tranh thủ giữa 2 thao tác", "\"Anh Hùng ơi, anh đợi em 15 phút nhé! Em đang cắt cho anh Quang, làm thật kỹ cho anh Quang có đầu đẹp, tới anh em cũng làm kỹ y vậy. Anh đi gội trước cho thư giãn nha.\""], ["Skinner được đặt", "Khi đang gội cho khách khác", "\"Anh Hùng ơi, anh đợi em 10 phút nhé. Em đang gội cho anh Quang, gội kỹ, massage đủ bài cho anh Quang thư giãn, lát tới anh cũng y như vậy. Còn anh muốn nhanh thì bạn Hà gội cho anh luôn ạ.\""]],g:'A',t:'Đặt lịch, chọn Stylist/Skinner cụ thể, đến muộn nên phải chờ thợ đó',s:'Khách đặt anh Tuấn lúc 17h00, đến 17h20. Anh Tuấn đã nhận khách tiếp theo.',
 tam:'Gắn bó với thợ quen ("chỉ anh này cắt mới ưng"), sợ mất thợ, đồng thời ngại vì đến muộn. Cần vẫn được thợ mình chọn, hoặc được tự quyết đổi thợ.',
 y:'An tâm, thấy sở thích của mình được tôn trọng, chấp nhận chờ vì thấy đáng.',
 x:'Bị xếp thợ khác mà không được hỏi thì mất niềm tin, sợ tóc không như ý. Chờ thợ quen mà không biết bao lâu thì bực.',
 m:'Được hỏi ý kiến và có 2 lựa chọn rõ ràng kèm con số.',
 sup:['Chào, xác nhận "lịch với anh Tuấn em vẫn giữ"','Hỏi xem anh Tuấn đang làm đến bước nào để ước thời gian','Đưa 2 lựa chọn: chờ anh Tuấn (con số), hoặc thợ cùng bậc làm ngay','Khách chọn gì thì làm theo, không thuyết phục ép','Báo anh Tuấn "khách quen của anh đang chờ" để anh Tuấn ra chào 10 giây'],
 sm:['Sắp xếp thứ tự của anh Tuấn sao cho không làm trễ khách đúng giờ sau','Nhắc Stylist/Skinner ra chào khách quen: chỉ cần được thợ nhìn thấy là khách dịu đi rất nhiều','Với Skinner được chỉ định: cân nhắc cho Skinner khác gội trước nếu khách đồng ý'],
-ok:'"Dạ anh Hùng, anh Tuấn đang làm cho một khách, khoảng 15 phút nữa xong ạ. Anh muốn chờ anh Tuấn, hay em xếp bạn Long cùng bậc tay nghề làm cho anh ngay bây giờ ạ? Anh chọn thế nào em sắp xếp thế ấy."',
-no:'"Anh muộn nên mất lượt anh Tuấn rồi, anh cắt bạn khác nhé." Hoặc tự xếp thợ khác mà không hỏi.',
-smw:'Khi khách chọn chờ thợ quen hơn 15 phút, hoặc khi việc xếp lại ảnh hưởng tới khách khác.',sms:'"Dạ anh Hùng, em là quản lý salon. Em biết anh quen tay anh Tuấn nên em đã xếp anh Tuấn làm cho anh ngay sau khách này, khoảng 15 phút. Em mời anh đi gội trước để anh đỡ mất thời gian ạ."',smt:'"Tuấn ơi, khách quen anh Hùng đang chờ, em ra chào anh ấy 10 giây nhé. Xong khách này em nhận anh Hùng. Khách 17h30 không chọn thợ thì chuyển sang Long."'},
-{id:'B1',g:'B',t:'Chưa đặt lịch, muốn chọn thợ cụ thể nhưng thợ đó đang kín',s:'Khách vãng lai hỏi "anh Tuấn có rảnh không". Anh Tuấn kín lịch đến 16h30.',
+ok:'"Dạ anh Hùng, anh Tuấn đang cắt cho anh Quang, khoảng 15 phút nữa xong ạ. Anh muốn đợi anh Tuấn, hay để bạn Long làm luôn cho anh? Bạn Long tay nghề tương đương anh Tuấn ạ. Anh chọn sao em xếp vậy."',
+no:'"Anh tới muộn nên mất lượt anh Tuấn rồi, anh cắt bạn khác nhé." Hoặc tự xếp thợ khác mà không hỏi.',
+smw:'Khi khách chọn chờ thợ quen hơn 15 phút, hoặc khi việc xếp lại ảnh hưởng tới khách khác.',sms:'"Dạ anh Hùng, em là quản lý ở đây ạ. Em biết anh quen tay anh Tuấn, nên em xếp anh Tuấn làm cho anh ngay sau anh Quang, khoảng 15 phút. Giờ em mời anh đi gội trước cho đỡ mất thời gian nhé."',smt:'"Tuấn ơi, anh Hùng khách quen của em đang đợi, em tranh thủ ra chào anh ấy một câu nhé. Xong khách này em làm luôn cho anh Hùng. Khách 5 rưỡi không chọn thợ thì chuyển qua Long."'},
+{id:'B1',dp:"Khách chọn chờ anh Tuấn tới 4 rưỡi: mời gội, relax sát giờ (khoảng 15 phút trước), đừng mời quá sớm rồi để khách ngồi tóc ướt.",ra:[["Stylist (anh Tuấn)", "Khi khách vãng lai chọn chờ mình", "\"Anh Phong ơi, cảm ơn anh đợi em. Em đang làm cho mấy anh đặt trước, 4 rưỡi là tới anh, em làm kỹ cho anh. Anh cứ ngồi nghỉ nhé.\""]],g:'B',t:'Chưa đặt lịch, muốn chọn thợ cụ thể nhưng thợ đó đang kín',s:'Khách vãng lai hỏi "anh Tuấn có rảnh không". Anh Tuấn kín lịch đến 16h30.',
 tam:'Tin thợ quen, có thể không biết thợ đã kín lịch, nghĩ "đến tận nơi là được". Cần biết sự thật sớm, hiểu vì sao khách khác vào trước, và có phương án khác.',
 y:'Hiểu và chấp nhận. Thấy salon minh bạch, công bằng, lần sau tự đặt lịch trước.',
 x:'Thấy người đến sau được làm trước thì cho là bất công và bỏ về. Cảm giác bị lờ đi.',
 m:'Được biết rõ thứ tự và có 3 lựa chọn, trong đó salon đặt lịch giúp luôn.',
 sup:['Chào, nhẹ nhàng hỏi "anh đã đặt lịch trước chưa ạ"','Tra lịch anh Tuấn, báo khung trống gần nhất','Giải thích ngắn: "các anh khác đã đặt trước"','Đưa 3 lựa chọn: chờ anh Tuấn / thợ khác làm ngay / đặt khung khác với anh Tuấn','Nếu khách đặt khung khác thì đặt giúp ngay trên app và nhắc lại giờ'],
 sm:['Không đẩy lùi khách đã đặt lịch để chen khách vãng lai','Có khách đặt mà không đến thì ưu tiên ghép khách này vào khe trống'],
-ok:'"Dạ hôm nay anh Tuấn kín lịch đến 16h30 vì các anh khác đã đặt trước ạ. Em có 3 cách: anh chờ anh Tuấn đến 16h30; hoặc bạn Long làm cho anh ngay; hoặc em đặt luôn khung 18h với anh Tuấn để anh khỏi phải chờ ạ."',
+ok:'"Dạ hôm nay anh Tuấn kín lịch tới 4 rưỡi rồi anh ạ, khách đặt trước hết. Giờ có mấy cách: anh đợi anh Tuấn tới 4 rưỡi; hoặc bạn Long làm cho anh luôn; hoặc em đặt anh Tuấn cho anh lúc 6 giờ tối nay, tới là vào luôn khỏi đợi. Anh thấy sao ạ?"',
 no:'"Anh không đặt lịch thì chịu khó chờ thôi."',
-smw:'Thường không cần. Ra mặt khi khách không đồng ý với thứ tự, hoặc là khách quen lâu năm của salon.',sms:'"Dạ em là quản lý salon. Các anh đặt lịch trước được giữ đúng giờ nên em không đẩy lịch của khách khác được ạ. Em giữ cho anh khung 16h30 với anh Tuấn; nếu có khách hủy sớm hơn, em gọi anh ngay."',smt:'"Supporter để ý giúp anh/chị: khách nào đặt anh Tuấn mà quá 10 phút chưa đến thì báo ngay để ghép khách đang chờ."'},
-{id:'B2',g:'B',t:'Chưa đặt lịch, không chọn ai, salon đông nên phải chờ',s:'Khách vãng lai vào lúc 19h, khu chờ có 4 người.',
+smw:'Thường không cần. Ra mặt khi khách không đồng ý với thứ tự, hoặc là khách quen lâu năm của salon.',sms:'"Dạ em là quản lý ở đây ạ. Mấy anh kia đặt lịch trước rồi nên em không đẩy lịch của họ được, mong anh thông cảm. Em giữ cho anh lúc 4 rưỡi với anh Tuấn, có khách nào hủy sớm hơn là em gọi anh ngay ạ."',smt:'"Supporter để ý giúp mình: khách nào đặt anh Tuấn mà quá 10 phút chưa tới thì báo mình, để ghép khách đang đợi vào."'},
+{id:'B2',dp:"Giờ cao điểm: Supporter nhìn ai rảnh trước. Skinner rảnh thì mời khách đầu hàng đi gội. Stylist rảnh mà Skinner kín thì mời cắt trước, gội sau. Không để ghế nào trống khi khu chờ còn khách.",ra:[],g:'B',t:'Chưa đặt lịch, không chọn ai, salon đông nên phải chờ',s:'Khách vãng lai vào lúc 19h, khu chờ có 4 người.',
 tam:'Muốn cắt nhanh. Trong khoảng 30 giây đầu khách đang quyết định có ở lại hay không. Cần biết con số thật, có chỗ ngồi, có việc để làm.',
 y:'Yên tâm ở lại, thấy thời gian trôi nhanh.',
 x:'Đứng ở cửa mà không ai hỏi thì bỏ về và không quay lại.',
 m:'Được đón ngay dù salon đông, được hứa thời gian thật, được gợi ý quay lại sau nếu phải chờ lâu.',
 sup:['Chào trong 10 giây, kể cả khi đang bận: "Em chào anh, em ra ngay ạ"','Xếp khách vào hàng chờ, báo con số (cộng dư 5 phút) và số khách đang ở trước','Đưa lựa chọn: ngồi chờ / đi đâu đó, salon lưu số và gọi trước 5 phút / đặt khung khác','Mời nước, gợi ý chọn kiểu tóc trước cho nhanh phần tư vấn','Cập nhật 5–7 phút/lần'],
 sm:['Khi thời gian chờ dự kiến của khách vãng lai vượt 20 phút thì bật chế độ giờ cao điểm: rút ngắn thời gian thợ nghỉ giữa khách, điều Skinner gội trước, điều thêm người hỗ trợ'],
-ok:'"Dạ hiện salon đang đông, anh chờ khoảng 20 phút ạ, trước anh có 3 khách. Anh ngồi đây nghỉ nhé, hoặc nếu anh muốn tranh thủ việc khác thì em lưu số và gọi anh trước 5 phút ạ."',
-no:'"Chắc tầm chút xíu thôi anh."',
-smw:'Khi thời gian chờ dự kiến của khách vãng lai vượt 20 phút: bật chế độ giờ cao điểm và ra chào khu chờ.',sms:'"Dạ em là quản lý salon, cảm ơn các anh đã kiên nhẫn ạ. Em đã điều thêm người hỗ trợ, bạn Supporter sẽ báo từng anh thứ tự cụ thể ạ."',smt:'"Bật giờ cao điểm: Skinner gội trước cho khách tiếp theo, Stylist xong khách nào báo quầy ngay, Supporter cập nhật khu chờ 5 phút một lần."'},
-{id:'C1',g:'C',t:'Stylist/Skinner khách đã chọn bận đột xuất, không còn ở salon',s:'Anh Tuấn có việc gia đình phải về giữa ca. Có 3 khách đã đặt anh Tuấn chiều nay, 1 khách đã đến.',
+ok:'"Dạ giờ đang đông anh ạ, anh chờ khoảng 20 phút, trước anh còn 3 khách. Anh ngồi đây nghỉ nhé. Hoặc anh muốn tranh thủ đi đâu thì em lưu số, còn 5 phút em gọi anh ạ."',
+no:'"Chút xíu thôi anh."',
+smw:'Khi thời gian chờ dự kiến của khách vãng lai vượt 20 phút: bật chế độ giờ cao điểm và ra chào khu chờ.',sms:'"Dạ em là quản lý ở đây, cảm ơn các anh chịu khó đợi ạ. Em gọi thêm người phụ rồi, bạn lễ tân sẽ báo từng anh khi nào tới lượt ạ."',smt:'"Giờ cao điểm rồi nhé: Skinner gội trước cho khách kế tiếp, Stylist xong khách nào báo quầy ngay, Supporter 5 phút cập nhật khu chờ một lần."'},
+{id:'C1',dp:"Long nhận khách của anh Tuấn: Long rảnh ngay mà Skinner kín thì mời cắt trước, gội sau, để khách không phải chờ thêm lần nữa.",ra:[["Stylist vắng (anh Tuấn)", "Gọi hoặc nhắn khách quen ngay trong ngày", "\"Anh Hùng ơi, em Tuấn đây. Hôm nay em có việc nhà phải về gấp, để anh mất công qua em xin lỗi anh. Em dặn Long kỹ kiểu anh hay cắt rồi, lần sau em làm cho anh nhé.\""], ["Stylist thay (Long)", "Khi mời khách lên ghế", "\"Dạ anh Hùng, em là Long, anh Tuấn dặn em kỹ kiểu anh hay cắt rồi. Anh muốn giữ y như cũ hay chỉnh gì thêm, anh cứ nói em nhé.\""]],g:'C',t:'Stylist/Skinner khách đã chọn bận đột xuất, không còn ở salon',s:'Anh Tuấn có việc gia đình phải về giữa ca. Có 3 khách đã đặt anh Tuấn chiều nay, 1 khách đã đến.',
 tam:'Thất vọng, thấy mình bị lỡ hẹn, nghĩ "sao không báo trước". Cần được báo sớm nhất có thể, được xin lỗi thật lòng và có phương án thay thế tốt.',
 y:'Thấy được tôn trọng, đánh giá salon chủ động và vẫn giữ niềm tin.',
 x:'Đến nơi ngồi chờ rồi mới biết thì thấy bị lừa, tiếc thời gian, rất giận.',
 m:'Được báo chủ động, được xin lỗi mà không nghe vòng vo, được giới thiệu thợ thay thế tốt nhất và được quyền đổi lịch.',
 sup:['Ngay khi biết tin: lọc danh sách khách đã đặt thợ đó trong ca','Gọi hoặc nhắn trước cho khách chưa đến (nội dung SM duyệt), đưa lựa chọn','Với khách đã đến: xin lỗi trực tiếp, nói lý do ngắn gọn, không kể chuyện riêng của thợ','Đưa lựa chọn: thợ thay thế cùng bậc (có xem lịch sử kiểu tóc của khách) / đặt lại với thợ cũ vào khung khách thuận tiện'],
 sm:['Chọn thợ thay thế phù hợp nhất và gặp trực tiếp khách đã đến','Quyết định bù đắp theo thẩm quyền','Nhắc thợ vắng nhắn hỏi thăm khách quen sau'],
-ok:'"Dạ em thành thật xin lỗi anh, anh Tuấn vừa có việc đột xuất phải về nên hôm nay không làm cho anh được ạ. Em rất tiếc vì anh đã sắp xếp đến. Em đề xuất bạn Long cùng bậc, bạn đã xem kiểu tóc anh hay cắt rồi ạ; hoặc em đặt lại cho anh với anh Tuấn vào ngày mai, khung nào anh tiện nhất ạ."',
+ok:'"Dạ em xin lỗi anh, anh Tuấn có việc gấp phải về nên hôm nay không làm cho anh được. Anh đã sắp xếp qua đây, em thấy áy náy lắm ạ. Hay để bạn Long làm cho anh, tay nghề tương đương, bạn ấy xem rồi kiểu anh hay cắt. Hoặc em đặt lại anh Tuấn cho anh ngày mai, giờ nào anh tiện ạ?"',
 no:'"Anh Tuấn nghỉ rồi, anh cắt người khác nhé." Hoặc kể chi tiết chuyện riêng của thợ.',
-smw:'Ngay khi biết thợ vắng. Gặp trực tiếp từng khách đã đến.',sms:'"Dạ em là quản lý salon. Anh Tuấn có việc đột xuất phải về, salon báo anh chậm là trách nhiệm của salon, em xin lỗi anh. Em đã xếp bạn Long cùng bậc, đã xem kiểu tóc anh hay cắt. Nếu anh muốn chờ anh Tuấn, em giữ cho anh khung đẹp nhất ngày mai. Lần này em xin phép bù đắp cho anh ạ."',smt:'"Supporter lọc giúp anh/chị danh sách khách đặt anh Tuấn chiều nay, nhắn theo mẫu anh/chị gửi. Long nhận khách 17h của Tuấn, xem trước lịch sử kiểu tóc. Tuấn tối nay nhắn hỏi thăm khách quen nhé."'},
-{id:'C2',g:'C',n:1,t:'Khách đặt lịch, đến đúng giờ, nhưng salon trễ lịch',s:'Khách đặt 18h, đến 17h58. Ca trước kéo dài nên thợ trễ 10–15 phút.',
+smw:'Ngay khi biết thợ vắng. Gặp trực tiếp từng khách đã đến.',sms:'"Dạ em là quản lý ở đây ạ. Anh Tuấn có việc gấp phải về, mà bên em báo anh chậm, lỗi này là của bên em, em xin lỗi anh. Em xếp bạn Long cho anh rồi, bạn ấy đã xem kiểu anh hay cắt. Nếu anh muốn đợi anh Tuấn thì em giữ cho anh giờ đẹp nhất ngày mai. Lần này em xin gửi anh chút quà nhỏ thay lời xin lỗi ạ."',smt:'"Supporter lọc giúp mình danh sách khách đặt anh Tuấn chiều nay, nhắn theo mẫu mình gửi. Long nhận khách 5 giờ của Tuấn, xem trước kiểu tóc khách hay cắt. Tuấn tối nay nhắn hỏi thăm mấy khách quen nhé."'},
+{id:'C2',dp:"Tuấn trễ 10–15 phút: Skinner rảnh thì mời gội trước ngay, gội xong vừa tới lượt. Khách không chọn thợ thì chuyển Long. Long rảnh mà Skinner kín thì cắt trước, gội sau.",ra:[["Stylist (anh Tuấn)", "Khi chính mình đang trễ lịch", "\"Anh Nam ơi, em xin lỗi để anh đợi. Em đang làm nốt cho anh Quang, 10 phút nữa em làm cho anh liền, cũng kỹ y vậy ạ.\""]],g:'C',n:1,t:'Khách đặt lịch, đến đúng giờ, nhưng salon trễ lịch',s:'Khách đặt 18h, đến 17h58. Ca trước kéo dài nên thợ trễ 10–15 phút.',
 tam:'"Mình đã làm đúng phần mình" nên kỳ vọng cao nhất. Phải chờ trong trường hợp này khách thấy bất công, vì vậy đây là tình huống dễ làm khách giận nhanh nhất.',
 y:'Bất ngờ tích cực khi salon nhận lỗi trước và bù đắp tử tế. Nếu xử lý tốt, khách còn gắn bó hơn.',
 x:'"Đặt lịch cũng như không", lần sau không đặt nữa, đánh giá thấp.',
 m:'Salon nhận lỗi trước khi khách phải hỏi, có con số và có bù đắp tương xứng.',
 sup:['Báo ngay lúc check-in, không đợi khách hỏi','Xin lỗi, báo con số và nói lý do ngắn gọn, không đổ cho khách khác hay đồng nghiệp','Chăm sóc nổi bật hơn: chỗ ngồi tốt nhất, mời nước ngay','Trễ quá ngưỡng thì mời SM ra'],
 sm:['Phòng ngừa: theo dõi lịch 30 phút tới. Thợ nào trễ quá 10 phút so với lịch thì điều phối: chuyển khách không chỉ định thợ sang thợ rảnh','Chủ động nhắn khách sắp đến để báo lùi giờ','Quyết định bù đắp theo thẩm quyền'],
-ok:'"Dạ em chào anh Nam, anh đến rất đúng giờ ạ. Em xin lỗi trước là lịch đang trễ khoảng 10 phút do ca trước kéo dài. Em mời anh ngồi đây, trước khi hết 10 phút em sẽ báo lại anh ạ."',
+ok:'"Dạ em chào anh Nam, anh tới đúng giờ quá ạ. Mà bên em đang trễ khoảng 10 phút vì ca trước hơi lâu, em xin lỗi anh. Anh ngồi đây, chưa tới 10 phút em quay lại báo anh ạ."',
 no:'"Ca trước khách uốn lâu quá anh ạ." Hoặc im lặng để khách tự nhận ra.',
-smw:'Khi lịch trễ quá 10 phút thì điều phối ngay. Khi khách đến đúng giờ mà phải chờ quá 10 phút thì ra mặt.',sms:'"Dạ anh Nam, em là quản lý salon. Anh đến đúng giờ mà salon để anh chờ, đó là lỗi của salon, em xin lỗi anh. Em đã chuyển anh sang bạn Long đang rảnh, mời anh vào luôn ạ."',smt:'"Tuấn đang trễ 15 phút. Khách 18h không chọn thợ thì Long nhận ngay. Supporter nhắn khách 18h30 của Tuấn báo lùi 10 phút."'},
-{id:'C3',g:'C',n:1,t:'Sự cố vận hành: mất điện/nước, lỗi hệ thống đặt lịch, trùng lịch',s:'Mất nước 20 phút lúc 18h, khu chờ có 6 khách. Hoặc hai khách cùng được xác nhận một khung với một thợ.',
+smw:'Khi lịch trễ quá 10 phút thì điều phối ngay. Khi khách đến đúng giờ mà phải chờ quá 10 phút thì ra mặt.',sms:'"Dạ anh Nam, em là quản lý ở đây ạ. Anh tới đúng giờ mà phải đợi là lỗi bên em, em xin lỗi anh. Bạn Long đang rảnh, em mời anh vào luôn ạ."',smt:'"Tuấn đang trễ 15 phút. Khách 6 giờ không chọn thợ thì Long nhận luôn. Supporter nhắn khách 6 rưỡi của Tuấn là lùi 10 phút nhé."'},
+{id:'C3',dp:"Mất nước: chuyển sang cắt trước, gội sau. Có nước lại thì ưu tiên gội cho khách đã cắt xong. Khách không đợi được thì phủi sạch tóc con và hẹn ghé gội lại.",ra:[["Stylist", "Khi cắt cho khách trong lúc mất nước", "\"Anh Vinh ơi, bên em đang mất nước, em cắt trước cho anh nhé. Có nước là em mời anh gội lại cho sạch. Anh cần về luôn thì em phủi tóc con thật kỹ cho anh ạ.\""]],g:'C',n:1,t:'Sự cố vận hành: mất điện/nước, lỗi hệ thống đặt lịch, trùng lịch',s:'Mất nước 20 phút lúc 18h, khu chờ có 6 khách. Hoặc hai khách cùng được xác nhận một khung với một thợ.',
 tam:'Hoang mang, không biết có nên chờ không. Thấy salon "không chuyên nghiệp" nếu không ai đứng ra nói.',
 y:'Thấy salon kiểm soát được tình hình nên bình tĩnh và tự quyết được.',
 x:'Đồn nhau, bỏ về hàng loạt, đăng phàn nàn.',
 m:'Có một người đứng ra thông báo rõ ràng và cập nhật đều.',
 sup:['Thông báo chung ngắn gọn cho cả khu chờ: chuyện gì xảy ra, dự kiến bao lâu','Cập nhật 5 phút/lần dù chưa có tin mới','Đưa lựa chọn: chờ / đặt lại khung khác (đặt giúp ngay)','Trùng lịch: không để hai khách phải tranh nhau. Nhận lỗi về hệ thống, xếp một khách sang thợ cùng bậc kèm bù đắp'],
 sm:['Quyết định trong 10 phút: tiếp tục hay dời lịch','Tự đứng ra thông báo khi sự cố ảnh hưởng nhiều khách','Báo GĐKV, ghi lại sự cố để rút kinh nghiệm'],
-ok:'"Dạ em xin thông báo với các anh: salon đang tạm mất nước, kỹ thuật báo khoảng 20 phút sẽ có lại ạ. Anh nào cần đi trước, em đặt lại khung khác ngay cho anh. Cứ 5 phút em sẽ báo lại các anh ạ."',
+ok:'"Dạ em báo các anh chút ạ: salon đang bị mất nước, bên kỹ thuật bảo khoảng 20 phút là có lại. Anh nào bận thì em đặt lại giờ khác cho anh luôn. Cứ 5 phút em báo các anh một lần ạ."',
 no:'Mỗi người trả lời một kiểu, hoặc "em cũng không biết bao giờ có nữa".',
-smw:'Luôn ra mặt và tự đứng ra thông báo chung.',sms:'"Dạ em là quản lý salon, em xin thông báo: salon đang mất nước, dự kiến 20 phút có lại, em xin lỗi các anh. Anh nào cần đi, bạn Supporter đặt lại ngay khung khác; anh nào ở lại, em giữ đúng thứ tự và cứ 5 phút báo lại các anh ạ."',smt:'"Cả salon chỉ báo một thông tin: mất nước, dự kiến 20 phút. Không ai tự đoán thêm. Supporter mở danh sách khách đặt trong 1 tiếng tới, nhắn báo trước."'},
-{id:'D1',g:'D',n:1,t:'Chờ giữa các bước: gội xong chờ Stylist, chờ thuốc, chờ thanh toán',s:'Khách gội xong, tóc còn ướt, ngồi chờ Stylist 8 phút. Hoặc đứng chờ ở quầy thanh toán đông.',
+smw:'Luôn ra mặt và tự đứng ra thông báo chung.',sms:'"Dạ em là quản lý ở đây, em báo các anh: salon đang mất nước, khoảng 20 phút nữa có lại, em xin lỗi các anh. Anh nào cần đi thì bạn lễ tân đặt lại giờ khác ngay. Anh nào ở lại thì em giữ đúng thứ tự, 5 phút em báo một lần ạ."',smt:'"Cả salon chỉ nói một câu: mất nước, khoảng 20 phút có lại. Đừng ai tự đoán thêm. Supporter mở danh sách khách đặt trong 1 tiếng tới, nhắn báo trước giúp mình."'},
+{id:'C4',dp:"Thiếu Stylist, Skinner rảnh hơn: Skinner gội, relax trước cho khách sắp tới lượt của từng thợ, Stylist chỉ tập trung cắt. Gội xong mà thợ chưa xong thì Skinner giữ khách (massage thêm), không đưa ra ghế ngồi không.",ra:[["Skinner", "Khi gội trước cho khách", "\"Anh Vinh ơi, em gội trước cho anh nhé, gội xong là vừa tới lượt anh Tuấn cắt. Hôm nay bên em ít thợ, để anh đợi em xin lỗi anh ạ.\""]],g:'C',n:1,t:'Salon đông nhưng ít thợ: thợ nghỉ đột xuất, chưa tuyển đủ, ca ít người',s:'Thứ Bảy 18h, salon 6 ghế nhưng chỉ có 3 Stylist đi làm (1 bạn nghỉ ốm, 2 vị trí chưa tuyển đủ). Khu chờ 7 người, dự kiến chờ 35–40 phút.',
+tam:'Thấy ghế trống mà vẫn phải chờ thì khó chịu gấp đôi: "ghế trống cả kia sao không ai làm?". Lo không biết phải chờ đến bao giờ.',
+y:'Hiểu lý do, thấy salon nói thật, tự chọn ngồi chờ hoặc đi việc khác rồi quay lại.',
+x:'Nghĩ salon tắc trách, bỏ về, đánh giá thấp, lần sau sang salon khác.',
+m:'Được báo con số thật, hiểu vì sao có ghế trống, có cách để không phải ngồi không.',
+sup:['Báo con số thật ngay từ cửa: tính theo số thợ đang làm, không tính theo số ghế','Giải thích ngắn vì sao có ghế trống, không kể chuyện nội bộ (ai nghỉ, vì sao chưa tuyển được)','Đưa lựa chọn: ngồi chờ / lưu số, gọi trước 10 phút / đặt khung vắng hơn','Phối hợp Skinner gội trước cho khách sắp đến lượt để rút thời gian chờ','Không nhận thêm khách vào khung đã quá tải, báo SM ngay'],
+sm:['Đầu ca: tính lại sức chứa của ca (số thợ × lượt/giờ), chốt một con số chờ chung cho cả salon','Xin GĐKV điều thợ từ salon gần, hoặc gọi thợ nghỉ ca tăng cường','Khóa bớt khung đặt lịch giờ cao điểm, nhắn trước cho khách đã đặt','Tự làm các việc không cần tay nghề cắt (check-in, dẫn khách, sấy) để thợ chỉ tập trung cắt'],
+ok:'"Dạ hôm nay bên em có 3 anh thợ đang làm nên mấy ghế kia trống ạ. Anh chờ khoảng 35 phút, trước anh còn 6 khách. Anh ngồi đợi, hay em lưu số rồi còn 10 phút em gọi anh quay lại vào luôn ạ?"',
+no:'"Ghế trống nhưng không có thợ anh ạ, bạn kia nghỉ ốm, mấy bạn mới thì chưa tuyển được." (kể chuyện nội bộ, đổ cho hoàn cảnh)',
+smw:'Ra mặt khi chờ dự kiến trên 20 phút, hoặc khi khách hỏi "sao ghế trống mà không làm".',sms:'"Dạ em là quản lý ở đây ạ. Hôm nay bên em thiếu thợ, là do bên em sắp xếp chưa tốt, em xin lỗi anh. Em đã gọi thêm một bạn thợ ở salon gần đây, khoảng 20 phút nữa bạn ấy tới. Anh vẫn giữ đúng lượt, có gì thay đổi em báo anh ngay ạ."',smt:'"Hôm nay có 3 thợ, cả salon báo khách một con số: 35 phút. Skinner gội trước cho khách kế tiếp của từng thợ. Supporter khóa giờ 7–8 giờ tối, nhắn khách đặt 7 giờ lùi 15 phút. Mình đã xin GĐKV điều thêm 1 thợ."'},
+{id:'C5',dp:"Khách chờ thợ chuyên: mời gội, relax sát giờ thợ chuyên rảnh. Uốn, nhuộm làm theo đúng quy trình, không đảo bước.",ra:[["Stylist chuyên (anh Tuấn)", "Ra tư vấn 1 phút giữa 2 khách", "\"Dạ anh Vinh, em là Tuấn. Tóc anh dày, uốn kiểu này lên đẹp lắm. Em đang uốn cho anh Quang, 7 giờ 40 em làm cho anh, em giữ chỗ rồi nhé.\""]],g:'C',n:1,t:'Khách có nhu cầu, nhưng thợ đang rảnh chưa đủ năng lực làm dịch vụ đó',s:'Khách vãng lai muốn uốn Hàn. Hai thợ làm được kiểu này đang kín đến 20h. Hai thợ đang rảnh chưa được cấp phép làm uốn.',
+tam:'Đã quyết làm đẹp nên kỳ vọng cao. Sợ bị "làm thử", sợ hỏng tóc. Thấy thợ rảnh mà không được làm thì thắc mắc.',
+y:'Tin salon vì được nói thật, được thợ đủ tay nghề làm, sẵn sàng chờ hoặc hẹn lại.',
+x:'Bỏ về vì phải chờ mà không hiểu vì sao. Tệ hơn: được xếp cho thợ chưa đủ năng lực để khỏi chờ, tóc hỏng, mất khách hẳn.',
+m:'Được nói thật ai làm được và bao giờ làm được. Không bị xếp cho thợ chưa đủ năng lực chỉ để khỏi phải chờ.',
+sup:['Kiểm tra trên hệ thống: thợ nào được làm dịch vụ này, giờ rảnh gần nhất','Nói thật: dịch vụ này cần thợ chuyên, nêu tên và giờ rảnh','Đưa lựa chọn: chờ thợ chuyên / đặt khung thợ chuyên rảnh (đặt giúp ngay) / hôm nay cắt trước, hẹn uốn sau','Không xếp cho thợ chưa đủ bậc để giữ khách','Không chê thợ khác: nói "cần thợ chuyên", không nói "bạn kia chưa biết làm"'],
+sm:['Quyết có đổi lịch thợ chuyên được không: chuyển khách chỉ cắt của thợ chuyên sang thợ khác','Khách cần làm ngay: xin GĐKV điều thợ chuyên từ salon gần','Ghi nhận nhu cầu chưa đáp ứng được, đề xuất đào tạo hoặc cấp phép thêm thợ'],
+ok:'"Dạ uốn kiểu này phải thợ chuyên làm mới đẹp anh ạ. Bên em có anh Tuấn với anh Nam làm đẹp lắm, mà hai anh kín tới 8 giờ tối rồi. Anh đợi anh Tuấn được không, hay em đặt anh Tuấn cho anh 10 giờ sáng mai, làm cho thong thả ạ?"',
+no:'"Bạn này đang rảnh, để bạn ấy làm cho anh luôn nhé." (khi thợ chưa đủ năng lực) hoặc "Bạn kia chưa biết uốn anh ạ."',
+smw:'Ra mặt khi khách vẫn muốn làm ngay hôm nay, hoặc khi khách hỏi "sao thợ rảnh mà không làm".',sms:'"Dạ em là quản lý ở đây ạ. Uốn thì em muốn người làm chắc tay nhất làm cho anh, để tóc lên đẹp. Em chuyển bớt khách của anh Tuấn sang bạn khác rồi, khoảng 25 phút nữa anh Tuấn làm cho anh được ạ."',smt:'"Tuấn ơi, khách 7 giờ 15 của em chỉ cắt thôi, chuyển qua Long nhé. Em nhận khách uốn này lúc 7 giờ 40. Supporter ghi nhu cầu uốn này vào báo cáo cuối ngày giúp mình."'},
+{id:'C6',dp:"Hết ghế chờ: mời gội trước cho khách sắp tới lượt để có thêm ghế trống. Stylist rảnh thì mời cắt trước, gội sau. Không để khách đã gội xong phải đứng.",ra:[["Skinner", "Khi có giường gội trống", "\"Anh Vinh ơi, em mời anh qua gội trước luôn, khỏi phải đứng đợi ạ.\""]],g:'C',n:1,t:'Khu chờ hết ghế: khách đến nhưng không còn chỗ ngồi chờ',s:'Tối 27 Tết, 8 ghế chờ đã kín, thêm 3 khách đang đứng ở cửa. Dự kiến chờ 40 phút.',
+tam:'Đứng chờ thì mỏi, lúng túng không biết đứng đâu cho khỏi vướng. Đứng ở cửa còn thấy mình bị "bỏ ngoài". Phút chờ khi đứng dài hơn nhiều so với khi được ngồi.',
+y:'Thấy salon lo cho mình dù đang đông. Yên tâm đi đâu đó mà vẫn không mất lượt.',
+x:'Bỏ về ngay từ cửa. Hoặc đứng chen trong salon, bực bội, khách đang cắt cũng thấy chật chội.',
+m:'Có chỗ để ngồi, hoặc có cách để khỏi phải đứng chờ mà vẫn giữ được lượt.',
+sup:['Chào ngay từ cửa, không để khách đứng ngơ ngác tìm chỗ','Báo thật: khu chờ đang kín, kèm con số chờ','Ưu tiên đề nghị giữ lượt từ xa: lưu số, gọi trước 10 phút để khách đi uống nước, mua sắm gần đó. Khách vẫn giữ đúng thứ tự','Khách muốn ở lại: lấy ghế phụ, mời ngồi chỗ không vướng lối đi, mời nước','Ưu tiên chỗ ngồi cho người lớn tuổi, trẻ nhỏ. Khách đã gội xong thì không để đứng','Không để khách đứng ở lối đi hay ngoài cửa mà không ai hỏi han'],
+sm:['Trước giờ cao điểm: chuẩn bị ghế phụ, bố trí lại khu chờ, tận dụng ghế trống ở khu thanh toán, khu tư vấn','Khu chờ kín thì bật "giữ lượt từ xa": mọi khách mới đều được đề nghị lưu số, gọi lại','Nhắn khách đặt lịch giờ cao điểm đến đúng giờ, không cần đến sớm','Nhắc đội tiễn khách đã xong dịch vụ gọn gàng để giải phóng chỗ'],
+ok:'"Dạ em chào anh! Khu chờ đang kín chỗ, anh chờ khoảng 40 phút ạ. Em giữ lượt cho anh, còn 10 phút em gọi anh quay lại vào luôn, anh khỏi phải đứng đợi. Còn anh muốn ở lại thì em lấy ghế cho anh ngồi liền ạ."',
+no:'"Hết ghế rồi anh, anh đứng tạm hoặc ra ngoài chờ nhé." Hoặc để khách tự đứng ở cửa, không ai hỏi.',
+smw:'Ra mặt khi khu chờ kín và có khách phải đứng quá 5 phút, hoặc khi khách phàn nàn không có chỗ.',sms:'"Dạ em là quản lý ở đây ạ. Hôm nay đông quá, chưa có chỗ cho anh ngồi, em xin lỗi anh. Lượt của anh em vẫn giữ, anh cứ đi uống cốc nước gần đây, còn 10 phút em gọi anh. Anh muốn ở lại thì em đang lấy thêm ghế ạ."',smt:'"Khu chờ kín rồi, từ giờ khách mới tới thì mình mời giữ lượt, còn 10 phút gọi lại. Skinner mang giúp 2 ghế phụ ra. Supporter nhắn khách đặt 7 giờ cứ tới đúng giờ, không cần tới sớm."'},
+{id:'D1',dp:"Gốc vấn đề là mời khách đi gội quá sớm. Stylist còn khoảng 10 phút mới mời đi gội. Gội xong mà Stylist chưa rảnh thì Skinner massage, relax thêm, không đưa khách ra ghế ngồi không.",ra:[["Stylist", "Khi khách gội xong đang ngồi chờ mình", "\"Anh Hùng ngồi đây giúp em 3 phút nhé. Em đang tạo kiểu nốt cho anh Quang, xong là sang anh liền ạ.\""], ["Skinner", "Khi gội xong mà Stylist chưa rảnh", "\"Anh Hùng ơi, anh Tuấn đang hoàn thiện cho anh Quang, chừng 3 phút nữa. Em massage thêm vai gáy cho anh nhé, lát lên ghế cho thật thư thái.\""]],g:'D',n:1,t:'Chờ giữa các bước: gội xong chờ Stylist, chờ thuốc, chờ thanh toán',s:'Khách gội xong, tóc còn ướt, ngồi chờ Stylist 8 phút. Hoặc đứng chờ ở quầy thanh toán đông.',
 tam:'Đã bắt đầu dịch vụ thì mong mọi thứ liền mạch. Ngồi một mình với tóc ướt thì thấy bị bỏ rơi giữa chừng.',
 y:'Thấy liền mạch, được quan tâm suốt hành trình.',
 x:'Nghĩ "gội xong là bỏ đấy", cả buổi dịch vụ bị đánh giá thấp dù cắt đẹp.',
 m:'Biết ai làm tiếp và khi nào, không bao giờ phải ngồi một mình mà không biết chuyện gì đang xảy ra.',
 sup:['Không để khách ngồi một mình quá 2 phút mà không ai nói gì','Khi bàn giao phải có con số: "anh Tuấn sẽ ra với anh sau khoảng 3 phút ạ"','Quầy thanh toán đông: chào và ghi nhận từng khách, "em xong anh này rồi tới anh ngay ạ"'],
 sm:['Theo dõi các điểm hay nghẽn: gội xong chờ cắt, quầy thanh toán','Điều chỉnh thời điểm gọi khách đi gội cho khớp với lúc Stylist rảnh'],
-ok:'"Dạ anh ngồi nghỉ một chút, anh Tuấn đang hoàn thiện cho khách trước, khoảng 3 phút nữa anh Tuấn ra với anh ạ."',
+ok:'"Dạ anh Hùng ngồi nghỉ chút nhé, anh Tuấn đang làm nốt cho anh Quang, khoảng 3 phút nữa ra với anh ạ."',
 no:'Gội xong dẫn khách ra ghế rồi đi luôn, không nói gì.',
-smw:'Không cần ra mặt, chỉ xử lý điểm nghẽn trong nội bộ. Ra mặt khi khách chờ giữa các bước quá 5 phút.',sms:'"Dạ em là quản lý salon, em xin lỗi để anh chờ. Anh Tuấn xong khách trước trong 2 phút nữa, em mời anh dùng chút nước ạ."',smt:'"Skinner ơi, Stylist chưa rảnh thì gội chậm lại, massage thêm, đừng đưa khách ra ghế ngồi không. Gọi khách đi gội khi Stylist còn khoảng 10 phút."'},
-{id:'E1',g:'E',n:1,t:'Khách đang vội, có giới hạn thời gian',s:'"Anh chỉ có 30 phút thôi em, kịp không?" trong khi salon đang chờ 20 phút.',
+smw:'Không cần ra mặt, chỉ xử lý điểm nghẽn trong nội bộ. Ra mặt khi khách chờ giữa các bước quá 5 phút.',sms:'"Dạ anh Hùng, em xin lỗi để anh đợi. Anh Tuấn 2 phút nữa xong cho anh Quang, em lấy nước cho anh nhé."',smt:'"Skinner ơi, Stylist chưa rảnh thì gội chậm lại, massage thêm chút, đừng đưa khách ra ghế ngồi không. Stylist còn khoảng 10 phút thì mới mời khách đi gội."'},
+{id:"D2",g:"D",n:1,t:"Stylist rảnh, Skinner bận hết: đảo thành cắt trước, gội sau",s:"19h, bạn Long vừa xong khách và đang rảnh. Cả 3 Skinner đang gội. Khách kế tiếp đã chờ 10 phút.",dp:"Luồng đảo: Supporter check lịch → Stylist cắt → Skinner gội sạch tóc con, sấy vuốt lại. Chỉ đảo khi khách đồng ý.",ra:[["Stylist (Long)", "Khi mời khách lên ghế", "\"Anh Vinh cắt trước với em nhé, xong em gửi anh qua gội luôn, tóc con em phủi kỹ cho anh ạ.\""], ["Skinner", "Khi nhận khách đã cắt xong", "\"Anh Vinh ơi, em mời anh qua gội, em gội sạch tóc con rồi sấy lại cho anh nhé.\""]],tam:"Đã chờ rồi nên chỉ mong được làm ngay. Thấy thợ ngồi không mà mình vẫn phải chờ thì sốt ruột. Khách quen gội trước thì lo cắt trước sẽ dính tóc con, không sạch.",y:"Được làm ngay, thấy salon linh hoạt và biết tính cho mình.",x:"Ngồi chờ Skinner trong khi Stylist rảnh thì thấy salon làm việc máy móc. Bị đảo thứ tự mà không ai hỏi thì khó chịu, lo tóc không sạch.",m:"Được hỏi ý và hiểu cái lợi: được cắt ngay, cắt xong vẫn được gội sạch.",sup:["Nhìn bảng: Stylist rảnh, Skinner kín thì đề nghị đảo ngay, không để Stylist ngồi không quá 2 phút", "Hỏi ý khách, nói rõ cái lợi: được cắt ngay, cắt xong vẫn gội sạch tóc con", "Khách đồng ý: báo Stylist \"khách cắt trước\", báo Skinner \"khách này gội sau, xong cắt nhận ngay\"", "Khách muốn gội trước: làm theo ý khách, báo con số chờ Skinner", "Không đảo với uốn, nhuộm, hoặc khách đã đặt riêng Skinner"],sm:["Cho phép đảo thứ tự trong giờ cao điểm, giao Supporter chủ động đề nghị khách", "Cân đối Skinner và Stylist theo giờ: giờ nào Skinner hay kín thì xếp thêm Skinner", "Theo dõi để khách cắt xong không phải chờ gội quá 5 phút"],ok:"\"Dạ bạn Long đang rảnh rồi, mà các bạn gội đang kín khách. Anh cắt trước luôn nhé, cắt xong em mời anh đi gội sạch tóc con rồi sấy lại, anh đỡ phải đợi ạ. Còn anh thích gội trước thì đợi thêm khoảng 10 phút ạ.\"",no:"Mời khách lên ghế cắt mà không nói gì về bước gội. Hoặc để Stylist ngồi không trong khi khách vẫn ngồi chờ Skinner.",smw:"Thường không cần. Ra mặt khi khách cắt xong phải chờ gội quá 5 phút.",sms:"\"Dạ em là quản lý ở đây ạ. Để anh cắt xong còn phải đợi gội, em xin lỗi anh. Bạn Hà gội cho anh ngay bây giờ ạ.\"",smt:"\"Giờ cao điểm: Stylist rảnh mà Skinner kín thì Supporter mời khách cắt trước, gội sau. Skinner xong khách nào thì nhận ngay khách đã cắt xong, đừng để khách chờ gội quá 5 phút.\""},
+{id:'E1',dp:"Khách vội: chọn luồng nhanh nhất lúc đó. Stylist rảnh trước thì cắt trước, gội nhanh sau. Hỏi khách có muốn bỏ phần relax cho kịp giờ.",ra:[["Stylist", "Khi bắt đầu cắt", "\"Anh Phong đang vội đúng không ạ, em cắt gọn trong 20 phút cho anh nhé.\""]],g:'E',n:1,t:'Khách đang vội, có giới hạn thời gian',s:'"Anh chỉ có 30 phút thôi em, kịp không?" trong khi salon đang chờ 20 phút.',
 tam:'Áp lực về giờ giấc. Sợ bị trễ việc khác. Cần câu trả lời thật để quyết định.',
 y:'Biết ơn vì được nói thật và được tư vấn đúng.',
 x:'Bị hứa "kịp ạ" rồi trễ việc thì giận gấp đôi, không quay lại.',
 m:'Được nói thật là kịp hay không kịp, và được gợi ý phương án phù hợp.',
 sup:['Tính thật: thời gian chờ + thời gian dịch vụ có vừa với thời gian khách có không','Không kịp thì nói thật và đề xuất đặt khung khác hoặc rút gọn dịch vụ','Kịp thì báo thợ để tránh làm phát sinh thêm thời gian'],
 sm:['Nếu có thể, ghép vào khe trống của thợ nhanh, không làm trễ khách khác'],
-ok:'"Dạ em nói thật với anh: chờ khoảng 20 phút và cắt khoảng 20 phút, anh sẽ hơi sát giờ ạ. Em đặt cho anh khung 19h tối nay để anh khỏi vội nhé, hay anh vẫn muốn chờ ạ?"',
+ok:'"Dạ em nói thật với anh: chờ khoảng 20 phút, cắt thêm 20 phút nữa thì anh hơi sát giờ ạ. Hay em đặt cho anh lúc 7 giờ tối nay, anh khỏi phải vội. Còn anh vẫn muốn đợi thì em xếp anh luôn ạ?"',
 no:'"Kịp mà anh!" khi thực tế không kịp.',
-smw:'Khi có thể ghép khách vào khe trống của thợ nhanh.',sms:'"Dạ anh đang vội, em xếp anh vào ghế bạn Long vừa có khe trống, khoảng 5 phút nữa. Cắt tầm 25 phút là anh kịp ạ."',smt:'"Long ơi, khách này cần xong trong 30 phút, em tập trung cắt, tư vấn ngắn gọn, không gợi ý thêm dịch vụ."'},
-{id:'E2',g:'E',n:1,t:'Khách đi nhóm (bố–con, bạn bè) muốn làm cùng lúc',s:'Bố đưa 2 con trai đến, muốn 3 người cắt cùng lúc để về cùng nhau.',
+smw:'Khi có thể ghép khách vào khe trống của thợ nhanh.',sms:'"Dạ anh đang vội phải không ạ. Bạn Long vừa trống một chút, khoảng 5 phút nữa em mời anh vào, cắt tầm 25 phút là anh kịp ạ."',smt:'"Long ơi, khách này cần xong trong 30 phút, em tập trung cắt, tư vấn ngắn thôi, đừng mời thêm dịch vụ nhé."'},
+{id:'E2',dp:"Chạy song song: người thì đi gội, người thì cắt trước nếu có Stylist rảnh, để cả nhóm xong gần cùng lúc.",ra:[["Stylist", "Khi cắt cho bé", "\"Con ngồi yên giúp chú 10 phút thôi nhé, xong là bố cũng gần xong rồi.\""]],g:'E',n:1,t:'Khách đi nhóm (bố–con, bạn bè) muốn làm cùng lúc',s:'Bố đưa 2 con trai đến, muốn 3 người cắt cùng lúc để về cùng nhau.',
 tam:'Muốn gọn, không để ai phải ngồi đợi người kia quá lâu. Trẻ con dễ sốt ruột.',
 y:'Thấy salon chu đáo, cả nhóm có trải nghiệm vui.',
 x:'Người làm xong trước phải đợi người sau rất lâu thì thấy mất thời gian, trẻ quấy.',
 m:'Được sắp xếp để cả nhóm xong gần cùng lúc, hoặc biết rõ ai làm trước.',
 sup:['Hỏi ý khách: muốn làm cùng lúc hay lần lượt','Báo thời gian chờ để có đủ thợ cùng lúc, so với làm lần lượt','Ưu tiên chăm sóc trẻ trong lúc chờ (ghế, nước)'],
 sm:['Ghép các thợ rảnh gần nhau để nhóm xong gần cùng lúc'],
-ok:'"Dạ để 3 anh cắt cùng lúc thì mình chờ khoảng 15 phút cho đủ 3 thợ ạ. Còn nếu bạn nhỏ cắt trước thì làm được ngay. Anh muốn sắp xếp thế nào ạ?"',
+ok:'"Dạ ba anh muốn cắt cùng lúc thì mình đợi khoảng 15 phút cho đủ 3 thợ ạ. Còn để hai bạn nhỏ cắt trước thì làm được luôn. Anh muốn thế nào ạ?"',
 no:'Tự xếp lần lượt mà không hỏi, để người làm xong ngồi đợi 30 phút.',
-smw:'Khi cần ghép nhiều thợ cùng lúc cho cả nhóm.',sms:'"Dạ em sắp xếp 2 bạn nhỏ cắt cùng lúc ngay bây giờ, anh cắt sau 10 phút, cả nhà xong gần như cùng lúc ạ."',smt:'"Long, Huy nhận 2 bé ngay. Tuấn xong khách này nhận bố. Supporter để ý các bé trong lúc chờ."'},
-{id:'E3',g:'E',n:1,t:'Khách đến quá sớm so với giờ hẹn',s:'Đặt 18h, đến 17h30, salon đang kín.',
+smw:'Khi cần ghép nhiều thợ cùng lúc cho cả nhóm.',sms:'"Dạ em xếp 2 bé cắt cùng lúc luôn bây giờ, 10 phút nữa tới anh, cả nhà xong gần như cùng lúc ạ."',smt:'"Long, Huy nhận 2 bé luôn nhé. Tuấn xong khách này nhận bố. Supporter để mắt tới mấy bé lúc đợi giúp mình."'},
+{id:'E3',dp:"Khách tới sớm 30 phút: Skinner rảnh thì mời gội, relax trước sát giờ hẹn (khoảng 15 phút trước), khách vào cắt đúng giờ hoặc sớm hơn.",ra:[["Skinner", "Khi có giường gội trống", "\"Anh Khoa tới sớm thì em gội trước cho anh thư giãn nhé, gội xong là vừa đúng giờ của anh ạ.\""]],g:'E',n:1,t:'Khách đến quá sớm so với giờ hẹn',s:'Đặt 18h, đến 17h30, salon đang kín.',
 tam:'Muốn được làm sớm nếu có thể. Nếu không được thì cũng muốn biết chắc giờ của mình được giữ.',
 y:'Thấy được trân trọng vì đã đến sớm.',
 x:'Bị nói "chưa tới giờ của anh" kiểu xua đi thì thấy bị đối xử như người làm phiền.',
 m:'Được ghi nhận, được báo nếu có cơ hội làm sớm.',
 sup:['Chào, xác nhận giờ hẹn được giữ','Nếu có khe trống (khách không đến) thì mời làm sớm','Không có thì mời ngồi nghỉ, nói rõ giờ bắt đầu'],
 sm:['Theo dõi khách không đến để đôn khách đến sớm lên'],
-ok:'"Dạ anh đến sớm quá ạ! Lịch 18h của anh em giữ nguyên. Nếu có thợ rảnh sớm hơn em mời anh vào luôn nhé, giờ anh ngồi nghỉ uống nước đã ạ."',
-no:'"Chưa tới giờ của anh đâu ạ."',
-smw:'Không cần ra mặt.',sms:null,smt:'"Khách 18h đã đến sớm. Ai có khe trống hoặc có khách không đến thì báo anh/chị để đôn khách lên."'},
-{id:'E4',g:'E',n:1,t:'Khách thấy người đến sau được làm trước',s:'Khách vãng lai chờ 15 phút, thấy một người vừa vào đã được mời lên ghế (người đó có đặt lịch).',
+ok:'"Dạ anh tới sớm quá ạ! Lịch 6 giờ của anh em vẫn giữ. Có thợ nào rảnh sớm là em mời anh vào luôn, giờ anh ngồi nghỉ uống chút nước đã nhé."',
+no:'"Chưa tới giờ của anh đâu."',
+smw:'Không cần ra mặt.',sms:null,smt:'"Khách 6 giờ tới sớm rồi. Ai có chỗ trống hoặc có khách không tới thì báo mình để đôn khách lên."'},
+{id:'E4',dp:"",ra:[],g:'E',n:1,t:'Khách thấy người đến sau được làm trước',s:'Khách vãng lai chờ 15 phút, thấy một người vừa vào đã được mời lên ghế (người đó có đặt lịch).',
 tam:'Cảm giác bất công là cảm giác làm khách giận nhanh nhất. Khách nghĩ salon "ưu tiên người quen".',
 y:'Hiểu luật, thấy công bằng, lần sau tự đặt lịch.',
 x:'Bực, lên tiếng ngay tại khu chờ hoặc bỏ về.',
 m:'Được giải thích trước khi phải tự hỏi.',
 sup:['Chủ động nói trước khi mời khách có lịch lên ghế','Giải thích về lịch hẹn ngắn gọn, nhắc lại thứ tự và thời gian của khách đang chờ','Lúc tiễn khách, gợi ý đặt lịch cho lần sau'],
 sm:['Khu chờ đông khách vãng lai thì nhắc Supporter luôn giải thích chủ động'],
-ok:'"Dạ anh vừa vào là khách đặt lịch 17h ạ. Anh là người tiếp theo, khoảng 5 phút nữa, em mời anh ngay ạ."',
+ok:'"Dạ anh vừa vào là khách đặt lịch lúc 5 giờ ạ. Anh là người tiếp theo, khoảng 5 phút nữa em mời anh ngay nhé."',
 no:'Im lặng mời khách có lịch lên ghế, để khách đang chờ tự suy diễn.',
-smw:'Khi khách lên tiếng phản đối thứ tự.',sms:'"Dạ em là quản lý salon. Anh vừa vào là khách đã đặt lịch 17h nên được giữ đúng giờ. Bạn em chưa giải thích trước cho anh, em xin lỗi anh. Anh là người tiếp theo, khoảng 5 phút nữa em mời anh ạ."',smt:'"Trước khi mời khách đặt lịch lên ghế, Supporter nói trước với khách đang chờ. Đừng để khách tự đoán."'},
-{id:'E5',g:'E',n:1,t:'Khách muốn làm Uốn/Nhuộm vào giờ đông',s:'Khách vãng lai 19h muốn uốn, cần khoảng 90 phút, trong khi salon đang chờ 25 phút.',
+smw:'Khi khách lên tiếng phản đối thứ tự.',sms:'"Dạ em là quản lý ở đây ạ. Anh vừa vào là khách đặt lịch 5 giờ nên được vào đúng giờ. Bạn em chưa nói trước với anh, em xin lỗi anh. Anh là người tiếp theo, khoảng 5 phút nữa em mời anh ạ."',smt:'"Trước khi mời khách đặt lịch lên ghế, Supporter nói trước với khách đang đợi một câu. Đừng để khách tự đoán."'},
+{id:'E5',dp:"Uốn, nhuộm làm đúng quy trình, không đảo cắt trước, gội sau. Khách vẫn làm luôn thì báo Skinner, Stylist chuẩn bị trước.",ra:[["Stylist uốn nhuộm", "Ra tư vấn 1 phút", "\"Anh Phong ơi, tóc anh hợp kiểu này lắm. Làm kỹ mất tầm tiếng rưỡi, sáng mai em làm thong thả cho anh đẹp hơn ạ.\""]],g:'E',n:1,t:'Khách muốn làm Uốn/Nhuộm vào giờ đông',s:'Khách vãng lai 19h muốn uốn, cần khoảng 90 phút, trong khi salon đang chờ 25 phút.',
 tam:'Không hình dung hết tổng thời gian. Sợ ngồi quá lâu.',
 y:'Biết trước tổng thời gian nên chủ động sắp xếp, hài lòng.',
 x:'Ngồi đến 21h mới xong thì mệt và bực, đánh giá thấp cả kết quả.',
 m:'Được biết trước tổng thời gian (chờ + làm), được gợi ý khung đẹp hơn.',
 sup:['Báo tổng thời gian chờ + làm ngay từ đầu','Gợi ý khung vắng hơn (sáng, đầu chiều) và đặt giúp','Khách vẫn muốn làm thì báo thợ để chuẩn bị trước'],
 sm:['Ưu tiên xếp dịch vụ dài vào khung vắng, giữ thợ UND hợp lý giờ đông'],
-ok:'"Dạ uốn mất khoảng 90 phút, cộng chờ 25 phút, anh sẽ xong tầm 21h ạ. Nếu anh tiện sáng mai, em đặt anh khung 10h để vào làm luôn ạ."',
+ok:'"Dạ uốn mất khoảng tiếng rưỡi, cộng thời gian chờ 25 phút thì tầm 9 giờ tối anh mới xong ạ. Nếu sáng mai anh tiện, em đặt anh lúc 10 giờ, tới là làm luôn ạ."',
 no:'Nhận khách rồi để khách tự phát hiện ra mình phải ngồi gần 2 tiếng.',
-smw:'Khi giờ đông có nhiều khách muốn làm UND.',sms:'"Dạ để anh làm uốn thoải mái, không phải vội, em đề xuất khung 10h sáng mai và giữ thợ UND tốt nhất cho anh ạ."',smt:'"Giờ đông ưu tiên khách cắt. Khách UND thì tư vấn đặt khung vắng. Nếu khách vẫn muốn làm, báo thợ UND chuẩn bị trước."'},
-{id:'F1',g:'F',n:1,t:'Khách chờ quá lâu, bức xúc, to tiếng hoặc đòi về',s:'Khách chờ 30 phút, lên giọng với Supporter tại khu chờ, các khách khác đang nhìn.',
+smw:'Khi giờ đông có nhiều khách muốn làm UND.',sms:'"Dạ uốn thì cần thong thả mới đẹp anh ạ. Em đặt anh 10 giờ sáng mai và giữ thợ uốn giỏi nhất cho anh nhé."',smt:'"Giờ đông thì ưu tiên khách cắt. Khách muốn uốn nhuộm thì tư vấn đặt giờ vắng. Khách vẫn muốn làm luôn thì báo thợ uốn nhuộm chuẩn bị trước."'},
+{id:'F1',dp:"Đưa khách vào ghế tiếp theo ngay: Stylist nào rảnh trước thì nhận. Skinner kín thì cắt trước, gội sau.",ra:[["Stylist nhận khách", "Khi khách vừa lên ghế", "\"Dạ anh Đức, em là Long, để anh đợi lâu em xin lỗi anh. Giờ em làm kỹ cho anh nhé.\""]],g:'F',n:1,t:'Khách chờ quá lâu, bức xúc, to tiếng hoặc đòi về',s:'Khách chờ 30 phút, lên giọng với Supporter tại khu chờ, các khách khác đang nhìn.',
 tam:'Cảm xúc đã vượt ngưỡng. Khách cần được thừa nhận cảm xúc, cần có người đủ thẩm quyền đứng ra và cần được giải quyết ngay.',
 y:'Hạ nhiệt khi được lắng nghe và có hành động cụ thể.',
 x:'Cãi lại hoặc đẩy cho người khác thì khách to tiếng hơn, khách xung quanh cũng mất thiện cảm.',
 m:'Được nghe, được xin lỗi, được ưu tiên xử lý, ở chỗ riêng.',
 sup:['Không cãi, không giải thích dài: "Dạ em hiểu anh không vui vì phải chờ, em xin lỗi anh"','Gọi SM ngay','Mời khách sang khu vực riêng, mời nước'],
 sm:['Ra trong vòng 2 phút','Lắng nghe hết, nhắc lại ý khách, xin lỗi','Đưa phương án cụ thể: ưu tiên phục vụ ngay / đặt lại / bù đắp theo thẩm quyền','Sau đó cùng Supporter rút kinh nghiệm vì sao không cập nhật kịp'],
-ok:'"Dạ em hiểu anh không vui vì phải chờ, em xin lỗi anh. Em mời quản lý ra giải quyết cho anh ngay ạ. Em mời anh qua bên này ngồi, dùng chút nước nhé."',
-no:'"Em đã làm đúng quy trình rồi anh." Hoặc gọi người khác ra rồi đi luôn.',
-smw:'Trong vòng 2 phút sau khi Supporter gọi.',sms:'"Dạ em là quản lý salon. Em hiểu anh không vui vì phải chờ lâu, đó là lỗi của salon trong việc sắp xếp và báo cho anh. Em sắp xếp anh vào ghế tiếp theo ngay bây giờ ạ."',smt:'(Sau ca, nói riêng) "Mình cùng xem lại: lần cuối cập nhật cho khách là lúc nào, con số báo có đúng không. Lần sau quá 10 phút thì gọi anh/chị sớm hơn."'},
-{id:'F2',g:'F',n:1,t:'Khách quay lại sau một lần chờ tệ',s:'Lịch sử ghi khách từng bỏ về hoặc phàn nàn chờ lâu lần trước.',
+ok:'"Dạ em hiểu anh đang không vui vì phải chờ lâu, em xin lỗi anh. Em mời quản lý ra gặp anh ngay ạ. Anh qua đây ngồi, em lấy nước cho anh nhé."',
+no:'"Em làm đúng quy trình rồi anh." Hoặc gọi người khác ra rồi đi luôn.',
+smw:'Trong vòng 2 phút sau khi Supporter gọi.',sms:'"Dạ em là quản lý ở đây ạ. Để anh chờ lâu mà không ai báo, lỗi này là của bên em, em xin lỗi anh. Em xếp anh vào ghế tiếp theo ngay bây giờ ạ."',smt:'(Sau ca, nói riêng) "Mình cùng xem lại nhé: lần cuối báo khách là lúc nào, con số báo có đúng không. Lần sau quá 10 phút thì gọi mình sớm hơn."'},
+{id:'F2',dp:"",ra:[["Stylist quen", "Ra chào khi khách check-in", "\"Anh Bình, lâu rồi mới gặp anh! Hôm nay em làm cho anh đúng giờ nhé.\""]],g:'F',n:1,t:'Khách quay lại sau một lần chờ tệ',s:'Lịch sử ghi khách từng bỏ về hoặc phàn nàn chờ lâu lần trước.',
 tam:'Đến với tâm thế dè chừng, đang kiểm tra xem salon có thay đổi không.',
 y:'Thấy salon nhớ và trân trọng mình, có thể trở thành khách trung thành.',
 x:'Lặp lại chuyện cũ thì mất khách vĩnh viễn.',
 m:'Được nhận ra và được đối xử chu đáo hơn mức bình thường.',
 sup:['Xem ghi chú lịch sử khách khi check-in','Báo con số chính xác, cập nhật dày hơn','Báo SM để SM ra chào'],
 sm:['Ra chào và ghi nhận lần trước','Đảm bảo lần này đúng hẹn'],
-ok:'"Dạ chào anh Bình, cảm ơn anh đã quay lại ạ! Anh ngồi nghỉ một chút, khoảng 5 phút nữa bạn Long làm cho anh. Em báo quản lý ra chào anh ạ."',
+ok:'"Dạ em chào anh Bình, cảm ơn anh lại ghé bên em ạ! Anh ngồi nghỉ chút, khoảng 5 phút nữa bạn Long làm cho anh. Em báo quản lý ra chào anh nhé."',
 no:'Đối xử như mọi lần, để lặp lại cảnh chờ không rõ thời gian.',
-smw:'Ra chào ngay khi khách check-in.',sms:'"Dạ chào anh Bình, em là quản lý salon. Lần trước để anh chờ lâu, em xin lỗi anh. Hôm nay em sắp xếp riêng cho anh, khoảng 5 phút nữa bạn Long làm cho anh ạ."',smt:'"Anh Bình lần trước bỏ về vì chờ. Hôm nay ưu tiên đúng giờ, ai phục vụ thì gọi tên và hỏi thăm anh ấy."'},
+smw:'Ra chào ngay khi khách check-in.',sms:'"Dạ em chào anh Bình, em là quản lý ở đây ạ. Lần trước để anh chờ lâu, em xin lỗi anh. Hôm nay em xếp sẵn cho anh rồi, khoảng 5 phút nữa bạn Long làm cho anh ạ."',smt:'"Anh Bình lần trước bỏ về vì đợi lâu. Hôm nay làm đúng giờ cho anh ấy, ai phục vụ thì gọi tên và hỏi thăm anh ấy nhé."'},
 ];
 const grp=['Tất cả',...Object.keys(G)];
 let cur='Tất cả';
@@ -724,10 +788,11 @@ const fl=$('#flt');
 fl.innerHTML=grp.map(k=>`<button type="button" data-g="${k}" aria-pressed="${k===cur}">${k==='Tất cả'?'Tất cả ('+C.length+')':G[k]+' ('+C.filter(c=>c.g===k).length+')'}</button>`).join('');
 const li=a=>'<ol>'+a.map(x=>`<li>${esc(x)}</li>`).join('')+'</ol>';
 function rc(){
- $('#cases').innerHTML=C.filter(c=>cur==='Tất cả'||c.g===cur).map(c=>`<details class="case"><summary><span class="id">${c.id}</span><span class="tt">${esc(c.t)} ${c.n?'<span class="chip n">Bổ sung</span>':''}<small>${esc(G[c.g])} · ${esc(c.s)}</small></span><span class="arr" aria-hidden="true">›</span></summary>
+ $('#cases').innerHTML=C.filter(c=>cur==='Tất cả'||c.g===cur).map(c=>`<details class="case"><summary><span class="id">${c.id}</span><span class="tt">${esc(c.t)} <small>${esc(G[c.g])} · ${esc(c.s)}</small></span><span class="arr" aria-hidden="true">›</span></summary>
  <div class="flow"><div><h4>Tâm lý · nhu cầu</h4><p>${esc(c.tam)}</p></div><div class="y"><h4>Khi được đáp ứng</h4><p>${esc(c.y)}</p></div><div class="x"><h4>Khi không được đáp ứng</h4><p>${esc(c.x)}</p></div><div><h4>Mong muốn được đối xử</h4><p>${esc(c.m)}</p></div></div>
  <div class="roles"><div class="role"><div class="rh">Supporter <span>· báo tin và chăm sóc</span></div>${li(c.sup)}<div class="sy y"><b>Supporter nên nói</b>${esc(c.ok)}</div><div class="sy x"><b>Tránh</b>${esc(c.no)}</div></div>
- <div class="role"><div class="rh sm">SM <span>· chịu trách nhiệm và quyết định</span></div><div class="when"><b>Khi nào ra mặt:</b> ${esc(c.smw)}</div>${li(c.sm)}${c.sms?`<div class="sy y"><b>SM nói với khách</b>${esc(c.sms)}</div>`:`<div class="sy n">SM không cần nói trực tiếp với khách trong tình huống này.</div>`}<div class="sy t"><b>SM giao việc cho đội</b>${esc(c.smt)}</div></div></div></details>`).join('');
+ <div class="role"><div class="rh sm">SM <span>· chịu trách nhiệm và quyết định</span></div><div class="when"><b>Khi nào ra mặt:</b> ${esc(c.smw)}</div>${li(c.sm)}${c.sms?`<div class="sy y"><b>SM nói với khách</b>${esc(c.sms)}</div>`:`<div class="sy n">SM không cần nói trực tiếp với khách trong tình huống này.</div>`}<div class="sy t"><b>SM giao việc cho đội</b>${esc(c.smt)}</div></div></div>
+ ${c.dp||c.ra.length?`<div class="xt">${c.dp?`<div class="dp"><div class="xh">Điều phối luồng</div><p>${esc(c.dp)}</p></div>`:''}${c.ra.length?`<div class="ra"><div class="xh">Stylist · Skinner ra mặt</div>${c.ra.map(r=>`<div class="ri"><b>${esc(r[0])}</b><span class="w">${esc(r[1])}</span><span class="q">${esc(r[2])}</span></div>`).join('')}</div>`:''}</div>`:''}</details>`).join('');
 }
 fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.g;fl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));rc()});
 rc();
@@ -738,7 +803,7 @@ const AG=[
 [15,'Phút chờ trong đầu khách','7 điều làm phút chờ dài hơn thực tế, hành trình cảm xúc của khách khi chờ, 4 nhu cầu khi chờ','Nhận thức'],
 [15,'Khung 5C','Chào ngay, Con số, Chọn, Chăm, Cảm ơn. 5 câu cấm nói. Supporter và SM nói khác nhau ở đâu','Kỹ năng'],
 [30,'Tình huống & đóng vai','Breakout 5–6 người, mỗi nhóm 2 tình huống, đóng vai đủ 3 người: khách, Supporter, SM (SM ra mặt đúng ngưỡng). 1 người quan sát theo 5C và bảng phân vai. Sau đó về phòng chung chia sẻ','Tình huống'],
-[10,'Vai trò SM và GĐKV','Quản lý tải trước khi phải xử lý cảm xúc khách, ngưỡng leo thang, cách SM ra gặp khách','Kỹ năng'],
+[10,'Vai trò SM, điều phối luồng','Quản lý tải trước khi phải xử lý cảm xúc khách, đảo bước gội cắt (gội trước, cắt trước gội sau), Stylist Skinner ra mặt, ngưỡng leo thang','Kỹ năng'],
 [10,'Bài test','10 câu trên điện thoại, làm ngay trong buổi','Đánh giá'],
 [5,'Cam kết hành động','Mỗi salon ghi 1 việc sẽ làm từ ca ngày mai. Hướng dẫn checklist quan sát','AKD'],
 ];
@@ -772,10 +837,10 @@ const S=[
 n:'Chào học viên, giới thiệu mục tiêu buổi học: sau 90 phút, ai cũng biết nói gì và làm gì khi khách phải chờ.'},
 {h:`${bg('khu-cho','center 88%')}<div class="ov"></div><div class="pad"><div class="lt" style="margin:auto 0"><div class="k">Câu hỏi mở đầu</div><div class="hug" style="font-size:clamp(18px,4.8cqi,54px);margin-top:1cqi">Lần gần nhất bạn phải chờ ở đâu đó, bạn đã nghĩ gì trong đầu?</div><div class="sub" style="margin-top:2cqi">Gõ 1 câu lên khung chat</div></div></div>`,
 n:'Cho học viên 1 phút gõ câu trả lời lên chat, đọc to 4–5 câu. Thường sẽ gặp các ý: "không biết bao lâu", "chẳng ai nói gì", "người đến sau lại được làm trước". Đây chính là nội dung của bài.'},
-{h:split('salon-dong','center','Giờ cao điểm tại salon','Vì sao hôm nay','Chờ thì khó tránh, cảm giác khi chờ do mình quyết định',
-`<div class="row" style="--n:1;gap:1cqi;margin-top:.6cqi"><div class="bx" style="display:grid;grid-template-columns:22cqi 1fr;align-items:center"><span class="big">02/01–04/02</span><span>Cao điểm Tết. Đông khách và thiếu thợ cùng lúc ở cả 56 salon.</span></div><div class="bx" style="display:grid;grid-template-columns:22cqi 1fr;align-items:center"><span class="big">Lúc chờ</span><span>Là lúc dễ mất khách nhất: khách chưa được phục vụ, chỉ thấy thời gian của mình đang trôi.</span></div><div class="bx" style="display:grid;grid-template-columns:22cqi 1fr;align-items:center"><span class="big">Bạn</span><span>Supporter và SM là người làm cho 15 phút chờ trôi nhanh hay dài lê thê.</span></div></div>`,1),
+{h:split('ca-dong','center','Giờ cao điểm tại salon','Vì sao hôm nay','Chờ thì khó tránh, cảm giác khi chờ do mình quyết định',
+`<div class="row" style="--n:1;gap:1cqi;margin-top:.6cqi"><div class="bx" style="display:grid;grid-template-columns:22cqi 1fr;align-items:center"><span class="big">15/01–04/02</span><span>Cao điểm Tết. Đông khách và thiếu thợ cùng lúc ở cả 56 salon.</span></div><div class="bx" style="display:grid;grid-template-columns:22cqi 1fr;align-items:center"><span class="big">Lúc chờ</span><span>Là lúc dễ mất khách nhất: khách chưa được phục vụ, chỉ thấy thời gian của mình đang trôi.</span></div><div class="bx" style="display:grid;grid-template-columns:22cqi 1fr;align-items:center"><span class="big">Bạn</span><span>Supporter và SM là người làm cho 15 phút chờ trôi nhanh hay dài lê thê.</span></div></div>`,1),
 n:'Nhấn mạnh: không ai trách bạn vì salon đông. Điều chúng ta làm được là cách khách cảm thấy trong lúc chờ.'},
-{h:`<div class="vs"><div class="g">${im('cho-dong','center')}<div class="sh"></div><div class="t"><b>Không ai nói gì</b>Khách nhìn đồng hồ, tự đoán, nghĩ salon quên mình. 15 phút dài lê thê.</div></div><div class="c">${im('hoi-khach','center 70%')}<div class="sh"></div><div class="t"><b>Có người báo và hỏi han</b>Khách biết bao lâu, có nước, có lựa chọn. 15 phút trôi nhanh.</div></div></div><div class="hd">Cùng 15 phút, hai cảm giác</div>`,
+{h:`<div class="vs"><div class="g">${im('khach-ngoi-im','center 60%')}<div class="sh"></div><div class="t"><b>Không ai nói gì</b>Khách nhìn đồng hồ, tự đoán, nghĩ salon quên mình. 15 phút dài lê thê.</div></div><div class="c">${im('hoi-khach','center 70%')}<div class="sh"></div><div class="t"><b>Có người báo và hỏi han</b>Khách biết bao lâu, có nước, có lựa chọn. 15 phút trôi nhanh.</div></div></div><div class="hd">Cùng 15 phút, hai cảm giác</div>`,
 n:'Hỏi: bức ảnh nào giống salon mình vào giờ cao điểm nhất? Điểm khác nhau giữa hai bên không nằm ở số phút, mà ở việc có người giao tiếp với khách hay không.'},
 {h:`<div class="pad"><div class="k">Phút chờ trong đầu khách</div><h3>7 điều làm phút chờ dài hơn thực tế</h3><div class="row" style="--n:4;margin-top:2.4cqi;flex:1;align-content:start">
 ${[['hg','Không có việc gì làm','Mời nước, gợi ý chọn kiểu tóc'],['dr','Chưa được bắt đầu','Ghi nhận khách ngay từ cửa'],['ck','Không biết bao lâu','Luôn có con số'],['qs','Không biết vì sao','Nói ngắn lý do'],['sc','Thấy bất công','Giải thích thứ tự'],['ht','Đang lo lắng','Trấn an: "lịch em vẫn giữ"'],['pr','Chờ một mình','5–7 phút hỏi han 1 lần']].map(x=>`<div class="bx">${ic(x[0])}<b>${x[1]}</b><span style="color:#18794e">→ ${x[2]}</span></div>`).join('')}
@@ -791,72 +856,87 @@ n:'Đọc lần lượt từng ô: nửa trên là điều làm khách thấy l�
 <text x="560" y="170" font-size="24" font-weight="800" fill="#203965">Có cập nhật</text><text x="560" y="198" font-size="18" fill="#203965">● = một lần quay lại báo</text></svg></div><div style="font-size:clamp(9px,1.3cqi,14px);color:#566176">Hình minh họa khái niệm, không phải số liệu đo</div></div>`,
 n:'Mỗi chấm xanh là một lần Supporter quay lại cập nhật trước khi hết thời gian đã hứa: cảm xúc của khách được kéo về mức ổn.'},
 {h:`<div class="pad"><div class="k">Khách cần gì khi chờ</div><h3>4 nhu cầu</h3><div class="pc" style="margin-top:2cqi">
-${[['chao-khach','center 30%','Được nhìn thấy','"Có người biết mình đã đến"'],['hoi-khach','center 70%','Được biết','"Bao lâu, vì sao, mình thứ mấy"'],['khu-cho','center 60%','Được công bằng','"Không ai chen trước mình"'],['khach-quen','center 70%','Được tự quyết','"Mình có lựa chọn"']].map(x=>`<div>${im(x[0],x[1])}<div class="t"><b>${x[2]}</b><span>${x[3]}</span></div></div>`).join('')}</div></div>`,
+${[['quay-tu-van','center 55%','Được nhìn thấy','"Có người biết mình đã đến"'],['tren-ghe','center 45%','Được biết','"Bao lâu, vì sao, mình thứ mấy"'],['den-luot','center 50%','Được công bằng','"Không ai chen trước mình"'],['khach-chon','center 40%','Được tự quyết','"Mình có lựa chọn"']].map(x=>`<div>${im(x[0],x[1])}<div class="t"><b>${x[2]}</b><span>${x[3]}</span></div></div>`).join('')}</div></div>`,
 n:'Bốn nhu cầu này dẫn thẳng tới khung 5C ở slide sau.'},
 {d:1,h:`<div class="pad"><div class="k">Khung chung cho mọi tình huống chờ</div><h3>5C</h3><div class="fc" style="margin-top:2cqi">
-${[['supporter','center 25%','Chào ngay','Trong 10 giây, kể cả khi đang bận'],['hoi-khach','center 70%','Con số','Bao lâu + vì sao + thứ mấy'],['salon-dong','center 40%','Chọn','2–3 phương án để khách tự quyết'],['khu-cho','center 60%','Chăm','Nước, chỗ ngồi, cập nhật trước mốc'],['chao-khach','center 30%','Cảm ơn','Khi bắt đầu phục vụ và lúc tiễn']].map(x=>`<div>${im(x[0],x[1])}<div class="t"><b>${x[2]}</b><span>${x[3]}</span></div></div>`).join('')}</div></div>`,
+${[['mo-cua-don-sl','center','Chào ngay','Trong 10 giây, kể cả khi đang bận'],['check-in','center 50%','Con số','Bao lâu + vì sao + thứ mấy'],['tu-van','center 55%','Chọn','2–3 phương án để khách tự quyết'],['cham-khach','center 50%','Chăm','Nước, chỗ ngồi, cập nhật trước mốc'],['tien-khach','center 50%','Cảm ơn','Khi bắt đầu phục vụ và lúc tiễn']].map(x=>`<div>${im(x[0],x[1])}<div class="t"><b>${x[2]}</b><span>${x[3]}</span></div></div>`).join('')}</div></div>`,
 n:'Cho cả lớp đọc to 5C cùng lúc. Đây là phần cần thuộc. Các slide sau đi vào từng chữ C.'},
 {h:split('supporter','center 25%','C1','C1 · Chào ngay','Trong 10 giây, khách phải biết có người đã thấy mình',
 `<div class="row" style="--n:2;margin-top:1cqi"><div class="bx"><b>Đang rảnh</b>Đứng dậy, nhìn vào mắt khách, mỉm cười, chào bằng tên nếu biết</div><div class="bx"><b>Đang bận tay</b>Không cần dừng việc đang làm: gật đầu, nhìn khách và nói một câu</div></div><div style="margin-top:auto">${ok('"Em chào anh, anh ngồi chờ em một chút, em ra ngay ạ!"')}${no('Cúi mặt làm tiếp, để khách đứng ở cửa không ai hỏi')}</div>`),
 n:'Thực hành: mỗi người nói to câu chào khi đang bận. Nhấn mạnh: chỉ cần có người chào là khách đã thấy mình được "vào hàng".'},
 {h:`<div class="pad"><div class="k">C2 · Con số</div><h3>Một câu báo chờ đủ ý có 4 phần</h3><div class="eq" style="margin-top:2cqi">
-<div class="bx"><b>Bao lâu</b>"khoảng 15 phút"</div><span class="op">+</span><div class="bx"><b>Vì sao</b>"trước anh có 3 khách"</div><span class="op">+</span><div class="bx"><b>Thứ mấy</b>"anh là người thứ 4"</div><span class="op">+</span><div class="bx"><b>Khi nào báo lại</b>"trước khi hết 15 phút"</div></div>
-<div class="row" style="--n:2;margin-top:2.4cqi;flex:1;align-items:start"><div>${no('"Chút xíu nữa thôi anh."')}${ok('"Anh chờ khoảng 15 phút ạ, trước anh có 3 khách. Trước khi hết 15 phút em sẽ báo lại anh."')}</div>
+<div class="bx"><b>Bao lâu</b>"khoảng 15 phút"</div><span class="op">+</span><div class="bx"><b>Vì sao</b>"trước anh có 3 khách"</div><span class="op">+</span><div class="bx"><b>Thứ mấy</b>"anh là người thứ 4"</div><span class="op">+</span><div class="bx"><b>Khi nào báo lại</b>"chưa tới 15 phút em báo lại"</div></div>
+<div class="row" style="--n:2;margin-top:2.4cqi;flex:1;align-items:start"><div>${no('"Chút xíu nữa thôi anh."')}${ok('"Anh chờ khoảng 15 phút ạ, trước anh có 3 khách. Chưa tới 15 phút em quay lại báo anh."')}</div>
 <div class="bx" style="background:#fff;border:2px solid #eef2f8"><b>Báo dư 3–5 phút</b><div class="bar"><span>Thực tế</span><i style="width:66%;background:#203965">12 phút</i></div><div class="bar"><span>Báo khách</span><i style="width:82%;background:#e4572e">15 phút</i></div><span style="color:#18794e;font-weight:700">Xong sớm hơn lời hứa thì khách vui. Trễ hơn lời hứa thì khách giận.</span></div></div></div>`,
 n:'Cho từng người ghép câu đủ 4 phần với số liệu salon mình. Không bao giờ dùng "chút xíu", "nhanh thôi".'},
-{h:split('hoi-khach','center 70%','C3','C3 · Chọn','Đưa 2–3 phương án, để khách tự quyết',
-`<div class="row" style="--n:2;margin-top:1cqi;flex:1;align-content:start">${[['ck','Chờ thợ quen','kèm con số rõ ràng'],['sw','Thợ cùng bậc làm ngay','giới thiệu ngắn về thợ'],['cl','Đặt khung khác','Supporter đặt giúp luôn'],['ph','Đi rồi quay lại','salon gọi trước 5–10 phút']].map(x=>`<div class="bx">${ic(x[0])}<b>${x[1]}</b>${x[2]}</div>`).join('')}</div><div>${ok('"Anh chọn thế nào em sắp xếp thế ấy ạ."')}</div>`,1),
+{h:split('menu-dv','center 40%','C3','C3 · Chọn','Đưa 2–3 phương án, để khách tự quyết',
+`<div class="row" style="--n:2;margin-top:1cqi;flex:1;align-content:start">${[['ck','Chờ thợ quen','kèm con số rõ ràng'],['sw','Thợ cùng bậc làm ngay','giới thiệu ngắn về thợ'],['cl','Đặt khung khác','Supporter đặt giúp luôn'],['ph','Đi rồi quay lại','salon gọi trước 5–10 phút']].map(x=>`<div class="bx">${ic(x[0])}<b>${x[1]}</b>${x[2]}</div>`).join('')}</div><div>${ok('"Anh chọn sao em xếp vậy ạ."')}</div>`,1),
 n:'Khách tự chọn thì sẽ chấp nhận chờ dễ hơn nhiều so với bị xếp sẵn. Không ép, không thuyết phục.'},
-{h:split('khu-cho','center 60%','C4','C4 · Chăm','Lấp khoảng chờ và quay lại trước khi hết thời gian đã hứa',
+{h:split('goi-dau','center 45%','C4','C4 · Chăm','Lấp khoảng chờ và quay lại trước khi hết thời gian đã hứa',
 `<div class="row" style="--n:3;margin-top:1cqi">${[['cu','Mời nước','bằng cả hai tay'],['pr','Chỗ ngồi tốt','khách quen thì chọn chỗ dễ thấy'],['qs','Chọn kiểu tóc trước','cho nhanh phần tư vấn']].map(x=>`<div class="bx">${ic(x[0])}<b>${x[1]}</b>${x[2]}</div>`).join('')}</div>
 <div style="margin-top:auto"><b style="color:#203965">Nhịp cập nhật</b><div class="tlc"><div class="a">0'<br>Chào + con số</div><div>5'<br>Mời nước</div><div>10'<br>Cập nhật</div><div class="a">trước 15'<br>Báo lại</div><div>Mời lên ghế<br>+ cảm ơn</div></div></div>`),
-n:'Nguyên tắc vàng: quay lại TRƯỚC mốc đã hứa, kể cả khi chưa có tin mới. "Dạ em báo anh: còn khoảng 3 phút nữa ạ."'},
+n:'Nguyên tắc vàng: quay lại TRƯỚC mốc đã hứa, kể cả khi chưa có tin mới. "Dạ còn khoảng 3 phút nữa là tới anh rồi ạ."'},
 {h:split('chao-khach','center 30%','C5','C5 · Cảm ơn','Khép lại phút chờ bằng lời cảm ơn',
-`<div class="row" style="--n:1;margin-top:1cqi"><div><b style="color:#203965">Khi bắt đầu phục vụ</b>${ok('"Em cảm ơn anh đã chờ ạ. Mời anh lên ghế."')}</div><div><b style="color:#203965">Khi tiễn khách</b>${ok('"Lần sau anh đặt lịch trước để em giữ khung đẹp cho anh, khỏi phải chờ nhé ạ."')}</div></div>`),
+`<div class="row" style="--n:1;margin-top:1cqi"><div><b style="color:#203965">Khi bắt đầu phục vụ</b>${ok('"Dạ em cảm ơn anh đã chịu khó đợi, mời anh vào ghế ạ."')}</div><div><b style="color:#203965">Khi tiễn khách</b>${ok('"Lần sau anh đặt lịch trước, em giữ giờ đẹp cho anh, khỏi phải chờ nhé ạ."')}</div></div>`),
 n:'Gợi ý đặt lịch chỉ nói lúc tiễn, khi khách đã vui. Không nói lúc khách đang chờ vì nghe như trách.'},
 {h:`<div class="pad"><div class="k">5 câu cấm nói</div><h3>Câu nào cũng làm khách thấy mình có lỗi hoặc bị bỏ mặc</h3><div class="pr" style="margin-top:2cqi">
-${[['"Anh đến muộn nên phải chờ thôi."','"Anh đến rồi ạ! Lịch của anh em vẫn giữ."'],['"Anh không đặt lịch thì chịu khó."','"Em có 3 cách cho anh ạ…"'],['"Chút xíu nữa thôi anh."','"Khoảng 15 phút, anh là người thứ 4."'],['"Tại bạn kia làm lâu."','"Lịch đang trễ 10 phút, em xin lỗi anh."'],['"Em làm đúng quy trình rồi."','"Em hiểu anh không vui, em xin lỗi anh."']].map(x=>`<div><div class="bub no"><span class="s">${x[0]}</span></div><div class="arr">↓</div><div class="bub ok">${x[1]}</div></div>`).join('')}</div></div>`,
+${[['"Anh đến muộn nên phải chờ thôi."','"Anh đến rồi ạ! Lịch của anh em vẫn giữ."'],['"Anh không đặt lịch thì chịu khó."','"Em có 3 cách cho anh ạ…"'],['"Chút xíu nữa thôi anh."','"Khoảng 15 phút, anh là người thứ 4."'],['"Tại bạn kia làm lâu."','"Bên em đang trễ 10 phút, em xin lỗi anh."'],['"Em làm đúng quy trình rồi."','"Em hiểu anh không vui, em xin lỗi anh."']].map(x=>`<div><div class="bub no"><span class="s">${x[0]}</span></div><div class="arr">↓</div><div class="bub ok">${x[1]}</div></div>`).join('')}</div></div>`,
 n:'Đọc từng cặp. Hỏi: tuần này mình đã lỡ nói câu nào ở hàng trên chưa? Câu nào ở hàng trên cũng đổ lỗi hoặc né trách nhiệm.'},
 {h:`<div class="pad"><div class="k">Phân vai</div><h3>Hai vai, hai cách nói</h3><div class="row" style="--n:2;flex:1;min-height:0;margin-top:1.6cqi">
-${[['','Supporter','Báo tin và chăm sóc · luôn ở tuyến đầu',[['Mở lời','"Dạ em chào anh… Em báo anh…"'],['Xin lỗi','"Em xin lỗi anh vì phải chờ ạ."'],['Câu chốt','"Trước khi hết 15 phút em báo lại anh."'],['Gặp việc vượt quyền','"Em xin phép mời quản lý ra trao đổi với anh ngay ạ." Không tự hứa bù đắp, đổi thứ tự']]],['o','SM','Chịu trách nhiệm và quyết định · ra mặt theo ngưỡng',[['Mở lời','"Dạ em là quản lý salon…"'],['Xin lỗi','"Đó là lỗi của salon, em xin lỗi anh."'],['Câu chốt','"Em đã sắp xếp… Có thay đổi em trực tiếp báo anh."'],['Giao việc cho đội','"Long nhận khách 18h ngay. Supporter nhắn khách 18h30 lùi 10 phút."']]]].map(c=>`<div class="rc ${c[0]}"><div class="hd2">${c[1]}<span>${c[2]}</span></div><div class="ri">${c[3].map(x=>`<div><b>${x[0]}</b>${x[1]}</div>`).join('')}</div></div>`).join('')}</div></div>`,
+${[['','Supporter','Báo tin và chăm sóc · luôn ở tuyến đầu',[['Mở lời','"Dạ em chào anh… Em báo anh…"'],['Xin lỗi','"Để anh đợi, em xin lỗi anh ạ."'],['Câu chốt','"Chưa tới 15 phút em quay lại báo anh."'],['Gặp việc vượt quyền','"Dạ để em mời quản lý ra gặp anh ngay ạ." Không tự hứa bù đắp, đổi thứ tự']]],['o','SM','Chịu trách nhiệm và quyết định · ra mặt theo ngưỡng',[['Mở lời','"Dạ em là quản lý ở đây ạ…"'],['Xin lỗi','"Lỗi này là của bên em, em xin lỗi anh."'],['Câu chốt','"Em xếp cho anh rồi… Có gì thay đổi em báo anh luôn."'],['Giao việc cho đội','"Long nhận khách 6 giờ luôn nhé. Supporter nhắn khách 6 rưỡi lùi 10 phút."']]]].map(c=>`<div class="rc ${c[0]}"><div class="hd2">${c[1]}<span>${c[2]}</span></div><div class="ri">${c[3].map(x=>`<div><b>${x[0]}</b>${x[1]}</div>`).join('')}</div></div>`).join('')}</div></div>`,
 n:'Nhấn mạnh: Supporter mời SM không phải là đẩy việc, mà là đưa người có quyền tới. SM ra mặt phải xưng danh, nhận lỗi thay salon và đưa ra cam kết cụ thể. Bảng đầy đủ ở tab "Bộ tình huống".'},
-{d:1,h:`<div class="pad"><div class="k">Bản đồ tình huống</div><h3>16 tình huống, 7 nhóm</h3><div class="row" style="--n:4;margin-top:2cqi;flex:1">
-${[['Cao điểm Tết','Chắc chắn chờ 30–60 phút',1],['Có đặt lịch','Đến muộn, có hoặc không chọn thợ',2],['Chưa đặt lịch','Muốn chọn thợ / không chọn ai',2],['Lỗi phía salon','Thợ vắng, trễ lịch, sự cố',3],['Chờ giữa hành trình','Gội xong chờ cắt, chờ thanh toán',1],['Khách đặc thù','Vội, đi nhóm, đến sớm, thấy bất công, làm UND',5],['Leo thang','Bức xúc, quay lại sau lần chờ tệ',2]].map(x=>`<div class="bx"><span class="big" style="color:#ffb39d">${x[2]}</span><b style="margin-top:.4em">${x[0]}</b>${x[1]}</div>`).join('')}
+{d:1,h:`<div class="pad"><div class="k">Bản đồ tình huống</div><h3>20 tình huống, 7 nhóm</h3><div class="row" style="--n:4;margin-top:2cqi;flex:1">
+${[['Cao điểm Tết','Chắc chắn chờ 30–60 phút',1],['Có đặt lịch','Đến muộn, có hoặc không chọn thợ',2],['Chưa đặt lịch','Muốn chọn thợ / không chọn ai',2],['Phía salon','Thợ vắng, trễ lịch, sự cố, ít thợ, thợ rảnh chưa đủ năng lực, hết ghế chờ',6],['Chờ giữa hành trình','Gội xong chờ cắt, đảo cắt trước gội sau',2],['Khách đặc thù','Vội, đi nhóm, đến sớm, thấy bất công, làm UND',5],['Leo thang','Bức xúc, quay lại sau lần chờ tệ',2]].map(x=>`<div class="bx"><span class="big" style="color:#ffb39d">${x[2]}</span><b style="margin-top:.4em">${x[0]}</b>${x[1]}</div>`).join('')}
 <div class="bx" style="background:#e4572e"><b style="color:#fff">Breakout</b>Mỗi nhóm nhận 2 tình huống, đóng vai khách, Supporter, SM và người quan sát</div></div></div>`,
-n:'Chia phòng breakout. Học viên mở tab "Bộ tình huống" để xem chi tiết. 4 slide tiếp theo là tình huống mẫu để làm trước cùng cả lớp.'},
+n:'Chia phòng breakout. Học viên mở tab "Bộ tình huống" để xem chi tiết. 5 slide tiếp theo là tình huống mẫu để làm trước cùng cả lớp.'},
 {h:cs('khach-quen','center 70%','A2','Đặt lịch, chọn thợ, đến muộn','Khách đặt anh Tuấn, đến muộn 20 phút',
 '"Chỉ anh Tuấn cắt mới ưng. Mình muộn rồi, liệu có mất lượt không?"',
 '"Anh muộn nên mất lượt anh Tuấn rồi."',
-'"Anh Tuấn đang làm cho một khách, khoảng 15 phút nữa xong ạ. Anh muốn chờ anh Tuấn, hay bạn Long cùng bậc làm ngay ạ?"',
+'"Anh Tuấn đang cắt cho anh Quang, khoảng 15 phút nữa xong ạ. Anh muốn đợi anh Tuấn, hay để bạn Long làm luôn cho anh ạ?"',
 'ra mặt khi khách chờ thợ quen quá 15 phút',
-'"Em là quản lý salon. Em đã xếp anh Tuấn làm cho anh ngay sau khách này. Em mời anh đi gội trước để anh đỡ mất thời gian ạ."'),
-n:'Supporter: không nhắc chuyện muộn, có con số, có lựa chọn. SM giao việc: "Tuấn ơi, khách quen anh Hùng đang chờ, em ra chào anh ấy 10 giây nhé. Khách 17h30 không chọn thợ thì chuyển sang Long."'},
-{h:cs('salon-dong','center 40%','C1','Lỗi phía salon','Thợ khách đã chọn phải về đột xuất',
+'"Em là quản lý ở đây ạ. Em xếp anh Tuấn làm cho anh ngay sau khách này rồi. Giờ em mời anh đi gội trước cho đỡ mất thời gian nhé."'),
+n:'Supporter: không nhắc chuyện muộn, có con số, có lựa chọn. SM giao việc: "Tuấn ơi, anh Hùng khách quen của em đang đợi, em tranh thủ ra chào anh ấy một câu nhé. Khách 5 rưỡi không chọn thợ thì chuyển qua Long."'},
+{h:cs('ghe-trong','center 60%','C1','Lỗi phía salon','Thợ khách đã chọn phải về đột xuất',
 '"Mình đã sắp xếp đến đây. Sao không ai báo trước?"',
 '"Anh Tuấn nghỉ rồi, anh cắt người khác nhé."',
-'"Em thành thật xin lỗi anh, anh Tuấn có việc đột xuất phải về ạ. Em đề xuất bạn Long cùng bậc, hoặc đặt lại với anh Tuấn ngày mai ạ."',
+'"Em xin lỗi anh, anh Tuấn có việc gấp phải về ạ. Hay để bạn Long làm cho anh, tay nghề tương đương. Hoặc em đặt lại anh Tuấn cho anh ngày mai ạ?"',
 'ra mặt ngay, gặp từng khách đã đến',
-'"Em là quản lý salon. Salon báo anh chậm là trách nhiệm của salon, em xin lỗi anh. Em đã xếp bạn Long, đã xem kiểu tóc anh hay cắt. Lần này em xin phép bù đắp cho anh ạ."'),
-n:'Supporter không tự hứa bù đắp, chỉ SM quyết. SM giao việc: "Supporter lọc danh sách khách đặt anh Tuấn chiều nay, nhắn theo mẫu. Long nhận khách 17h, xem trước lịch sử kiểu tóc."'},
-{h:cs('khu-cho','center 60%','C2','Lỗi phía salon · dễ làm khách giận nhất','Khách đến đúng giờ, salon trễ lịch',
+'"Em là quản lý ở đây ạ. Bên em báo anh chậm, lỗi này của bên em, em xin lỗi anh. Em xếp bạn Long rồi, bạn ấy xem kiểu anh hay cắt rồi. Lần này em xin gửi anh chút quà nhỏ thay lời xin lỗi ạ."'),
+n:'Supporter không tự hứa bù đắp, chỉ SM quyết. SM giao việc: "Supporter lọc giúp mình khách đặt anh Tuấn chiều nay, nhắn theo mẫu. Long nhận khách 5 giờ, xem trước kiểu tóc khách hay cắt."'},
+{h:cs('ngoi-cho','center 30%','C2','Lỗi phía salon · dễ làm khách giận nhất','Khách đến đúng giờ, salon trễ lịch',
 '"Mình đã đúng giờ rồi, sao vẫn phải chờ?"',
 'Im lặng. Hoặc "Ca trước khách uốn lâu quá anh ạ."',
-'"Anh đến rất đúng giờ ạ. Em xin lỗi, lịch đang trễ khoảng 10 phút. Trước khi hết 10 phút em báo lại anh."',
+'"Anh tới đúng giờ quá ạ. Mà bên em đang trễ khoảng 10 phút, em xin lỗi anh. Chưa tới 10 phút em quay lại báo anh ạ."',
 'ra mặt khi khách đúng giờ phải chờ quá 10 phút',
-'"Em là quản lý salon. Anh đến đúng giờ mà phải chờ, đó là lỗi của salon, em xin lỗi anh. Em đã chuyển anh sang bạn Long đang rảnh, mời anh vào luôn ạ."'),
-n:'Khác biệt rõ nhất: Supporter xin lỗi vì khách phải chờ; SM nhận đó là lỗi của salon và đưa giải pháp ngay. SM giao việc: "Tuấn đang trễ 15 phút. Khách 18h không chọn thợ thì Long nhận. Supporter nhắn khách 18h30 lùi 10 phút."'},
+'"Em là quản lý ở đây ạ. Anh tới đúng giờ mà phải đợi là lỗi bên em, em xin lỗi anh. Bạn Long đang rảnh, em mời anh vào luôn ạ."'),
+n:'Khác biệt rõ nhất: Supporter xin lỗi vì khách phải chờ; SM nhận lỗi thay salon và đưa giải pháp ngay. SM giao việc: "Tuấn đang trễ 15 phút. Khách 6 giờ không chọn thợ thì Long nhận luôn. Supporter nhắn khách 6 rưỡi lùi 10 phút nhé."'},
 {h:cs('tet-dong','center','T1','Cao điểm Tết','Chắc chắn phải chờ 30–60 phút',
 '"Sắp Tết rồi, mình còn bao nhiêu việc. Chờ ở đây có đáng không?"',
 '"Tầm 15–20 phút thôi anh." (nói giảm để giữ khách)',
-'"Em nói thật để anh chủ động: anh chờ khoảng 50 phút, em xin lỗi anh. Em lưu số, gọi anh trước 10 phút để anh quay lại vào luôn ạ."',
+'"Em nói thật là anh phải chờ khoảng 50 phút, em xin lỗi anh. Anh có việc thì cứ đi, còn 10 phút em gọi anh quay lại vào luôn ạ."',
 'chốt con số chung, 30 phút đi một vòng khu chờ',
-'"Em là quản lý salon. Hôm nay salon đông hơn dự kiến, em xin lỗi anh. Em đã xếp anh vào lượt bạn Long, khoảng 15 phút nữa. Có thay đổi em trực tiếp báo anh."'),
-n:'SM giao việc đầu ca: "Cả salon báo khách cùng một con số: hiện chờ khoảng 50 phút, 30 phút nữa cập nhật lại. Không ai báo thấp hơn." Khách được báo thật mà vẫn về thì không mất khách; khách bị báo sai mới là mất khách.'},
-{h:split('doi-ngu','center 40%','Vai trò SM','Vai trò SM','Điều phối để ít khách phải chờ, trước khi phải xử lý khách bực',
+'"Em là quản lý ở đây ạ. Hôm nay đông quá, để anh chờ lâu em xin lỗi anh. Em xếp anh vào bạn Long rồi, khoảng 15 phút nữa. Có gì thay đổi em báo anh luôn ạ."'),
+n:'SM giao việc đầu ca: "Cả salon báo khách một con số thôi nhé: đang chờ khoảng 50 phút, nửa tiếng nữa cập nhật lại. Không ai báo ít hơn." Khách được báo thật mà vẫn về thì không mất khách; khách bị báo sai mới là mất khách.'},
+{h:cs('it-tho','center','C4','Phía salon · ít thợ','Salon đông, chỉ 3 thợ đi làm, ghế trống',
+'"Ghế trống cả kia, sao không ai làm cho mình?"',
+'"Bạn kia nghỉ ốm, mấy bạn mới chưa tuyển được anh ạ."',
+'"Dạ hôm nay bên em có 3 anh thợ đang làm nên mấy ghế kia trống ạ. Anh chờ khoảng 35 phút. Anh ngồi đợi, hay em lưu số, còn 10 phút em gọi anh ạ?"',
+'ra mặt khi chờ dự kiến trên 20 phút',
+'"Em là quản lý ở đây ạ. Hôm nay bên em thiếu thợ, là do bên em sắp xếp chưa tốt, em xin lỗi anh. Em gọi thêm một bạn thợ rồi, khoảng 20 phút nữa tới. Anh vẫn giữ đúng lượt ạ."'),
+n:'Báo theo số thợ đang làm, không theo số ghế. Không kể chuyện nội bộ. Hỏi thêm cả lớp: khách muốn uốn mà thợ rảnh chưa đủ năng lực (C5) thì sao? Đáp: nói thật cần thợ chuyên, đưa giờ rảnh của thợ chuyên, tuyệt đối không xếp thợ chưa đủ bậc để giữ khách. SM giao việc: "Cả salon báo một con số: 35 phút. Skinner gội trước. Supporter khóa giờ 7–8 giờ tối. Mình đã xin GĐKV điều thêm 1 thợ."'},
+{h:split('sm-dieu-phoi','65% center','Vai trò SM','Vai trò SM','Điều phối để ít khách phải chờ, trước khi phải xử lý khách bực',
 `<div class="row" style="--n:1;margin-top:1cqi">${[['ck','Nhìn trước 30 phút','Thợ nào sắp trễ lịch? Khách nào sắp đến khung đang trễ thì nhắn báo trước'],['sw','Điều phối','Chuyển khách không chọn thợ sang thợ rảnh, Skinner gội trước, bật chế độ giờ cao điểm'],['pr','Ra gặp khách trực tiếp','Khi chờ trên 20 phút, khách có dấu hiệu khó chịu, hoặc lỗi do salon']].map(x=>`<div class="bx" style="display:grid;grid-template-columns:5cqi 1fr;gap:1cqi;align-items:start">${ic(x[0])}<div><b>${x[1]}</b>${x[2]}</div></div>`).join('')}</div>`),
-n:'Ngưỡng leo thang đang là đề xuất, sẽ cập nhật theo bản chốt.'},
+n:'SM không đợi khách bực mới ra mặt: nhìn trước 30 phút để chặn chờ lâu ngay từ đầu.'},
+{h:`<div class="pad"><div class="k">Điều phối luồng</div><h3>Không để thợ đứng không, không để khách ngồi không</h3><div class="row" style="--n:3;margin-top:2cqi;flex:1;align-items:stretch">
+${[['Luồng chuẩn','Skinner, Stylist đều kịp nhịp',['Check lịch','Gội','Cắt'],-1,'"Anh Vinh ơi, em mời anh qua gội, gội xong là bạn Long cắt cho anh luôn ạ."'],['Gội trước','Stylist bận, Skinner rảnh',['Check lịch','Gội, relax','Cắt'],1,'"Anh Hùng ơi, anh Tuấn còn 15 phút, em mời anh đi gội trước, gội xong là vừa tới anh ạ."'],['Cắt trước, gội sau','Stylist rảnh, Skinner kín',['Check lịch','Cắt','Gội, sấy lại'],1,'"Anh Vinh ơi, bạn Long đang rảnh, anh cắt trước luôn nhé, cắt xong em mời anh gội sạch tóc con ạ."']].map(x=>`<div class="bx" style="display:flex;flex-direction:column;gap:1cqi"><b style="font-size:1.25em">${x[0]}</b><span style="color:#566176">${x[1]}</span><div style="display:flex;flex-direction:column;gap:.6cqi">${x[2].map((t,i)=>`<span style="border-radius:99px;padding:.3em .9em;font-weight:700;background:${i===x[3]?'#18794e':'#203965'};color:#fff;align-self:flex-start">${i+1}. ${t}</span>`).join('')}</div><div style="margin-top:auto">${ok(x[4])}</div></div>`).join('')}</div>
+<div style="margin-top:1.4cqi;font-size:.9em;color:#566176">Đảo bước luôn hỏi ý khách · Không đảo với uốn, nhuộm · Báo người làm bước sau · Khách cắt xong không chờ gội quá 5 phút</div></div>`,
+n:'Hỏi lớp: "Salon mình giờ nào hay kẹt Skinner, giờ nào hay kẹt Stylist?" Cho 2 bạn đóng vai Supporter mời khách cắt trước, gội sau.'},
+{h:split('tho-cat','center 40%','Người khách đặt ra mặt','Ai ra mặt','Khách dịu đi khi chính người mình đặt nói một câu',
+`<div class="row" style="--n:2;margin-top:1cqi;align-items:start"><div><span class="rl">Stylist được đặt</span>${ok('"Anh Hùng đợi em 10 phút nhé. Em đang cắt cho anh Quang, làm thật kỹ để anh em mình có đầu đẹp chơi Tết."')}</div><div><span class="rl" style="background:#18794e">Skinner</span>${ok('"Anh Hùng đợi em 10 phút nhé. Em đang gội kỹ, massage đủ bài cho anh Quang, lát tới anh cũng y như vậy."')}</div></div>
+<div class="bx" style="margin-top:auto"><b>Quy tắc</b>Gọi tên khách đang chờ và khách đang làm. 1–2 câu có con số. Không bỏ khách đang làm quá 30 giây, không tự hứa đổi thứ tự hay bù đắp.</div>`),
+n:'Khi nào Stylist ra: khách quen đang chờ mình, mình đang trễ lịch, khách cần thợ chuyên tư vấn. Khi nào Skinner ra: mời gội trước, gội xong mà thợ chưa rảnh.'},
 {h:`<div class="pad"><div class="k">Leo thang</div><h3>Ai xử lý ở mức nào</h3><div class="esc" style="margin-top:2.4cqi"><div style="background:#18794e"><b>≤ 10 phút</b>Supporter tự xử lý theo 5C</div><div style="background:#c98a12"><b>10–20 phút</b>Báo SM. Cập nhật khách 5 phút/lần</div><div style="background:#c2410c"><b>> 20 phút</b>Hoặc khách bực, hoặc lỗi do salon: SM ra gặp trong 2 phút</div></div>
-<div class="row" style="--n:2;margin-top:2.4cqi;flex:1;align-items:start"><div><b style="color:#203965">Supporter khi khách bực</b>${ok('"Dạ em hiểu anh không vui vì phải chờ, em xin lỗi anh. Em mời quản lý ra ngay ạ."')}</div><div><b style="color:#203965">SM mở lời</b>${ok('"Dạ em là quản lý salon. Đây là lỗi của salon trong việc sắp xếp và báo cho anh. Em sắp xếp anh vào ghế tiếp theo ngay ạ."')}</div></div><div style="font-size:clamp(9px,1.3cqi,14px);color:#566176">Ngưỡng thời gian là đề xuất, chờ chốt</div></div>`,
+<div class="row" style="--n:2;margin-top:2.4cqi;flex:1;align-items:start"><div><b style="color:#203965">Supporter khi khách bực</b>${ok('"Dạ em hiểu anh không vui vì phải chờ, em xin lỗi anh. Em mời quản lý ra ngay ạ."')}</div><div><b style="color:#203965">SM mở lời</b>${ok('"Dạ em là quản lý ở đây ạ. Để anh chờ lâu mà không ai báo, lỗi này là của bên em, em xin lỗi anh. Em xếp anh vào ghế tiếp theo luôn ạ."')}</div></div></div>`,
 n:'SM nghe hết, nhắc lại ý khách, xin lỗi, đưa phương án cụ thể. Sau ca, cùng Supporter rút kinh nghiệm vì sao không cập nhật kịp.'},
 {h:split('khach-vui','center 45%','Khách hài lòng sau khi chờ','Cam kết từ ca ngày mai','Khách đã phải chờ thì mình chăm cho chu đáo',
 `<div class="row" style="--n:1;gap:1cqi;margin-top:1cqi">${[['ht','Bài test 10 câu','Đạt từ 8 câu, làm ngay bây giờ'],['dr','Thẻ 5C','Dán tại quầy check-in, nhắc lại trong họp đầu ca 3 ngày'],['pr','Quan sát 2 tuần','GĐKV, SM dùng checklist 5C tại salon']].map(x=>`<div class="bx" style="display:grid;grid-template-columns:5cqi 1fr;gap:1cqi;align-items:start">${ic(x[0])}<div><b>${x[1]}</b>${x[2]}</div></div>`).join('')}</div><div style="margin-top:auto">${ok('Mỗi salon ghi 1 việc sẽ làm từ ca ngày mai lên khung chat')}</div>`,1),
@@ -877,15 +957,15 @@ upd();
 /* ---------- Quiz ---------- */
 const Q=[
 ['Khách đặt lịch 17h, đến 17h20. Câu mở đầu nào phù hợp nhất?',['"Anh đến muộn 20 phút nên phải chờ ạ."','"Dạ em chào anh, anh đến rồi ạ! Lịch của anh em vẫn giữ."','"Lịch của anh bị hủy rồi, anh đăng ký lại nhé."'],1,'Không nhắc lỗi đến muộn. Trấn an rằng lịch vẫn được giữ.'],
-['Câu báo chờ nào đủ ý theo C2 – Con số?',['"Chút xíu nữa thôi anh."','"Anh chờ khoảng 15 phút ạ, trước anh có 3 khách, trước khi hết 15 phút em báo lại anh."','"Nhanh thôi, anh ngồi đi."'],1,'Đủ 3 phần: thời gian, lý do/thứ tự, và hứa cập nhật.'],
+['Câu báo chờ nào đủ ý theo C2 – Con số?',['"Chút xíu nữa thôi anh."','"Anh chờ khoảng 15 phút ạ, trước anh có 3 khách, chưa tới 15 phút em quay lại báo anh."','"Nhanh thôi, anh ngồi đi."'],1,'Đủ 3 phần: thời gian, lý do/thứ tự, và hứa cập nhật.'],
 ['Thời gian chờ dự kiến thực tế là 12 phút. Nên báo khách bao nhiêu?',['10 phút cho khách vui','12 phút cho chính xác','Khoảng 15 phút'],2,'Báo dư 3–5 phút. Xong sớm hơn lời hứa thì khách vui.'],
 ['Khách đặt anh Tuấn, đến muộn, anh Tuấn đang bận 15 phút. Supporter nên làm gì?',['Tự xếp thợ khác làm ngay cho nhanh','Đưa 2 lựa chọn: chờ anh Tuấn (15 phút) hoặc thợ cùng bậc làm ngay','Báo khách đã mất lượt'],1,'Khách gắn bó với thợ quen nên cần được hỏi ý kiến và tự quyết.'],
 ['Tình huống nào dễ làm khách giận nhanh nhất?',['Khách vãng lai phải chờ 10 phút','Khách đặt lịch, đến đúng giờ nhưng salon trễ lịch','Khách đến sớm 30 phút'],1,'Khách đã làm đúng phần mình nên thấy phải chờ là bất công.'],
 ['Stylist khách đã đặt phải về đột xuất. Việc đầu tiên Supporter nên làm?',['Chờ khách đến rồi báo','Lọc danh sách khách đã đặt thợ đó và chủ động gọi/nhắn trước','Hủy toàn bộ lịch'],1,'Báo trước khi khách đến luôn tốt hơn báo khi khách đã ngồi chờ.'],
-['Khách vãng lai thấy người vừa vào đã được mời lên ghế (người đó có đặt lịch). Nên làm gì?',['Im lặng, khách tự hiểu','Chủ động giải thích về lịch hẹn và nhắc lại thứ tự, thời gian của khách','Mời khách vãng lai lên trước cho êm'],1,'Giải thích trước khi khách phải tự hỏi. Giữ công bằng cho khách đã đặt lịch.'],
-['Khách đúng giờ bị salon trễ lịch, đòi được bù đắp. Supporter nên nói gì?',['"Dạ em tặng anh gội miễn phí ạ."','"Dạ em ghi nhận ạ, em xin phép mời quản lý ra trao đổi với anh ngay."','"Cái đó em không quyết được anh ạ."'],1,'Supporter không tự hứa bù đắp. Mời SM, người có thẩm quyền, và tránh câu đẩy trách nhiệm.'],
+['Bạn Long đang rảnh, cả 3 Skinner đều đang gội. Khách kế tiếp đã chờ 10 phút. Supporter nên làm gì?',['Để khách đợi Skinner rảnh rồi mới làm đúng quy trình','Hỏi khách có muốn cắt trước, gội sau với bạn Long, báo Skinner nhận khách sau khi cắt','Mời khách lên ghế bạn Long luôn, không cần nói gì về bước gội'],1,'Lúc đông, Stylist rảnh mà Skinner kín thì đảo thành cắt trước, gội sau. Luôn hỏi ý khách và báo người làm bước sau.'],
+['Khách đúng giờ bị salon trễ lịch, đòi được bù đắp. Supporter nên nói gì?',['"Dạ em tặng anh gội miễn phí ạ."','"Dạ em hiểu rồi ạ, để em mời quản lý ra gặp anh ngay."','"Cái đó em không quyết được anh ạ."'],1,'Supporter không tự hứa bù đắp. Mời SM, người có thẩm quyền, và tránh câu đẩy trách nhiệm.'],
 ['Khách to tiếng vì chờ 30 phút. Câu nào của Supporter là phù hợp?',['"Em đã làm đúng quy trình rồi anh."','"Tại ca trước làm lâu quá anh ạ."','"Dạ em hiểu anh không vui vì phải chờ, em xin lỗi anh, em mời quản lý ra ngay ạ."'],2,'Thừa nhận cảm xúc, xin lỗi, leo thang lên SM. Không cãi, không đổ lỗi.'],
-['Theo đề xuất, khi nào SM phải ra gặp khách trực tiếp?',['Chỉ khi khách đòi gặp quản lý','Khi chờ trên 20 phút, khách có dấu hiệu khó chịu, hoặc lỗi do salon','Không bao giờ, đó là việc của Supporter'],1,'SM chủ động ra trước khi khách phải đòi.'],
+['Khi nào SM phải ra gặp khách trực tiếp?',['Chỉ khi khách đòi gặp quản lý','Khi chờ trên 20 phút, khách có dấu hiệu khó chịu, hoặc lỗi do salon','Không bao giờ, đó là việc của Supporter'],1,'SM chủ động ra trước khi khách phải đòi.'],
 ];
 const qz=$('#qz');
 function rq(){qz.classList.remove('done');$('#res').textContent='';
@@ -897,14 +977,15 @@ $('#rs').onclick=rq;rq();
 
 /* ---------- Tabs ---------- */
 const tabs=['du-an','tinh-huong','dao-tao'];
-function show(){const h=location.hash.slice(1);const t=tabs.includes(h)?h:tabs[0];
+function show(){const h=location.hash.slice(1);const el=h&&!tabs.includes(h)?document.getElementById(h):null;const pt=el&&el.closest('.tab');const t=tabs.includes(h)?h:pt?pt.id:tabs[0];if(pt)requestAnimationFrame(()=>el.scrollIntoView());
 tabs.forEach(x=>document.getElementById(x).classList.toggle('on',x===t));
 document.querySelectorAll('nav a').forEach(a=>{if(a.dataset.t===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
 if(t==='dao-tao')requestAnimationFrame(()=>{deck.scrollLeft=sl[si].offsetLeft-deck.offsetLeft});}
-addEventListener('hashchange',()=>{show();scrollTo(0,0)});show();
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);show();if(!h||tabs.includes(h))scrollTo(0,0)});show();
 }
-$('#pm').onclick=()=>window.print();
-$('#toDeck').onclick=e=>{e.preventDefault();document.getElementById('slide-chi-tiet').scrollIntoView({behavior:'smooth'})};
+let dlr=null;try{window.claude&&claude.use('downloads').then(d=>{dlr=d}).catch(()=>{})}catch(e){}
+document.querySelectorAll('a.dl').forEach(a=>a.addEventListener('click',async e=>{if(!dlr)return;e.preventDefault();const t=a.textContent;a.textContent='Đang chuẩn bị…';try{const r=await fetch(a.getAttribute('href'));const b=await r.blob();await dlr.save({filename:a.dataset.f,data:b});a.textContent='Đã tải ✓'}catch(x){a.textContent=(x&&x.code==='declined')?'Đã hủy':'Chưa tải được, bấm lại'}setTimeout(()=>a.textContent=t,2500)}));
+document.getElementById('toDeck').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();document.getElementById('slide-chi-tiet').scrollIntoView({behavior:'smooth',block:'start'})});
 </script>
 </body>
 </html>
