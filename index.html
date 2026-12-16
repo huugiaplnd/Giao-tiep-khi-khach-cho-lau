@@ -983,6 +983,7 @@ document.querySelectorAll('nav a').forEach(a=>{if(a.dataset.t===t)a.setAttribute
 if(t==='dao-tao')requestAnimationFrame(()=>{deck.scrollLeft=sl[si].offsetLeft-deck.offsetLeft});}
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);show();if(!h||tabs.includes(h))scrollTo(0,0)});show();
 }
+if(!window.claude)document.querySelectorAll('a.dl').forEach(a=>{a.setAttribute('download',a.dataset.f);a.removeAttribute('target')});
 let dlr=null;try{window.claude&&claude.use('downloads').then(d=>{dlr=d}).catch(()=>{})}catch(e){}
 document.querySelectorAll('a.dl').forEach(a=>a.addEventListener('click',async e=>{if(!dlr)return;e.preventDefault();const t=a.textContent;a.textContent='Đang chuẩn bị…';try{const r=await fetch(a.getAttribute('href'));const b=await r.blob();await dlr.save({filename:a.dataset.f,data:b});a.textContent='Đã tải ✓'}catch(x){a.textContent=(x&&x.code==='declined')?'Đã hủy':'Chưa tải được, bấm lại'}setTimeout(()=>a.textContent=t,2500)}));
 document.getElementById('toDeck').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();document.getElementById('slide-chi-tiet').scrollIntoView({behavior:'smooth',block:'start'})});
