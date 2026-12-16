@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Giao tiếp khi khách chờ</title>
-<meta name="claude:search" content="Chương trình đào tạo cho Supporter, SM và GĐKV về giao tiếp khi salon đông khách hoặc khách phải chờ. Ba tab: tổng quan chương trình (mục đích, đầu ra, đo lường, kế hoạch), bộ 20 tình huống đi từ tâm lý khách đến việc cần làm, tách câu nói cho Supporter và SM, và buổi đào tạo 90 phút với bản đồ tổng quan 1 trang in được, agenda, slide trình chiếu và bài test. Nền trắng, dải xanh đậm, điểm nhấn san hô.">
+<meta name="claude:search" content="Chương trình đào tạo cho Supporter, SM và GĐKV về sắp xếp khách và giao tiếp khi salon đông khách. Bốn tab: tổng quan chương trình, sắp xếp khách tối ưu nguồn lực (biểu đồ khách theo giờ, khâu chậm nhất, 7 đòn bẩy, luật xếp khách, chỉ số theo dõi), bộ 20 tình huống chờ, và buổi đào tạo với bản đồ 1 trang, slide, bài test, nút tải PDF.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -134,6 +134,61 @@ details.case[open] .arr{transform:rotate(90deg)}
 @media(max-width:900px){.lu{grid-template-columns:1fr}}
 .cmp td:first-child{font-weight:700;color:var(--navy2);white-space:nowrap}
 .cmp th:nth-child(2){background:var(--navy);color:#fff}.cmp th:nth-child(3){background:var(--acc);color:#fff}
+
+/* sap xep */
+.sxf .hdr{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:13px;color:#566176;margin-bottom:8px}
+.sxf .hdr b{color:#203965;font-size:15px;margin-right:auto}
+.sxf .hdr i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.sxf .k1{background:#e4572e}.sxf .k2{background:#9db7e8}
+.hc{position:relative;display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px;height:240px;padding-bottom:22px;margin-bottom:6px}
+.hb{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;height:100%;position:relative}
+.hb i{display:block;background:#9db7e8;border-radius:4px 4px 0 0;position:relative}
+.hb.ov i{background:#e4572e}
+.hb em{position:absolute;top:-18px;left:0;right:0;text-align:center;font-style:normal;font-size:12px;font-weight:700;color:#203965}
+.hb span{position:absolute;bottom:-20px;left:0;right:0;text-align:center;font-size:12px;color:#566176}
+.cap{position:absolute;left:0;right:0;border-top:2px dashed #203965;z-index:1;margin-bottom:22px}
+.cap span{position:absolute;left:0;top:-22px;font-size:12px;font-weight:700;color:#203965;background:#fff;padding:0 4px}
+.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:16px;border-radius:14px;overflow:hidden}
+.chain div{background:var(--pan);padding:16px 18px 16px 26px;position:relative;border-right:3px solid var(--bg)}
+.chain div:first-child{padding-left:18px}
+.chain b{display:block;color:var(--navy2);font-size:17px;line-height:1.2;margin-bottom:4px}
+.chain span{font-size:14px;color:var(--mut)}
+.chain div:nth-child(3){background:var(--acc2)}.chain div:nth-child(3) b{color:var(--acc)}
+.chain .end{background:var(--navy);border-right:0}.chain .end b{color:#ffb39d}.chain .end span{color:#dbe3f2}
+@media(max-width:860px){.chain{grid-template-columns:1fr}.chain div{border-right:0;border-bottom:3px solid var(--bg);padding-left:18px}}
+.fx{background:var(--bg);border:2px solid var(--navy2);border-radius:12px;padding:12px 16px;font-size:16px;margin:10px 0 14px}
+.fx b{color:var(--acc)}
+.cp{display:grid;gap:10px}
+.cp .r{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 120px;gap:12px;align-items:center;font-size:14.5px}
+.cp .b{height:14px;background:var(--line);border-radius:7px;overflow:hidden}
+.cp .b i{display:block;height:100%;background:var(--navy2)}
+.cp .slow .b i{background:var(--acc)}.cp .slow b{color:var(--acc)}
+.cp .fix .b i{background:var(--ok)}.cp .fix b{color:var(--ok)}
+@media(max-width:600px){.cp .r{grid-template-columns:1fr auto}.cp .r .b{grid-column:1/-1;grid-row:2}}
+.lvs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px}
+.lvr{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;background:var(--pan);border-radius:14px;padding:18px 20px}
+.lvr .no{width:48px;height:48px;border-radius:12px;background:var(--navy);color:#fff;font-weight:800;font-size:22px;display:grid;place-items:center}
+.lvr:last-child .no{background:var(--acc)}
+.lvr:last-child{grid-column:1/-1}.lvr:last-child ul{columns:2 320px;column-gap:28px}
+.lvr h3{color:var(--navy2);margin:2px 0 2px}
+.lvr .who{font-size:14px;color:var(--acc);font-weight:600;margin-bottom:6px}
+.lvr .ok{margin-top:10px;background:var(--ok2);border-radius:10px;padding:9px 12px;font-size:14.5px}
+.lvr .ok b{color:var(--ok)}
+.rul td:first-child{font-weight:700;color:var(--navy2);width:24%}
+.rul td.q{background:var(--ok2);font-size:15px;width:38%}
+.wa td:first-child{color:var(--acc);font-weight:600;width:45%}
+.dy .r{grid-template-columns:150px minmax(0,1fr)}
+.dy em{display:block;font-style:normal;font-size:13px;font-weight:700;color:var(--navy2)}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin-top:14px}
+.kp div{background:var(--bg);border-radius:12px;padding:14px 16px;border-top:4px solid var(--navy2)}
+.kp b{display:block;font-size:17px;color:var(--navy2);line-height:1.25}
+.kp .f{display:block;font-size:13px;font-weight:700;color:var(--acc);margin:4px 0 2px}
+.kp span:last-child{font-size:14px;color:var(--mut)}
+.ros{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.ros h3 span{display:block;font-size:14px;font-weight:600;color:var(--acc);margin-top:2px}
+.nx{margin-top:20px;background:var(--navy);color:#fff;border-radius:14px;padding:16px 20px}
+.nx a{color:#ffb39d;font-weight:700}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;width:auto!important}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font-weight:700;color:var(--mut);font-size:13px}.stack td:empty{display:none}.rul td.q{padding:6px 8px 6px 7.5em}}
 /* agenda */
 .ag{display:grid;gap:8px}
 .ag .r{display:grid;grid-template-columns:96px minmax(0,1fr) 200px;gap:14px;align-items:center;padding:12px 14px;border-radius:12px;background:var(--pan)}
@@ -328,12 +383,14 @@ details.case[open] .arr{transform:rotate(90deg)}
  .map{border:0;zoom:.53;-webkit-print-color-adjust:exact;print-color-adjust:exact}
  .jr .st img{aspect-ratio:auto;height:200px}}
 </style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header><div class="in">
 <div class="nm">Giao tiếp khi khách chờ<span>Chương trình đào tạo · Supporter · SM · GĐKV</span></div>
 <nav aria-label="Các phần">
 <a href="#du-an" data-t="du-an">Chương trình</a>
+<a href="#sap-xep" data-t="sap-xep">Sắp xếp khách</a>
 <a href="#tinh-huong" data-t="tinh-huong">Bộ tình huống</a>
 <a href="#dao-tao" data-t="dao-tao">Buổi đào tạo</a>
 </nav></div></header>
@@ -429,6 +486,85 @@ details.case[open] .arr{transform:rotate(90deg)}
 <div class="band"><div class="in">
 <h2>Kế hoạch triển khai</h2>
 <div class="tl" id="plan"></div>
+</div></div>
+</section>
+
+
+<!-- ================= TAB SẮP XẾP ================= -->
+<section class="tab" id="sap-xep">
+<div class="band hero"><div class="in">
+<div>
+<h1>Cùng một đội thợ, xếp khách khéo thì đông khách hơn, ít chờ hơn, ít phàn nàn hơn.</h1>
+<p class="l">Khách chờ lâu không phải vì salon thiếu thợ cả ngày. Thường là sáng thợ đứng không, tối khách xếp hàng, và lúc đông vẫn có thợ chờ khách gội xong. Sắp xếp khách là dùng đúng người, đúng lúc, cho đúng khách.</p>
+<div class="must"><b>Mục tiêu cuối:</b> nhiều lượt khách nhất trên cùng một đội thợ, khách được xếp phù hợp, ít phải chờ lâu, ít feedback.</div>
+</div>
+<div class="fig sxf" role="img" aria-label="Minh họa: số khách đến theo giờ so với sức làm của salon. Buổi sáng khách ít hơn sức làm nên thợ đứng không, buổi tối khách vượt sức làm nên khách phải chờ.">
+<div class="hdr"><b>Khách đến mỗi giờ</b><span><i class="k1"></i>vượt sức làm: khách chờ</span><span><i class="k2"></i>dưới sức làm: thợ đứng không</span></div>
+<div class="hc"><div class="cap" style="bottom:50.0%"><span>Sức làm ≈ 7 khách/giờ</span></div><div class="hb"><i style="height:21.4%"><em>3</em></i><span>9h</span></div><div class="hb"><i style="height:35.7%"><em>5</em></i><span>10h</span></div><div class="hb"><i style="height:42.9%"><em>6</em></i><span>11h</span></div><div class="hb"><i style="height:35.7%"><em>5</em></i><span>12h</span></div><div class="hb"><i style="height:28.6%"><em>4</em></i><span>13h</span></div><div class="hb"><i style="height:28.6%"><em>4</em></i><span>14h</span></div><div class="hb"><i style="height:35.7%"><em>5</em></i><span>15h</span></div><div class="hb"><i style="height:42.9%"><em>6</em></i><span>16h</span></div><div class="hb ov"><i style="height:64.3%"><em>9</em></i><span>17h</span></div><div class="hb ov"><i style="height:85.7%"><em>12</em></i><span>18h</span></div><div class="hb ov"><i style="height:92.9%"><em>13</em></i><span>19h</span></div><div class="hb ov"><i style="height:78.6%"><em>11</em></i><span>20h</span></div><div class="hb"><i style="height:42.9%"><em>6</em></i><span>21h</span></div></div>
+<small>Ví dụ minh họa 1 salon trung bình, không phải số đo. Mỗi salon thay bằng số của mình.</small></div>
+</div></div>
+
+<div class="band"><div class="in">
+<h2>Chờ lâu chỉ là một mắt xích</h2>
+<p class="mut" style="max-width:74ch">Xếp khách khéo thì thợ không đứng không. Thợ không đứng không thì khách bớt chờ. Khách bớt chờ thì ít bỏ về, ít phàn nàn, lần sau lại đến. Giao tiếp khi khách chờ (5C) chỉ là bước giữ khách khi đã xếp hết cách mà vẫn phải chờ.</p>
+<div class="chain"><div><b>Sắp xếp phù hợp</b><span>Đúng khách, đúng thợ, đúng giờ</span></div><div><b>Thợ không đứng không</b><span>Dùng hết sức làm của salon</span></div><div><b>Giảm chờ lâu</b><span>Khách vào ghế sớm hơn</span></div><div><b>Giảm feedback</b><span>Ít bỏ về, ít phàn nàn</span></div><div class="end"><b>Đông khách</b><span>Khách quay lại, lượt khách tăng</span></div></div>
+</div></div>
+
+<div class="band alt"><div class="in g g2">
+<div>
+<h2>Sức làm của salon do khâu chậm nhất quyết định</h2>
+<p>Mỗi khách đi qua 2 khâu: gội (Skinner) và cắt (Stylist). Salon làm được bao nhiêu khách mỗi giờ là do khâu chậm hơn, không phải do có bao nhiêu thợ.</p>
+<div class="fx">Khách mỗi giờ của 1 khâu = <b>số người đang làm</b> × 60 ÷ <b>số phút cho 1 khách</b></div>
+<p class="mut sm">Ví dụ minh họa, salon thay số thực tế của mình:</p>
+<div class="cp">
+<div class="r"><span>Stylist · 5 người · 30 phút/khách</span><div class="b"><i style="width:83%"></i></div><b>10 khách/giờ</b></div>
+<div class="r slow"><span>Skinner · 3 người · 25 phút/khách (gội + Relax cho khoảng 70% khách)</span><div class="b"><i style="width:60%"></i></div><b>≈ 7 khách/giờ</b></div>
+<div class="r fix"><span>Skinner · thêm 1 người vào giờ đông</span><div class="b"><i style="width:80%"></i></div><b>≈ 9–10 khách/giờ</b></div>
+</div>
+</div>
+<div>
+<h2>Đọc ví dụ này thế nào</h2>
+<ul class="c">
+<li><b>Salon chỉ làm được khoảng 7 khách/giờ</b> dù có 5 Stylist, vì khâu gội chậm hơn. Mỗi giờ đông, sức làm của khoảng 1,5 Stylist bị bỏ phí vì phải chờ khách gội xong.</li>
+<li><b>Muốn thêm lượt khách thì gỡ khâu chậm nhất,</b> đúng vào giờ đông: dời ca 1 Skinner vào giờ đông, cho khách cắt trước gội sau khi Skinner kín.</li>
+<li><b>Không phải ép thợ làm nhanh hơn.</b> Làm vội thì chất lượng giảm, feedback tăng, mất nhiều hơn được.</li>
+<li><b>Ngoài giờ đông thì ngược lại:</b> khách ít hơn sức làm, nên việc cần làm là dẫn khách vào giờ vắng (đòn bẩy 2) và lấp chỗ trống (đòn bẩy 6).</li>
+</ul>
+</div>
+</div></div>
+
+<div class="band"><div class="in">
+<h2>7 đòn bẩy: làm gì, ai làm, làm đúng thì thấy gì</h2>
+<div class="lvs"><article class="lvr"><div class="no">1</div><div><h3>Xếp ca theo giờ đông</h3><div class="who">SM · tối hôm trước và đầu tuần</div><ul class="c"><li>Đặt nhiều thợ nhất vào 2–3 giờ đông nhất trong ngày, không chia đều thợ cho cả ngày.</li><li>Nghỉ ăn so le, xong trước giờ đông. Không ai nghỉ lúc 17–20h hay giờ đông riêng của salon mình.</li><li>Cân Stylist với Skinner theo khâu chậm nhất: salon có nhiều khách làm Relax thì giờ đông cần thêm Skinner.</li></ul><div class="ok"><b>Làm đúng thì thấy:</b> Giờ đông không có ghế trống vì thiếu người. Giờ vắng không có 3 thợ cùng đứng không.</div></div></article><article class="lvr"><div class="no">2</div><div><h3>Dẫn lịch vào giờ vắng</h3><div class="who">Supporter · lúc khách đặt lịch, lúc tiễn khách</div><ul class="c"><li>Khách hỏi giờ thì gợi ý khung vắng trước: "Anh Nam qua lúc 15h là vào ghế ngay, không phải đợi ạ."</li><li>Uốn, nhuộm (dịch vụ dài) hẹn vào khung vắng hoặc đầu giờ, để không chiếm ghế lúc đông.</li><li>Lúc tiễn, mời khách đặt lịch lần sau, gợi ý giờ vắng. Đây là lúc dễ đổi thói quen của khách nhất.</li><li>Giờ đông vẫn chừa vài suất cho khách vãng lai, không nhận lịch kín 100%.</li></ul><div class="ok"><b>Làm đúng thì thấy:</b> Khách đặt lịch dồn đều hơn qua các giờ. Giờ đông bớt dồn mà lượt khách cả ngày tăng.</div></div></article><article class="lvr"><div class="no">3</div><div><h3>Xếp đúng khách vào đúng thợ</h3><div class="who">Supporter · lúc khách vào</div><ul class="c"><li>Hỏi 4 câu theo thứ tự: có đặt lịch không, có chọn thợ không, làm dịch vụ gì, ai rảnh sớm nhất mà đủ năng lực làm dịch vụ đó.</li><li>Khách không chọn thợ: xếp ngay cho thợ rảnh sớm nhất. Không để khách chờ thợ "đẹp lịch".</li><li>Khách chọn thợ đang kín: báo con số thật, đưa lựa chọn thợ cùng bậc đang rảnh, khách quyết.</li><li>Không xếp thợ chưa đủ năng lực vào dịch vụ khó chỉ để giữ khách. Làm hỏng thì mất khách lâu hơn chờ.</li></ul><div class="ok"><b>Làm đúng thì thấy:</b> Không còn cảnh vừa có khách chờ vừa có thợ đứng không.</div></div></article><article class="lvr"><div class="no">4</div><div><h3>Cân luồng gội và cắt</h3><div class="who">Supporter, Skinner · trong ca</div><ul class="c"><li>Mời khách đi gội khi Stylist còn khoảng 10 phút, để khách gội xong là vào ghế ngay.</li><li>Stylist bận, Skinner rảnh: mời khách gội trước. Stylist rảnh, Skinner kín: hỏi khách cắt trước, gội sau.</li><li>Gội xong mà Stylist chưa rảnh: Skinner massage thêm, không đưa khách ra ghế ngồi không.</li></ul><div class="ok"><b>Làm đúng thì thấy:</b> Stylist không phải đứng chờ khách đang gội. Khách không phải ngồi chờ giữa 2 bước.</div></div></article><article class="lvr"><div class="no">5</div><div><h3>Nhìn trước 30 phút</h3><div class="who">SM · mỗi 15 phút trong giờ đông</div><ul class="c"><li>Nhìn bảng: thợ nào rảnh lúc mấy giờ, khách nào sắp đến, chỗ nào sắp trễ.</li><li>Thấy sắp lệch thì xử lý trước khi khách phải chờ: chuyển khách không chọn thợ sang thợ rảnh, gọi khách lịch sau báo đến muộn hơn 10 phút.</li><li>Giờ đông SM đứng điều phối, không ngồi làm giấy tờ, không tự nhận khách dài.</li></ul><div class="ok"><b>Làm đúng thì thấy:</b> SM biết trước ai sắp phải chờ. Khách được báo trước khi tự hỏi.</div></div></article><article class="lvr"><div class="no">6</div><div><h3>Lấp chỗ trống</h3><div class="who">Supporter, SM · khi thấy giờ trống</div><ul class="c"><li>Khách đặt lịch chưa đến sau 10 phút: gọi ngay. Khách không đến thì mở suất cho khách vãng lai, khách lịch sau.</li><li>Khách đến sớm và có thợ rảnh: hỏi khách có muốn làm luôn không. Không đẩy khách đúng giờ phải chờ.</li><li>Giờ vắng dùng cho dịch vụ dài, khách cần tư vấn kỹ, kèm thợ mới.</li></ul><div class="ok"><b>Làm đúng thì thấy:</b> Ít suất bỏ trống. Ghế trống giờ vắng thành lượt khách.</div></div></article><article class="lvr"><div class="no">7</div><div><h3>Giữ khách khi buộc phải chờ</h3><div class="who">Supporter, SM, thợ được đặt</div><ul class="c"><li>Xếp tốt đến đâu thì giờ đông vẫn có khách chờ. Lúc đó dùng 5C: chào ngay, con số, cho chọn, chăm, cảm ơn.</li><li>Gọi tên khách. Thợ được đặt nói 1 câu có con số với khách đang chờ mình.</li><li>Chờ quá 20 phút hoặc khách bực: SM ra gặp. Chi tiết ở tab Bộ tình huống.</li></ul><div class="ok"><b>Làm đúng thì thấy:</b> Khách chờ mà không bỏ về, không để lại feedback chờ lâu.</div></div></article></div>
+</div></div>
+
+<div class="band alt"><div class="in">
+<h2>Luật xếp khách khi khách vào</h2>
+<p class="mut" style="max-width:74ch">Supporter hỏi 4 câu theo thứ tự: có đặt lịch không, có chọn thợ không, làm dịch vụ gì, ai rảnh sớm nhất mà đủ năng lực. Nguyên tắc công bằng: không để khách đúng giờ phải chờ vì khách khác.</p>
+<div class="scroll"><table class="stack rul"><thead><tr><th>Khách vào</th><th>Xếp thế nào</th><th>Nói thế nào</th></tr></thead><tbody><tr><td>Có lịch, chọn thợ, thợ đúng giờ</td><td>Giữ đúng giờ hẹn. Thợ còn khoảng 10 phút thì mời gội trước.</td><td class="q">"Anh Hùng ơi, mời anh qua gội, gội xong là anh Tuấn cắt cho anh luôn ạ."</td></tr><tr><td>Có lịch, chọn thợ, thợ trễ quá 10 phút</td><td>Báo con số, đưa lựa chọn thợ cùng bậc đang rảnh. Khách chọn.</td><td class="q">"Anh Tuấn đang trễ khoảng 15 phút. Anh đợi anh Tuấn, hay bạn Long cùng bậc làm luôn cho anh ạ?"</td></tr><tr><td>Có lịch, đến muộn</td><td>Xếp vào khoảng trống gần nhất của thợ khách chọn hoặc thợ cùng bậc. Không bắt khách đúng giờ phải chờ thay.</td><td class="q">"Anh Minh đến rồi ạ. Anh Tuấn đang làm cho anh Quang, khoảng 20 phút nữa. Hay bạn Long làm luôn cho anh ạ?"</td></tr><tr><td>Chưa lịch, không chọn thợ</td><td>Thợ rảnh sớm nhất, đủ năng lực cho dịch vụ khách làm.</td><td class="q">"Anh Phong ơi, bạn Long đang rảnh, em mời anh vào luôn ạ."</td></tr><tr><td>Chưa lịch, muốn thợ quen đang kín</td><td>Con số thật + 3 lựa chọn: chờ thợ quen, thợ cùng bậc, hẹn giờ khác hoặc lưu số gọi lại.</td><td class="q">"Anh Khoa ơi, anh Tuấn còn khoảng 40 phút. Anh đợi, để bạn Long làm luôn, hay em giữ cho anh lúc 19h ạ?"</td></tr><tr><td>Uốn, nhuộm vào giờ đông</td><td>Nhận nếu có thợ còn trống đủ thời gian. Không thì hẹn khung vắng gần nhất.</td><td class="q">"Anh Đức ơi, uốn cần khoảng 90 phút, giờ này các bạn kín. Sáng mai 10h em giữ ghế cho anh, làm thong thả hơn ạ."</td></tr><tr><td>Nhóm 2–4 người</td><td>Hỏi muốn làm cùng lúc hay lần lượt. Cùng lúc thì chia cho nhiều thợ đang rảnh.</td><td class="q">"Anh Vinh ơi, nhóm mình muốn làm cùng lúc thì em xếp 3 bạn, khoảng 10 phút nữa là đủ ghế ạ."</td></tr><tr><td>Đến sớm, có thợ rảnh</td><td>Hỏi khách có muốn làm luôn không. Không có thợ rảnh thì giữ đúng giờ hẹn.</td><td class="q">"Anh Nam đến sớm 15 phút ạ. Bạn Long đang rảnh, anh muốn làm luôn không ạ?"</td></tr></tbody></table></div>
+</div></div>
+
+<div class="band"><div class="in g g2">
+<div>
+<h2>Nhịp điều phối 1 ngày</h2>
+<div class="tl dy"><div class="r"><b>Tối hôm trước</b><span><em>SM</em>Xem lịch đặt ngày mai theo từng giờ, so với số thợ đi làm. Khung nào vượt: sắp lại giờ nghỉ, xin thêm thợ hỗ trợ, nhắn Supporter dẫn khách mới sang giờ vắng.</span></div><div class="r"><b>Họp đầu ca 5 phút</b><span><em>SM</em>Báo giờ đông dự kiến, ai nghỉ ăn lúc mấy giờ, ai đỡ khâu gội lúc đông, mục tiêu lượt khách hôm nay.</span></div><div class="r"><b>Mỗi 15 phút giờ đông</b><span><em>SM, Supporter</em>Nhìn 30 phút tới: thợ nào sắp rảnh, khách nào sắp đến, chỗ nào sắp trễ. Xử lý trước khi khách phải chờ.</span></div><div class="r"><b>Lúc khách vào</b><span><em>Supporter</em>4 câu hỏi để xếp. Báo con số nếu phải chờ. Cân luồng gội và cắt.</span></div><div class="r"><b>Giờ vắng</b><span><em>Supporter, SM</em>Gọi khách đặt lịch chưa đến, nhắn khách quen, làm dịch vụ dài, kèm thợ mới.</span></div><div class="r"><b>Cuối ngày</b><span><em>SM</em>Ghi 4 số: lượt khách, khách bỏ về, khách chờ quá 15 phút, feedback chờ lâu hoặc xếp thợ. Chọn 1 điều chỉnh cho ngày mai.</span></div></div>
+</div>
+<div>
+<h2>7 kiểu bỏ phí nguồn lực hay gặp</h2>
+<table class="stack wa"><thead><tr><th>Đang gặp</th><th>Sửa bằng</th></tr></thead><tbody><tr><td>Thợ đứng chờ khách đang gội</td><td>Mời gội khi Stylist còn khoảng 10 phút. Skinner kín thì cắt trước, gội sau.</td></tr><tr><td>Khách ngồi chờ thợ quen trong khi có thợ cùng bậc rảnh</td><td>Luôn đưa lựa chọn thợ cùng bậc kèm con số. Khách chọn.</td></tr><tr><td>Nghỉ ăn trùng giờ đông</td><td>Lịch nghỉ so le, xong trước giờ đông, SM chốt từ họp đầu ca.</td></tr><tr><td>Nhận uốn, nhuộm lúc đông, chiếm ghế 90 phút</td><td>Hẹn khung vắng, trừ khi thợ có trống đủ thời gian.</td></tr><tr><td>Suất lịch bỏ trống vì khách không đến</td><td>Gọi sau 10 phút, mở suất cho khách vãng lai.</td></tr><tr><td>Xếp thợ chưa đủ năng lực để giữ khách</td><td>Chỉ xếp thợ làm được dịch vụ đó. Còn lại báo con số, cho khách chọn.</td></tr><tr><td>Giờ đông SM ngồi làm giấy tờ</td><td>Giờ đông SM đứng điều phối. Giấy tờ để giờ vắng.</td></tr></tbody></table>
+</div>
+</div></div>
+
+<div class="band alt"><div class="in">
+<h2>Theo dõi bằng 6 con số</h2>
+<p class="mut" style="max-width:74ch">SM ghi cuối ngày, GĐKV xem theo tuần trong họp BC kinh doanh thứ Hai. Nhìn số theo giờ để biết giờ nào khách chờ, giờ nào thợ đứng không.</p>
+<div class="kp"><div><b>Lượt khách</b><span class="f">mỗi ngày</span><span>Kết quả cuối cùng</span></div><div><b>Lượt khách / thợ / ca</b><span class="f">mỗi ngày</span><span>Dùng nguồn lực tốt hay chưa</span></div><div><b>Khách bỏ về</b><span class="f">mỗi ngày</span><span>Mất khách vì chờ</span></div><div><b>Khách chờ quá 15 phút</b><span class="f">mỗi ngày</span><span>Xếp chưa khéo ở giờ nào</span></div><div><b>Feedback chờ lâu, xếp thợ</b><span class="f">mỗi tuần</span><span>Khách cảm nhận ra sao</span></div><div><b>Tỉ lệ khách đặt lịch giờ vắng</b><span class="f">mỗi tuần</span><span>Dẫn lịch có hiệu quả không</span></div></div>
+</div></div>
+
+<div class="band"><div class="in">
+<h2>Mỗi người giữ một phần</h2>
+<div class="g g3 ros"><div class="pan"><h3>Supporter<span>Xếp khách</span></h3><ul class="c"><li>Hỏi 4 câu, xếp đúng thợ</li><li>Cân luồng gội và cắt</li><li>Dẫn lịch vào giờ vắng lúc tiễn khách</li><li>Báo con số khi phải chờ</li></ul></div><div class="pan"><h3>SM<span>Điều phối cả salon</span></h3><ul class="c"><li>Xếp ca, lịch nghỉ theo giờ đông</li><li>Nhìn trước 30 phút mỗi 15 phút</li><li>Đứng điều phối giờ đông</li><li>Cuối ngày ghi 4 số, chọn 1 điều chỉnh</li></ul></div><div class="pan"><h3>GĐKV<span>Nhìn theo tuần</span></h3><ul class="c"><li>So lượt khách / thợ giữa các salon</li><li>Hỏi SM giờ nào khách chờ, giờ nào thợ đứng không</li><li>Điều thợ giữa salon khi lệch kéo dài</li><li>Đưa vào họp BC kinh doanh thứ Hai</li></ul></div><div class="pan"><h3>Stylist<span>Giữ nhịp ghế</span></h3><ul class="c"><li>Báo Supporter trước khoảng 10 phút khi sắp xong</li><li>Nhận khách cắt trước khi Skinner kín</li><li>Gọi tên, nói 1 câu có con số với khách đang chờ mình</li></ul></div><div class="pan"><h3>Skinner<span>Giữ nhịp gội</span></h3><ul class="c"><li>Nhận ngay khách cắt xong cần gội</li><li>Gội xong chưa có ghế: massage thêm</li><li>Báo Supporter khi rảnh để nhận khách gội trước</li></ul></div></div>
+<div class="nx"><b>Xếp hết cách mà khách vẫn phải chờ?</b> Dùng 5C và cách xử lý từng tình huống ở tab <a href="#tinh-huong">Bộ tình huống</a>, học theo buổi đào tạo ở tab <a href="#dao-tao">Buổi đào tạo</a>.</div>
 </div></div>
 </section>
 
@@ -976,7 +1112,7 @@ qz.classList.add('done');const r=$('#res');r.textContent=`Kết quả: ${sc}/10 
 $('#rs').onclick=rq;rq();
 
 /* ---------- Tabs ---------- */
-const tabs=['du-an','tinh-huong','dao-tao'];
+const tabs=['du-an','sap-xep','tinh-huong','dao-tao'];
 function show(){const h=location.hash.slice(1);const el=h&&!tabs.includes(h)?document.getElementById(h):null;const pt=el&&el.closest('.tab');const t=tabs.includes(h)?h:pt?pt.id:tabs[0];if(pt)requestAnimationFrame(()=>el.scrollIntoView());
 tabs.forEach(x=>document.getElementById(x).classList.toggle('on',x===t));
 document.querySelectorAll('nav a').forEach(a=>{if(a.dataset.t===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
